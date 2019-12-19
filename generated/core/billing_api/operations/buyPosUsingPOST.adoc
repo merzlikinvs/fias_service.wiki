@@ -1,0 +1,47 @@
+
+[[_swagger_buyposusingpost]]
+=== buyPos
+....
+POST /v1/billing/buy-pos
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Body**|**createOrderRequest** +
+__обязательно__|createOrderRequest|<<_swagger_createorderrequest,CreateOrderRequest>>
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|Без содержимого
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `application/json`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-controller
+
+
+

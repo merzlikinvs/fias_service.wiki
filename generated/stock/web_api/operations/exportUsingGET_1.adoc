@@ -1,0 +1,42 @@
+
+[[_swagger_exportusingget_1]]
+=== export
+....
+GET /v1/retail-point/{retailPointId}/stock-movements/export
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Query**|**from** +
+__обязательно__|from|string (date)
+|**Query**|**inventoryCode** +
+__обязательно__|inventoryCode|string
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|**Query**|**to** +
+__обязательно__|to|string (date)
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Теги
+
+* stock-movement-controller
+
+
+

@@ -1,0 +1,25 @@
+
+[[_swagger_printersettingsdto]]
+=== PrinterSettingsDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**accessCode** +
+__обязательно__|integer (int32)
+|**dataChannel** +
+__необязательно__|<<_swagger_datachanneldto,DataChannelDto>>
+|**defaultTaxMode** +
+__необязательно__|enum (COMMON, SIMPLIFIED, SIMPLIFIED_WITH_EXPENSE, ENVD, COMMON_AGRICULTURAL, PATENT)
+|**programmableFields** +
+__необязательно__|< <<_swagger_programmablefield,ProgrammableField>> > array
+|**props** +
+__обязательно__|object
+|**protocol** +
+__обязательно__|enum (atol, emul, shtrihm, pirit, dummy)
+|**userCode** +
+__обязательно__|integer (int32)
+|===
+
+
+

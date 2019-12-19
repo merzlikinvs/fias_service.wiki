@@ -1,0 +1,13 @@
+
+[[_swagger_list_orderdtov2]]
+=== List_OrderDtoV2
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**parallel** +
+__необязательно__|boolean
+|===
+
+
+

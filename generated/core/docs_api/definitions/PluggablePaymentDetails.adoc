@@ -1,0 +1,20 @@
+
+[[_swagger_pluggablepaymentdetails]]
+=== PluggablePaymentDetails
+[%hardbreaks]
+__Полиморфизм__ : Структура
+
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**type** +
+__обязательно__|enum (MOCK, PAYME, ALIPAY, EXTERNAL, INGENICO, PLUGGABLE)
+|**applicationId** +
+__необязательно__|string
+|**result** +
+__необязательно__|<<_swagger_pluggablepaymentresult,PluggablePaymentResult>>
+|===
+
+
+

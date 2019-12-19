@@ -1,0 +1,35 @@
+= Storage and analytics service REST API
+
+
+[[_swagger_overview]]
+== Обзор
+REST API for work with AvanPOS:Middle server
+
+
+=== Информация о версии
+[%hardbreaks]
+__Версия__ : 1.0
+
+
+=== Схема URI
+[%hardbreaks]
+__Узел__ : localhost:8080
+__Основной путь__ : /sas
+
+
+=== Теги
+
+* integration-controller : Integration Controller
+
+
+=== Принимает
+
+* `application/json`
+
+
+=== Возвращает
+
+* `application/json`
+
+
+

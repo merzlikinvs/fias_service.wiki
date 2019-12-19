@@ -1,0 +1,17 @@
+
+[[_swagger_searchretailpointsresponse]]
+=== SearchRetailPointsResponse
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**inn** +
+__необязательно__|string
+|**retailPointId** +
+__обязательно__|string
+|**serialNo** +
+__необязательно__|string
+|===
+
+
+

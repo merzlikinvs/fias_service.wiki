@@ -1,0 +1,21 @@
+
+[[_swagger_serialdatachanneldto]]
+=== SerialDataChannelDto
+[%hardbreaks]
+__Полиморфизм__ : Наследование
+__Дискриминатор__ : channel
+
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**channel** +
+__необязательно__|string
+|**rate** +
+__необязательно__|integer (int32)
+|**props** +
+__обязательно__|object
+|===
+
+
+

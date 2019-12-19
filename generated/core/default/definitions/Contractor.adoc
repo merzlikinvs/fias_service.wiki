@@ -1,0 +1,37 @@
+
+[[_swagger_contractor]]
+=== Contractor
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**address** +
+__необязательно__||string
+|**barcode** +
+__необязательно__||string
+|**code** +
+__необязательно__||string
+|**inn** +
+__необязательно__||string
+|**kpp** +
+__необязательно__|**Шаблон** : `"^\\d{9}$\|^$"`|string
+|**locked** +
+__необязательно__||integer (int32)
+|**login** +
+__необязательно__||string
+|**name** +
+__необязательно__||string
+|**password** +
+__необязательно__|**Шаблон** : `"^[0-9]{4,4}$\|^$"`|string
+|**phone** +
+__необязательно__||string
+|**position** +
+__необязательно__||string
+|**role** +
+__необязательно__||string
+|**roles** +
+__обязательно__||< enum (CUSTOMER, EMPLOYEE, CASHIER, PROVIDER, SERVICE_PROVIDER, ADMINISTRATOR, CASH_COLLECT) > array
+|===
+
+
+

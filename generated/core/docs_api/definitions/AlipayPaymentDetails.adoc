@@ -1,0 +1,60 @@
+
+[[_swagger_alipaypaymentdetails]]
+=== AlipayPaymentDetails
+[%hardbreaks]
+__Полиморфизм__ : Структура
+
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**type** +
+__обязательно__|enum (MOCK, PAYME, ALIPAY, EXTERNAL, INGENICO, PLUGGABLE)
+|**alipayBuyerLoginId** +
+__необязательно__|string
+|**alipayBuyerUserId** +
+__необязательно__|string
+|**alipayCancelTime** +
+__необязательно__|string
+|**alipayError** +
+__необязательно__|string
+|**alipayPayTime** +
+__необязательно__|string
+|**alipayTransactionId** +
+__необязательно__|string
+|**alipayTransactionStatus** +
+__необязательно__|enum (WAIT_BUYER_PAY, TRADE_SUCCESS, TRADE_CLOSED)
+|**currency** +
+__необязательно__|string
+|**errorMessage** +
+__необязательно__|string
+|**exchangeRate** +
+__необязательно__|string
+|**merchantNo** +
+__необязательно__|string
+|**partnerId** +
+__необязательно__|string
+|**partnerTransactionId** +
+__необязательно__|string
+|**paymentDate** +
+__необязательно__|string
+|**paymentType** +
+__необязательно__|enum (PAYMENT, REFUND, CANCEL)
+|**resultCode** +
+__необязательно__|enum (SUCCESS, FAILED, UNKNOW)
+|**sign** +
+__необязательно__|string
+|**signType** +
+__необязательно__|string
+|**success** +
+__необязательно__|string
+|**terminalId** +
+__необязательно__|string
+|**transAmount** +
+__необязательно__|string
+|**transactionAmountCny** +
+__необязательно__|string
+|===
+
+
+

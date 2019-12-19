@@ -1,0 +1,11 @@
+
+[[_swagger_securityscheme]]
+== Безопасность
+
+[[_swagger_basic]]
+=== basic
+[%hardbreaks]
+__Тип__ : basic
+
+
+

@@ -1,0 +1,49 @@
+
+[[_swagger_storeretailpointsettingsusingput_3]]
+=== storeRetailPointSettings
+....
+PUT /v1/retail-point/{retailPointId}
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|**Body**|**retailPointInfo** +
+__обязательно__|retailPointInfo|<<_swagger_retailpointinfo,RetailPointInfo>>
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_retailpointinfo,RetailPointInfo>>
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `application/json`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* retail-point-controller
+
+
+

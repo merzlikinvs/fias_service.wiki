@@ -1,0 +1,17 @@
+
+[[_452cda550452213f29d827da5e48f051]]
+=== PageResponse«StockDocumentListDto»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**data** +
+__необязательно__|< <<_swagger_stockdocumentlistdto,StockDocumentListDto>> > array
+|**pos** +
+__обязательно__|integer (int32)
+|**total_count** +
+__обязательно__|integer (int64)
+|===
+
+
+

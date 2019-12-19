@@ -1,0 +1,17 @@
+
+[[_1a2939d1f0480add00dd3fb3b27ad414]]
+=== PageResponse«FlightNormalRequestResponseDto»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**data** +
+__необязательно__|< <<_swagger_flightnormalrequestresponsedto,FlightNormalRequestResponseDto>> > array
+|**pos** +
+__обязательно__|integer (int32)
+|**total_count** +
+__обязательно__|integer (int64)
+|===
+
+
+

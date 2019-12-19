@@ -1,0 +1,17 @@
+
+[[_ad231738c6de7fa4acc7b9e0425b53e2]]
+=== PageResponse«OrderDto»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**data** +
+__необязательно__|< <<_swagger_orderdto,OrderDto>> > array
+|**pos** +
+__обязательно__|integer (int32)
+|**total_count** +
+__обязательно__|integer (int64)
+|===
+
+
+

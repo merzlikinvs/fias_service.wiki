@@ -1,0 +1,13 @@
+
+[[_swagger_retailpointfiscalprinterdriverdto]]
+=== RetailPointFiscalPrinterDriverDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**protocol** +
+__необязательно__|string
+|===
+
+
+

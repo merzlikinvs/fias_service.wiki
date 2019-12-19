@@ -1,0 +1,23 @@
+
+[[_swagger_partnerposinfo]]
+=== PartnerPosInfo
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**serialNo** +
+__обязательно__|string
+|**posArticul** +
+__обязательно__|string
+|**serviceArticul** +
+__обязательно__|string
+|**serviceName** +
+__обязательно__|string
+|**servicePrice** +
+__обязательно__|number
+|**virtualPaymentSum** +
+__обязательно__|number
+|===
+
+
+

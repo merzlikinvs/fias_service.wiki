@@ -1,0 +1,25 @@
+
+[[_swagger_mscashier]]
+=== MSCashier
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**accountId** +
+__необязательно__|string
+|**attributes** +
+__необязательно__|< <<_swagger_msattribute,MSAttribute>> > array
+|**employee** +
+__необязательно__|<<_swagger_msemployee,MSEmployee>>
+|**id** +
+__необязательно__|string
+|**meta** +
+__необязательно__|<<_swagger_msmetadata,MSMetaData>>
+|**owner** +
+__необязательно__|object
+|**retailStore** +
+__необязательно__|<<_swagger_msretailstore,MSRetailStore>>
+|===
+
+
+

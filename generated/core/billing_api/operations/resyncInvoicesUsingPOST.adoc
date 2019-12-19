@@ -1,0 +1,47 @@
+
+[[_swagger_resyncinvoicesusingpost]]
+=== resyncInvoices
+....
+POST /v1/billing/control/invoices-resync
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Query**|**dry-run** +
+__необязательно__|dry-run|boolean|`"true"`
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|Без содержимого
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `application/json`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-controller
+
+
+

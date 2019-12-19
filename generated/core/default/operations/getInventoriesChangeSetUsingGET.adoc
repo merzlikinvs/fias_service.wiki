@@ -1,0 +1,43 @@
+
+[[_swagger_getinventorieschangesetusingget]]
+=== getInventoriesChangeSet
+....
+GET /v2/retail-point/{retailPointId}/catalog-changes/{modifiedSince}
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Path**|**modifiedSince** +
+__обязательно__|modifiedSince|integer (int64)
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_16b68dfbc8f32b785c7c2c6f254beddd,Stream«Command»>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* catalog-v-2-controller
+
+
+

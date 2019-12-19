@@ -1,0 +1,17 @@
+
+[[_0c550a4495866296c2602f33a1aa8f1b]]
+=== PageResponse«BillingStatementResponse»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**data** +
+__необязательно__|< <<_swagger_billingstatementresponse,BillingStatementResponse>> > array
+|**pos** +
+__обязательно__|integer (int32)
+|**total_count** +
+__обязательно__|integer (int64)
+|===
+
+
+

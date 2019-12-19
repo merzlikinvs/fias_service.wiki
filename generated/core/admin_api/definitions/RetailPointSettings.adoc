@@ -1,0 +1,87 @@
+
+[[_swagger_retailpointsettings]]
+=== RetailPointSettings
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**aboutModulPosUrl** +
+__необязательно__|string
+|**alcoholSaleTime** +
+__необязательно__|<<_swagger_alcoholtimerestrition,AlcoholTimeRestrition>>
+|**autoPayoutOnShiftClose** +
+__необязательно__|boolean
+|**catalogUpdateInterval** +
+__необязательно__|integer (int32)
+|**checkRoundNumber** +
+__необязательно__|number
+|**checkSettings** +
+__необязательно__|<<_swagger_checksettings,CheckSettings>>
+|**continueCheckClose** +
+__обязательно__|boolean
+|**creditAllowed** +
+__обязательно__|boolean
+|**defaultTaxMode** +
+__необязательно__|enum (COMMON, SIMPLIFIED, SIMPLIFIED_WITH_EXPENSE, ENVD, COMMON_AGRICULTURAL, PATENT)
+|**defaultVatTag** +
+__необязательно__|integer (int32)
+|**egaisSettings** +
+__необязательно__|<<_swagger_egaissettings,EGAISSettings>>
+|**egaisWebUIURL** +
+__необязательно__|string
+|**fiscalPrinter** +
+__необязательно__|<<_swagger_retailpointfiscalprinter,RetailPointFiscalPrinter>>
+|**fiscalServiceEnabled** +
+__обязательно__|boolean
+|**freeSaleBarcode** +
+__необязательно__|string
+|**freeSaleEnabled** +
+__обязательно__|boolean
+|**freeSaleVatTag** +
+__необязательно__|integer (int32)
+|**hardwareSettings** +
+__необязательно__|<<_swagger_hardwaresettings,HardwareSettings>>
+|**movePostponeToNextShift** +
+__обязательно__|boolean
+|**moveRemainsToNextShift** +
+__необязательно__|boolean
+|**ofdEnabled** +
+__необязательно__|boolean
+|**ofdSettings** +
+__необязательно__|<<_swagger_ofdsettings,OFDSettings>>
+|**orderSettings** +
+__необязательно__|<<_swagger_ordersettings,OrderSettings>>
+|**positionRoundNumber** +
+__необязательно__|number
+|**postponeAllowed** +
+__обязательно__|boolean
+|**prepaidAllowed** +
+__обязательно__|boolean
+|**priceEditAllowed** +
+__обязательно__|boolean
+|**printOnShiftClose** +
+__необязательно__|< string > array
+|**remoteFnPassword** +
+__необязательно__|string
+|**remoteFnRetailPointId** +
+__необязательно__|string
+|**remoteFnUsername** +
+__необязательно__|string
+|**returnWithoutSaleAllowed** +
+__необязательно__|boolean
+|**showBatteryReplacementNotification** +
+__обязательно__|boolean
+|**statusUpdateInterval** +
+__необязательно__|integer (int32)
+|**stockBalanceEnabled** +
+__обязательно__|boolean
+|**stopFnServiceOnErrors** +
+__обязательно__|boolean
+|**tobaccoDatamatrixRequest** +
+__обязательно__|boolean
+|**weightBarcodeFormat** +
+__необязательно__|string
+|===
+
+
+

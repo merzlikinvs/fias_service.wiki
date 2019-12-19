@@ -1,0 +1,17 @@
+
+[[_swagger_partnerposinfos]]
+=== PartnerPosInfos
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**docNum** +
+__обязательно__|string
+|**partnerInn** +
+__обязательно__|string
+|**posInfos** +
+__обязательно__|< <<_swagger_partnerposinfo,PartnerPosInfo>> > array
+|===
+
+
+

@@ -1,0 +1,56 @@
+
+[[_swagger_definitions]]
+== Определения
+
+[[_swagger_ref-catalog]]
+=== <<_swagger_catalog,Catalog>>
+
+[[_swagger_ref-catalogentity]]
+=== <<_swagger_catalogentity,CatalogEntity>>
+
+[[_swagger_ref-catalogitemdto]]
+=== <<_swagger_catalogitemdto,CatalogItemDto>>
+
+[[_swagger_ref-command]]
+=== <<_swagger_command,Command>>
+
+[[_swagger_ref-commandadd]]
+=== <<_swagger_commandadd,CommandAdd>>
+
+[[_swagger_ref-commandclear]]
+=== <<_swagger_commandclear,CommandClear>>
+
+[[_swagger_ref-commanddelete]]
+=== <<_swagger_commanddelete,CommandDelete>>
+
+[[_swagger_ref-contractor]]
+=== <<_swagger_contractor,Contractor>>
+
+[[_swagger_ref-hotkeygroup]]
+=== <<_swagger_hotkeygroup,HotKeyGroup>>
+
+[[_swagger_ref-importresults]]
+=== <<_swagger_importresults,ImportResults>>
+
+[[_swagger_ref-inventitem]]
+=== <<_swagger_inventitem,InventItem>>
+
+[[_swagger_ref-inventitemgroup]]
+=== <<_swagger_inventitemgroup,InventItemGroup>>
+
+[[_swagger_ref-inventmodifiergroup]]
+=== <<_swagger_inventmodifiergroup,InventModifierGroup>>
+
+[[_swagger_ref-item2grouplink]]
+=== <<_swagger_item2grouplink,Item2GroupLink>>
+
+[[_cb9302e8135c890490062ac0ea130d35]]
+=== <<_f52dd2cbb8e5764fc2fc2144a23c4221,PageResponse«CatalogEntity»>>
+
+[[_swagger_ref-rowimporterror]]
+=== <<_swagger_rowimporterror,RowImportError>>
+
+[[_swagger_ref-simplediscount]]
+=== <<_swagger_simplediscount,SimpleDiscount>>
+
+

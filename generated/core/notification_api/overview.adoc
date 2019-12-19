@@ -1,0 +1,28 @@
+= AvanPOS REST API
+
+
+[[_swagger_overview]]
+== Обзор
+REST API for work with AvanPOS:Middle server
+
+
+=== Информация о версии
+[%hardbreaks]
+__Версия__ : 1.0
+
+
+=== Схема URI
+[%hardbreaks]
+__Узел__ : localhost:8080
+__Основной путь__ : /
+
+
+=== Теги
+
+* admin-v-2-user-notification-controller : Admin V 2 User Notification Controller
+* billing-controller : Billing Controller
+* notification-admin-controller : Notification Admin Controller
+* notification-controller : Notification Controller
+
+
+

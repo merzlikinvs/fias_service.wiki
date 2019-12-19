@@ -1,0 +1,15 @@
+
+[[_swagger_orderinfo]]
+=== OrderInfo
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**docNum** +
+__обязательно__|string
+|**id** +
+__обязательно__|string
+|===
+
+
+

@@ -1,0 +1,73 @@
+
+[[_swagger_cashdocdto]]
+=== CashDocDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**acceptedSum** +
+__необязательно__|number
+|**actualSum** +
+__необязательно__|number
+|**agentInformation** +
+__необязательно__|<<_swagger_cashdocagentinformation,CashDocAgentInformation>>
+|**baseSum** +
+__необязательно__|number
+|**beginDateTime** +
+__необязательно__|string (date-time)
+|**cashier** +
+__необязательно__|<<_swagger_contractor,Contractor>>
+|**change** +
+__необязательно__|number
+|**clientInformation** +
+__необязательно__|<<_swagger_clientinformation,ClientInformation>>
+|**description** +
+__необязательно__|string
+|**docNum** +
+__необязательно__|string
+|**docType** +
+__необязательно__|enum (SALE, RETURN, RETURN_BY_SALE, SALE_BY_SOFT)
+|**egaisDigitalSignature** +
+__необязательно__|string
+|**egaisReceiptUrl** +
+__необязательно__|string
+|**egaisUrl** +
+__необязательно__|string
+|**emailOrPhone** +
+__необязательно__|string
+|**endDateTime** +
+__необязательно__|string (date-time)
+|**fiscalInfo** +
+__необязательно__|<<_swagger_cashdocfiscalinfo,CashDocFiscalInfo>>
+|**id** +
+__необязательно__|string
+|**inventPositions** +
+__обязательно__|< <<_swagger_inventposition,InventPosition>> > array
+|**kktRegistrationStatus** +
+__необязательно__|enum (SUCCESS, CONFIRMED_ERROR, ERROR)
+|**linkedDocId** +
+__необязательно__|string
+|**loyalty** +
+__необязательно__|<<_swagger_loyaltysystemdata,LoyaltySystemData>>
+|**moneyPositions** +
+__обязательно__|< <<_swagger_moneyposition,MoneyPosition>> > array
+|**order** +
+__необязательно__|<<_swagger_orderinfo,OrderInfo>>
+|**retailPointId** +
+__необязательно__|string
+|**reversedPositions** +
+__необязательно__|< <<_swagger_reverseposition,ReversePosition>> > array
+|**shift** +
+__необязательно__|<<_swagger_shiftdocdto,ShiftDocDto>>
+|**shiftId** +
+__необязательно__|string
+|**shiftNum** +
+__обязательно__|integer (int32)
+|**status** +
+__необязательно__|enum (OPENED, POSTPONED, CLOSED, CANCELED)
+|**userCode** +
+__необязательно__|string
+|===
+
+
+

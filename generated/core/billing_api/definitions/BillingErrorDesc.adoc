@@ -1,0 +1,19 @@
+
+[[_swagger_billingerrordesc]]
+=== BillingErrorDesc
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**accountId** +
+__обязательно__|string
+|**entityId** +
+__обязательно__|string
+|**entityType** +
+__обязательно__|enum (PAYMENT, INVOICE, SUBSCRIPTION, BALANCE, BALANCE_EVENT, RECOMMENDED_PAYMENT)
+|**message** +
+__обязательно__|string
+|===
+
+
+

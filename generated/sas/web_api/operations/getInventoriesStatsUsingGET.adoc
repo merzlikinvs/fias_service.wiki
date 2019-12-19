@@ -1,0 +1,48 @@
+
+[[_swagger_getinventoriesstatsusingget]]
+=== getInventoriesStats
+....
+GET /v1/retail-point/{retailPointId}/stats/inventories
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Query**|**beginDate** +
+__обязательно__|beginDate|string (date-time)|
+|**Query**|**count** +
+__необязательно__|count|integer (int32)|`1000`
+|**Query**|**endDate** +
+__обязательно__|endDate|string (date-time)|
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string|
+|**Query**|**sortDirection** +
+__необязательно__|sortDirection|string|`"asc"`
+|**Query**|**sortField** +
+__необязательно__|sortField|string|`"name"`
+|**Query**|**start** +
+__необязательно__|start|integer (int32)|`0`
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_inventoriesstatistics,InventoriesStatistics>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Теги
+
+* statistic-controller
+
+
+

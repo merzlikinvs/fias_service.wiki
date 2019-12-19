@@ -1,0 +1,41 @@
+
+[[_swagger_msaccount]]
+=== MSAccount
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**accountId** +
+__необязательно__||string
+|**accountNumber** +
+__необязательно__||string
+|**agent** +
+__необязательно__||<<_swagger_msorganization,MSOrganization>>
+|**attributes** +
+__необязательно__||< <<_swagger_msattribute,MSAttribute>> > array
+|**bankLocation** +
+__необязательно__||string
+|**bankName** +
+__необязательно__||string
+|**bic** +
+__необязательно__||string
+|**correspondentAccount** +
+__необязательно__||string
+|**default** +
+__необязательно__||boolean
+|**id** +
+__необязательно__||string
+|**meta** +
+__необязательно__||<<_swagger_msmetadata,MSMetaData>>
+|**owner** +
+__необязательно__||object
+|**syncId** +
+__необязательно__||string
+|**updated** +
+__необязательно__|**Пример** : `"yyyy-MM-dd HH:mm:ss"`|string
+|**version** +
+__необязательно__||integer (int32)
+|===
+
+
+

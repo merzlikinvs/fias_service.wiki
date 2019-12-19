@@ -1,0 +1,19 @@
+
+[[_swagger_flightnormalrequestdocsdto]]
+=== FlightNormalRequestDocsDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**addressFilename** +
+__необязательно__|string
+|**fotoFilename** +
+__необязательно__|string
+|**passportFilename** +
+__необязательно__|string
+|**snilsFilename** +
+__необязательно__|string
+|===
+
+
+

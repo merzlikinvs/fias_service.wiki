@@ -1,0 +1,17 @@
+
+[[_c7b95c9c79eaa9d327341b17d13eb903]]
+=== MSList«MSContactPerson»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**context** +
+__необязательно__|object
+|**meta** +
+__необязательно__|<<_swagger_mslistmetadata,MSListMetaData>>
+|**rows** +
+__необязательно__|< <<_swagger_mscontactperson,MSContactPerson>> > array
+|===
+
+
+

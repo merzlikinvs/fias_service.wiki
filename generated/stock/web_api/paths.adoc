@@ -1,0 +1,41 @@
+
+[[_swagger_paths]]
+== Пути
+
+[[_swagger_ref-storechangesetusingpost_1]]
+=== <<_swagger_storechangesetusingpost_1,Установка текущего остатка товаров>>
+
+[[_swagger_ref-findusingget_1]]
+=== <<_swagger_findusingget_1,find>>
+
+[[_swagger_ref-saveusingpost]]
+=== <<_swagger_saveusingpost,save>>
+
+[[_swagger_ref-getusingget]]
+=== <<_swagger_getusingget,get>>
+
+[[_swagger_ref-deleteusingdelete]]
+=== <<_swagger_deleteusingdelete,delete>>
+
+[[_swagger_ref-getbyinventorycodeusingget]]
+=== <<_swagger_getbyinventorycodeusingget,Получение остатка по конкретному товару>>
+
+[[_swagger_ref-getstockbalancesusingget]]
+=== <<_swagger_getstockbalancesusingget,Получение текущего остатка товаров>>
+
+[[_swagger_ref-exportusingget]]
+=== <<_swagger_exportusingget,Экспорт остатков в формате Excel>>
+
+[[_swagger_ref-findusingget_2]]
+=== <<_swagger_findusingget_2,find>>
+
+[[_swagger_ref-exportusingget_1]]
+=== <<_swagger_exportusingget_1,export>>
+
+[[_swagger_ref-summaryusingget]]
+=== <<_swagger_summaryusingget,summary>>
+
+[[_swagger_ref-exportsummaryusingget]]
+=== <<_swagger_exportsummaryusingget,exportSummary>>
+
+

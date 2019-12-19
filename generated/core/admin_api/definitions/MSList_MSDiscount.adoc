@@ -1,0 +1,17 @@
+
+[[_4304e36421f987c4e97873e0a8243f08]]
+=== MSList«MSDiscount»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**context** +
+__необязательно__|object
+|**meta** +
+__необязательно__|<<_swagger_mslistmetadata,MSListMetaData>>
+|**rows** +
+__необязательно__|< <<_swagger_msdiscount,MSDiscount>> > array
+|===
+
+
+

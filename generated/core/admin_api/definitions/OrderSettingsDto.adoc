@@ -1,0 +1,17 @@
+
+[[_swagger_ordersettingsdto]]
+=== OrderSettingsDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**barcodePrefix** +
+__необязательно__|string
+|**defaultDescription** +
+__необязательно__|string
+|**props** +
+__обязательно__|object
+|===
+
+
+

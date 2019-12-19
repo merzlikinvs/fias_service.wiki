@@ -1,0 +1,45 @@
+
+[[_swagger_getbalanceeventsusingget]]
+=== Получить список списаний/оплат
+....
+GET /v1/billing/account/{accountId}/balanceEvents
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Path**|**accountId** +
+__необязательно__|Идентификатор аккаунта|string|
+|**Query**|**count** +
+__необязательно__|Кол-во элементов на странице|integer (int32)|`10`
+|**Query**|**start** +
+__необязательно__|Начало страницы|integer (int32)|`0`
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_86b76b9a028c6c62315cddfa24261c2b,PageResponse«BillingBalanceEventDTO»>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-account-controller
+
+
+

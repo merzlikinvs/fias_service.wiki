@@ -1,0 +1,35 @@
+
+[[_swagger_tradingacquiringrequestresponsedto]]
+=== TradingAcquiringRequestResponseDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**adminMessage** +
+__необязательно__|string
+|**companyAddress** +
+__необязательно__|string
+|**companyName** +
+__необязательно__|string
+|**created** +
+__обязательно__|string (date-time)
+|**delivery** +
+__обязательно__|enum (PICKUP, LEGAL_ADDRESS, POS_ADDRESS)
+|**executor** +
+__необязательно__|string
+|**id** +
+__обязательно__|string
+|**inn** +
+__обязательно__|string
+|**kpp** +
+__необязательно__|string
+|**ogrn** +
+__необязательно__|string
+|**retailPoint** +
+__обязательно__|<<_swagger_retailpointdata,RetailPointData>>
+|**status** +
+__обязательно__|enum (NEW, PROCESSING, DONE)
+|===
+
+
+

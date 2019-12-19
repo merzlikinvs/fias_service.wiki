@@ -1,0 +1,44 @@
+= AvanPOS REST API
+
+
+[[_swagger_overview]]
+== Обзор
+REST API for work with AvanPOS:Middle server
+
+
+=== Информация о версии
+[%hardbreaks]
+__Версия__ : 1.0
+
+
+=== Схема URI
+[%hardbreaks]
+__Узел__ : localhost:8080
+__Основной путь__ : /
+
+
+=== Теги
+
+* admin-controller : Admin Controller
+* admin-moe-delo-backlog-controller : Admin Moe Delo Backlog Controller
+* admin-moy-sklad-backlog-controller : Admin Moy Sklad Backlog Controller
+* admin-moy-sklad-controller : Admin Moy Sklad Controller
+* admin-report-controller : Admin Report Controller
+* admin-sign-registration : Admin Sign Registration
+* admin-v-2-controller : Admin V 2 Controller
+* admin-v-2-retail-point-controller : Admin V 2 Retail Point Controller
+* admin-v-2-shift-controller : Admin V 2 Shift Controller
+* admin-v-2-user-controller : Admin V 2 User Controller
+* admin-v-2-user-notification-controller : Admin V 2 User Notification Controller
+* billing-account-admin-controller : Billing Account Admin Controller
+* billing-invoice-admin-controller : Billing Invoice Admin Controller
+* billing-payment-admin-controller : Billing Payment Admin Controller
+* billing-pos-admin-controller : Billing Pos Admin Controller
+* billing-statement-admin-controller : Billing Statement Admin Controller
+* flight-normal-admin-controller : Flight Normal Admin Controller
+* light-start-admin-controller : Light Start Admin Controller
+* notification-admin-controller : Notification Admin Controller
+* trading-acquiring-admin-controller : Trading Acquiring Admin Controller
+
+
+

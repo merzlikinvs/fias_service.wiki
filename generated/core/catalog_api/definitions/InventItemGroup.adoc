@@ -1,0 +1,18 @@
+
+[[_swagger_inventitemgroup]]
+=== InventItemGroup
+[%hardbreaks]
+__Полиморфизм__ : Структура
+
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**code** +
+__обязательно__|string
+|**name** +
+__обязательно__|string
+|===
+
+
+

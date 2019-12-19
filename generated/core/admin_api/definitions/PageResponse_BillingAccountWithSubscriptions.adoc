@@ -1,0 +1,17 @@
+
+[[_2f8158a765a4e484ceb468fdcb94ec0b]]
+=== PageResponse«BillingAccountWithSubscriptions»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**data** +
+__необязательно__|< <<_swagger_billingaccountwithsubscriptions,BillingAccountWithSubscriptions>> > array
+|**pos** +
+__обязательно__|integer (int32)
+|**total_count** +
+__обязательно__|integer (int64)
+|===
+
+
+

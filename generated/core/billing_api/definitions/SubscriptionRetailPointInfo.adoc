@@ -1,0 +1,17 @@
+
+[[_swagger_subscriptionretailpointinfo]]
+=== SubscriptionRetailPointInfo
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**id** +
+__необязательно__|string
+|**kkmSerialInfo** +
+__обязательно__|string
+|**posType** +
+__обязательно__|string
+|===
+
+
+

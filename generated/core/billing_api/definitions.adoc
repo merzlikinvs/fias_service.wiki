@@ -1,0 +1,110 @@
+
+[[_swagger_definitions]]
+== Определения
+
+[[_swagger_ref-addpaymentrequest]]
+=== <<_swagger_addpaymentrequest,AddPaymentRequest>>
+
+[[_swagger_ref-billingaccount]]
+=== <<_swagger_billingaccount,BillingAccount>>
+
+[[_swagger_ref-billingaccountdto]]
+=== <<_swagger_billingaccountdto,BillingAccountDto>>
+
+[[_swagger_ref-billingaccountinfo]]
+=== <<_swagger_billingaccountinfo,BillingAccountInfo>>
+
+[[_swagger_ref-billingbalanceeventdto]]
+=== <<_swagger_billingbalanceeventdto,BillingBalanceEventDTO>>
+
+[[_swagger_ref-billingbalanceinfo]]
+=== <<_swagger_billingbalanceinfo,BillingBalanceInfo>>
+
+[[_swagger_ref-billingerrordesc]]
+=== <<_swagger_billingerrordesc,BillingErrorDesc>>
+
+[[_swagger_ref-billingnearestpaymentdto]]
+=== <<_swagger_billingnearestpaymentdto,BillingNearestPaymentDTO>>
+
+[[_swagger_ref-billingsubscription]]
+=== <<_swagger_billingsubscription,BillingSubscription>>
+
+[[_swagger_ref-billingsubscriptioninfo]]
+=== <<_swagger_billingsubscriptioninfo,BillingSubscriptionInfo>>
+
+[[_swagger_ref-billingsubscriptionpayment]]
+=== <<_swagger_billingsubscriptionpayment,BillingSubscriptionPayment>>
+
+[[_swagger_ref-billingsubscriptionpaymentdto]]
+=== <<_swagger_billingsubscriptionpaymentdto,BillingSubscriptionPaymentDTO>>
+
+[[_swagger_ref-createorderrequest]]
+=== <<_swagger_createorderrequest,CreateOrderRequest>>
+
+[[_swagger_ref-createseenecoinvoicerequest]]
+=== <<_swagger_createseenecoinvoicerequest,CreateSeenecoInvoiceRequest>>
+
+[[_swagger_ref-createseenecoinvoiceresponse]]
+=== <<_swagger_createseenecoinvoiceresponse,CreateSeenecoInvoiceResponse>>
+
+[[_swagger_ref-createstatementrequest]]
+=== <<_swagger_createstatementrequest,CreateStatementRequest>>
+
+[[_swagger_ref-createstatementresponse]]
+=== <<_swagger_createstatementresponse,CreateStatementResponse>>
+
+[[_swagger_ref-createsubscriptionrequest]]
+=== <<_swagger_createsubscriptionrequest,CreateSubscriptionRequest>>
+
+[[_swagger_ref-createsubscriptionresponse]]
+=== <<_swagger_createsubscriptionresponse,CreateSubscriptionResponse>>
+
+[[_swagger_ref-dtoinvoice]]
+=== <<_swagger_dtoinvoice,DTOInvoice>>
+
+[[_swagger_ref-dtostatement]]
+=== <<_swagger_dtostatement,DTOStatement>>
+
+[[_swagger_ref-enablerecurrentpaymentresponse]]
+=== <<_swagger_enablerecurrentpaymentresponse,EnableRecurrentPaymentResponse>>
+
+[[_swagger_ref-eventperiod]]
+=== <<_swagger_eventperiod,EventPeriod>>
+
+[[_5b02115b9ec61ed0d6ed42894d2b7b7c]]
+=== <<_121ed542c540d41919daf0294b69ea10,Map«string,string»>>
+
+[[_b475d1198fc35708e352bd5a4acdbf84]]
+=== <<_86b76b9a028c6c62315cddfa24261c2b,PageResponse«BillingBalanceEventDTO»>>
+
+[[_6f86f61e197db9163305ba7b8d3a71b4]]
+=== <<_a99cb064af86387a666ed77029d0c03b,PageResponse«DTOInvoice»>>
+
+[[_9da3c3dbfb06b25077de958f143c63a9]]
+=== <<_d0f775aa00f74820994af253f2ad3829,PageResponse«DTOStatement»>>
+
+[[_swagger_ref-partnerposinfo]]
+=== <<_swagger_partnerposinfo,PartnerPosInfo>>
+
+[[_swagger_ref-partnerposinfos]]
+=== <<_swagger_partnerposinfos,PartnerPosInfos>>
+
+[[_swagger_ref-recurrentpaymentstate]]
+=== <<_swagger_recurrentpaymentstate,RecurrentPaymentState>>
+
+[[_swagger_ref-statementposition]]
+=== <<_swagger_statementposition,StatementPosition>>
+
+[[_swagger_ref-subscriptioninfo]]
+=== <<_swagger_subscriptioninfo,SubscriptionInfo>>
+
+[[_swagger_ref-subscriptionpositem]]
+=== <<_swagger_subscriptionpositem,SubscriptionPosItem>>
+
+[[_swagger_ref-subscriptionretailpointinfo]]
+=== <<_swagger_subscriptionretailpointinfo,SubscriptionRetailPointInfo>>
+
+[[_swagger_ref-subscriptionserviceitem]]
+=== <<_swagger_subscriptionserviceitem,SubscriptionServiceItem>>
+
+

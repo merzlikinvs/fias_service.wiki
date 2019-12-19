@@ -1,0 +1,18 @@
+
+[[_swagger_deletenotificationcommand]]
+=== DeleteNotificationCommand
+Удалить событие
+
+[%hardbreaks]
+__Полиморфизм__ : Структура
+
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**entityId** +
+__обязательно__|string
+|===
+
+
+

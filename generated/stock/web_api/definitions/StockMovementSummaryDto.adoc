@@ -1,0 +1,25 @@
+
+[[_swagger_stockmovementsummarydto]]
+=== StockMovementSummaryDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**initialBalance** +
+__обязательно__|<<_swagger_quantity,Quantity>>
+|**inventoryCode** +
+__обязательно__|string
+|**inventoryMeasure** +
+__необязательно__|enum (pcs, kg, ltr, m, m2, m3, h, other)
+|**inventoryName** +
+__необязательно__|string
+|**outcomeBalance** +
+__обязательно__|<<_swagger_quantity,Quantity>>
+|**outlay** +
+__обязательно__|<<_swagger_quantity,Quantity>>
+|**refill** +
+__обязательно__|<<_swagger_quantity,Quantity>>
+|===
+
+
+

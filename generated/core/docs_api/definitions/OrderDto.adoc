@@ -1,0 +1,35 @@
+
+[[_swagger_orderdto]]
+=== OrderDto
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**actualSum** +
+__необязательно__||number
+|**baseSum** +
+__необязательно__||number
+|**beginDateTime** +
+__необязательно__||string (date-time)
+|**clientInformation** +
+__необязательно__||<<_swagger_clientinformationdto,ClientInformationDto>>
+|**description** +
+__необязательно__||string
+|**docNum** +
+__необязательно__||string
+|**docType** +
+__обязательно__|**Шаблон** : `"^(SALE\|RETURN)$"`|string
+|**id** +
+__необязательно__||string
+|**inventPositions** +
+__обязательно__||< <<_swagger_inventpositiondto,InventPositionDto>> > array
+|**responseURL** +
+__необязательно__||string
+|**shift** +
+__необязательно__||<<_swagger_shiftdocdto,ShiftDocDto>>
+|**status** +
+__необязательно__||enum (OPENED, POSTPONED, CLOSED, CANCELED)
+|===
+
+
+

@@ -1,0 +1,19 @@
+
+[[_swagger_alipaypaymentrequest]]
+=== AlipayPaymentRequest
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**merchantId** +
+__обязательно__|string
+|**merchantIndustry** +
+__обязательно__|string
+|**merchantName** +
+__обязательно__|string
+|**terminalId** +
+__обязательно__|string
+|===
+
+
+

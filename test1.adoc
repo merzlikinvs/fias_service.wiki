@@ -1,0 +1,42 @@
+ifdef::lang[include::{custom}/attributes-{lang}.adoc[]]
+:author: МодульКасса
+:email: info@modulkassa.ru
+:chapter-label:
+:revnumber: 2.0
+:revdate: 2019-11-11
+:version-label!:
+:toc:
+
+= API получения заказов от внешних сервисов =
+:title-logo-image: image::modulkassa_logo.png[МодульКасса]
+
+== Описание
+=== Базовый URL
+В качестве базового URL для выполнения запросов служит следующий адрес: +
+https://my.modulkassa.ru/api
+
+=== Аутентификация API
+Для аутентификации API клиента используется Basic аутентификация, где используются следующие параметры:
+login – логин пользователя в Личном Кабинете (e-mail, указанный при регистрации)
+password – пароль пользователя в Личном Кабинете
+
+== Описание методов
+[[_swagger_ref-storeusingpost_2]]
+include::generated/core/order_api/operations/storeUsingPOST_2.adoc[]
+
+[[_swagger_ref-editusingput_2]]
+include::generated/core/order_api/operations/editUsingPUT_2.adoc[]
+
+=== Пример запроса
+include::custom/order/example-put.adoc[]
+
+[[_swagger_ref-getordersusingget_10]]
+include::generated/core/order_api/operations/getOrdersUsingGET_10.adoc[]
+
+[[_swagger_ref-deleteorderusingdelete_10]]
+include::generated/core/order_api/operations/deleteOrderUsingDELETE_10.adoc[]
+
+== Описание модели данных
+
+[[_swagger_ref-orderdto]]
+include::generated/core/order_api/definitions/OrderDtoV2.adoc[]

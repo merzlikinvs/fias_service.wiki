@@ -1,0 +1,19 @@
+
+[[_swagger_possysteminfodto]]
+=== POSSystemInfoDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**factoryNo** +
+__необязательно__|string
+|**model** +
+__необязательно__|string
+|**softwarePlatform** +
+__необязательно__|string
+|**softwareVersion** +
+__необязательно__|string
+|===
+
+
+

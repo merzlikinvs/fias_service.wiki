@@ -1,0 +1,43 @@
+
+[[_swagger_getstatementpdfusingget_1]]
+=== Скачать документ УПД в PDF
+....
+GET /v1/billing/statements/statement-{docNum}.pdf
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Path**|**docNum** +
+__необязательно__|Номер документа|string
+|**Query**|**month** +
+__необязательно__|Месяц|string (date)
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-controller
+
+
+

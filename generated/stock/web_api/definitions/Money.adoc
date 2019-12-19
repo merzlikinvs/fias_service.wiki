@@ -1,0 +1,7 @@
+
+[[_swagger_money]]
+=== Money
+__Тип__ : object
+
+
+

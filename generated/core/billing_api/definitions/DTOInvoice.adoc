@@ -1,0 +1,25 @@
+
+[[_swagger_dtoinvoice]]
+=== DTOInvoice
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**dateEnd** +
+__обязательно__|**Пример** : `"yyyy-MM-dd'T'HH:mm:ss"`|string
+|**dateStart** +
+__обязательно__|**Пример** : `"yyyy-MM-dd'T'HH:mm:ss"`|string
+|**documentLink** +
+__необязательно__||string
+|**id** +
+__обязательно__||string
+|**name** +
+__обязательно__||string
+|**status** +
+__обязательно__||string
+|**sum** +
+__обязательно__||number
+|===
+
+
+

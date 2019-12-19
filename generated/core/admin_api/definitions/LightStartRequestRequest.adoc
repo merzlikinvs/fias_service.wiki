@@ -1,0 +1,61 @@
+
+[[_swagger_lightstartrequestrequest]]
+=== LightStartRequestRequest
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**email** +
+__необязательно__||string
+|**phone** +
+__необязательно__|**Шаблон** : `"^\\d+$"`|string
+|**inn** +
+__обязательно__||string
+|**kpp** +
+__необязательно__|**Шаблон** : `"^\\d{9}$\|^$"`|string
+|**taxModes** +
+__обязательно__||< enum (COMMON, SIMPLIFIED, SIMPLIFIED_WITH_EXPENSE, ENVD, COMMON_AGRICULTURAL, PATENT) > array
+|**vatTag** +
+__необязательно__||enum (1102, 1103, 1104, 1105, 1106, 1107)
+|**retailPointName** +
+__обязательно__||string
+|**retailPointAddress** +
+__обязательно__||string
+|**retailPointFullAddress** +
+__необязательно__||<<_swagger_address,Address>>
+|**physicalRetailPoint** +
+__обязательно__||boolean
+|**physicalRetailPointPlace** +
+__обязательно__|**Шаблон** : `"(STORE\|OFFICE\|PAVILION\|SHOW_ROOM\|CAFE\|OTHER)"`|string
+|**otherPhysicalRetailPointPlace** +
+__необязательно__||string
+|**mobileRetailPoint** +
+__необязательно__||boolean
+|**mobileRetailPointPlace** +
+__обязательно__||string
+|**courierEnabled** +
+__необязательно__||boolean
+|**courierPlace** +
+__обязательно__||string
+|**fiscalServiceEnabled** +
+__необязательно__||boolean
+|**website** +
+__обязательно__||string
+|**servicesOnlyEnabled** +
+__необязательно__||boolean
+|**exciseEnabled** +
+__необязательно__||boolean
+|**agentTags** +
+__необязательно__||< enum (BANK_PAY_AGENT, BANK_PAY_SUBAGENT, PAY_AGENT, PAY_SUBAGENT, ATTORNEY, COMMISSION_AGENT, AGENT) > array
+|**personConsent** +
+__необязательно__||boolean
+|**adminMessage** +
+__необязательно__||string
+|**whiteLabel** +
+__необязательно__|**Шаблон** : `"(modulkassa\|raif)"`|string
+|**executor** +
+__необязательно__||string
+|===
+
+
+

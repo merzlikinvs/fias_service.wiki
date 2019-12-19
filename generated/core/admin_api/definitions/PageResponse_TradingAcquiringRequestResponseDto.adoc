@@ -1,0 +1,17 @@
+
+[[_bdaf90b4eaa43b3705f67347449db364]]
+=== PageResponse«TradingAcquiringRequestResponseDto»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**data** +
+__необязательно__|< <<_swagger_tradingacquiringrequestresponsedto,TradingAcquiringRequestResponseDto>> > array
+|**pos** +
+__обязательно__|integer (int32)
+|**total_count** +
+__обязательно__|integer (int64)
+|===
+
+
+

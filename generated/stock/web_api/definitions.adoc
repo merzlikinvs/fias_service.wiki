@@ -1,0 +1,65 @@
+
+[[_swagger_definitions]]
+== Определения
+
+[[_swagger_ref-command]]
+=== <<_swagger_command,Command>>
+
+[[_swagger_ref-commandadd]]
+=== <<_swagger_commandadd,CommandAdd>>
+
+[[_swagger_ref-commanddelete]]
+=== <<_swagger_commanddelete,CommandDelete>>
+
+[[_swagger_ref-commandswrapper]]
+=== <<_swagger_commandswrapper,CommandsWrapper>>
+
+[[_swagger_ref-inventoryitem]]
+=== <<_swagger_inventoryitem,InventoryItem>>
+
+[[_swagger_ref-money]]
+=== <<_swagger_money,Money>>
+
+[[_2bf28b9023e101495341b0ba06ace361]]
+=== <<_7f7eb96574a89faf3e8958fc9f26f90e,PageResponse«StockBalanceDto»>>
+
+[[_5226fe795527b16853cade1458dccdc5]]
+=== <<_452cda550452213f29d827da5e48f051,PageResponse«StockDocumentListDto»>>
+
+[[_62961906af1dfdde9b695893425bb7b6]]
+=== <<_a69366878a6961ddc0f9bfe346476496,PageResponse«StockMovementDto»>>
+
+[[_1163cd5bf7aee3f18d587cec21d0f468]]
+=== <<_59c1ae8eded3947fad28d208824882c0,PageResponse«StockMovementSummaryDto»>>
+
+[[_swagger_ref-quantity]]
+=== <<_swagger_quantity,Quantity>>
+
+[[_swagger_ref-stockbalancedto]]
+=== <<_swagger_stockbalancedto,StockBalanceDto>>
+
+[[_swagger_ref-stockdocumentdto]]
+=== <<_swagger_stockdocumentdto,StockDocumentDto>>
+
+[[_swagger_ref-stockdocumentitemdto]]
+=== <<_swagger_stockdocumentitemdto,StockDocumentItemDto>>
+
+[[_swagger_ref-stockdocumentlistdto]]
+=== <<_swagger_stockdocumentlistdto,StockDocumentListDto>>
+
+[[_swagger_ref-stockmovementdocumentdto]]
+=== <<_swagger_stockmovementdocumentdto,StockMovementDocumentDto>>
+
+[[_swagger_ref-stockmovementdto]]
+=== <<_swagger_stockmovementdto,StockMovementDto>>
+
+[[_swagger_ref-stockmovementsummarydto]]
+=== <<_swagger_stockmovementsummarydto,StockMovementSummaryDto>>
+
+[[_swagger_ref-stockprovider]]
+=== <<_swagger_stockprovider,StockProvider>>
+
+[[_2e0f1e35faf914522eead91852a9cc86]]
+=== <<_16b68dfbc8f32b785c7c2c6f254beddd,Stream«Command»>>
+
+

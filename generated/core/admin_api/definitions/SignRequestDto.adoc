@@ -1,0 +1,33 @@
+
+[[_swagger_signrequestdto]]
+=== SignRequestDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**application** +
+__необязательно__|<<_swagger_signrequestapplication,SignRequestApplication>>
+|**copyApplication** +
+__необязательно__|<<_swagger_signrequestuploadedfiledto,SignRequestUploadedFileDto>>
+|**copyCertificate** +
+__необязательно__|<<_swagger_signrequestuploadedfiledto,SignRequestUploadedFileDto>>
+|**copyPassport** +
+__необязательно__|<<_swagger_signrequestuploadedfiledto,SignRequestUploadedFileDto>>
+|**created** +
+__обязательно__|string (date-time)
+|**createdReason** +
+__необязательно__|enum (AUTO, ON_REQUEST)
+|**draftApplication** +
+__обязательно__|<<_swagger_signrequestapplication,SignRequestApplication>>
+|**error** +
+__необязательно__|<<_swagger_yandexerrorresponse,YandexErrorResponse>>
+|**id** +
+__обязательно__|string
+|**photo** +
+__необязательно__|<<_swagger_signrequestuploadedfiledto,SignRequestUploadedFileDto>>
+|**status** +
+__необязательно__|enum (WAITING_RESPONSE, NEED_DOCUMENTS, NEED_CERTIFICATE, NEED_USER_AGREE, READY_TO_SEND_DOCUMENTS, READY_TO_SEND_CERTIFICATE, ERROR, OK, SENDING_QUEUED)
+|===
+
+
+

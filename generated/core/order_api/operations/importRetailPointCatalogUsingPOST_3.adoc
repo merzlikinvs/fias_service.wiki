@@ -1,0 +1,49 @@
+
+[[_swagger_importretailpointcatalogusingpost_3]]
+=== importRetailPointCatalog
+....
+POST /v1/retail-point/{retailPointId}/upload-orders
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**FormData**|**file** +
+__обязательно__|file|file
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_importresult,ImportResult>>
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `multipart/form-data`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* order-v-1-controller
+
+
+

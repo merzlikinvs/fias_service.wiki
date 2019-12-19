@@ -1,0 +1,17 @@
+
+[[_f52dd2cbb8e5764fc2fc2144a23c4221]]
+=== PageResponse«CatalogEntity»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**data** +
+__необязательно__|< <<_swagger_catalogentity,CatalogEntity>> > array
+|**pos** +
+__обязательно__|integer (int32)
+|**total_count** +
+__обязательно__|integer (int64)
+|===
+
+
+

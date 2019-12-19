@@ -1,0 +1,49 @@
+
+[[_swagger_createstatementusingpost]]
+=== Создать УПД документ
+....
+POST /v1/billing/subscription/{subscriptionId}/statements
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Body**|**createStatementRequest** +
+__обязательно__|createStatementRequest|<<_swagger_createstatementrequest,CreateStatementRequest>>
+|**Path**|**subscriptionId** +
+__необязательно__|Идентификатор подписки|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_createstatementresponse,CreateStatementResponse>>
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `application/json`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-controller
+
+
+

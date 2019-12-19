@@ -1,0 +1,14 @@
+
+[[_swagger_paths]]
+== Пути
+
+[[_swagger_ref-getfeaturesetusingget]]
+=== <<_swagger_getfeaturesetusingget,Вернуть функциональный план>>
+
+[[_swagger_ref-getchangerequestsusingget]]
+=== <<_swagger_getchangerequestsusingget,Получить список отправленных заявок>>
+
+[[_swagger_ref-createchangerequestusingpost]]
+=== <<_swagger_createchangerequestusingpost,Отправить заявку>>
+
+

@@ -1,0 +1,29 @@
+
+[[_swagger_cashdocagentinformationdto]]
+=== CashDocAgentInformationDto
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**commissionAgentPhone** +
+__необязательно__|**Шаблон** : `"^((\\+7\|7\|8)+([0-9]){10})$"`|string
+|**contractorPhone** +
+__необязательно__|**Шаблон** : `"^((\\+7\|7\|8)+([0-9]){10})$"`|string
+|**operation** +
+__необязательно__||string
+|**paymentAgentPhone** +
+__необязательно__|**Шаблон** : `"^((\\+7\|7\|8)+([0-9]){10})$"`|string
+|**tags** +
+__необязательно__||< string > array
+|**transferOperatorAddress** +
+__необязательно__||string
+|**transferOperatorInn** +
+__необязательно__||string
+|**transferOperatorName** +
+__необязательно__||string
+|**transferOperatorPhone** +
+__необязательно__|**Шаблон** : `"^((\\+7\|7\|8)+([0-9]){10})$"`|string
+|===
+
+
+

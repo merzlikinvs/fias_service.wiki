@@ -1,0 +1,13 @@
+
+[[_91c20a2135380ffc2ed7261eb8dc73fc]]
+=== Stream«OrderDto»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**parallel** +
+__необязательно__|boolean
+|===
+
+
+

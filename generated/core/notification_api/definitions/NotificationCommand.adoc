@@ -1,0 +1,9 @@
+
+[[_swagger_notificationcommand]]
+=== NotificationCommand
+command
+
+__Тип__ : object
+
+
+

@@ -1,0 +1,7 @@
+
+[[_swagger_command]]
+=== Command
+__Тип__ : object
+
+
+

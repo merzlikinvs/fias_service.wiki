@@ -1,0 +1,35 @@
+
+[[_swagger_getfeaturesetusingget]]
+=== Вернуть функциональный план
+....
+GET /v1/feature-set
+....
+
+
+==== Описание
+Возвращает функциональный план компании
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_featuresetdto,FeatureSetDto>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* feature-set-controller
+
+
+

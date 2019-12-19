@@ -1,0 +1,45 @@
+
+[[_swagger_exportusingget]]
+=== Экспорт остатков в формате Excel
+....
+GET /v1/retail-point/{retailPointId}/stock-balances/export
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Query**|**balanceMode** +
+__необязательно__|balanceMode|enum (POSITIVE, NEGATIVE, ZERO, BELOW_MINIMAL)
+|**Query**|**query** +
+__необязательно__|query|string
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `application/vnd.ms-excel`
+
+
+==== Теги
+
+* stock-balance-controller
+
+
+

@@ -1,0 +1,29 @@
+= AvanPOS REST API
+
+
+[[_swagger_overview]]
+== Обзор
+REST API for work with AvanPOS:Middle server
+
+
+=== Информация о версии
+[%hardbreaks]
+__Версия__ : 1.0
+
+
+=== Схема URI
+[%hardbreaks]
+__Узел__ : localhost:8080
+__Основной путь__ : /
+
+
+=== Теги
+
+* cash-doc-v-1-controller : Cash Doc V 1 Controller
+* correction-v-1-controller : Correction V 1 Controller
+* money-doc-v-1-controller : Money Doc V 1 Controller
+* order-v-1-controller : Order V 1 Controller
+* shift-doc-v-1-controller : Shift Doc V 1 Controller
+
+
+

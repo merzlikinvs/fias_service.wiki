@@ -1,0 +1,18 @@
+
+[[_swagger_commanddelete]]
+=== CommandDelete
+[%hardbreaks]
+__Полиморфизм__ : Структура
+
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**entityId** +
+__необязательно__|string
+|**entityType** +
+__необязательно__|enum (INVENTORY, HOT_KEYS, CONTRACTOR, ITEM_GROUP, MODIFIER_GROUP, SIMPLE_DISCOUNT, ITEM2GROUP_LINK)
+|===
+
+
+

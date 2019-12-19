@@ -1,0 +1,13 @@
+
+[[_swagger_msoperationname]]
+=== MSOperationName
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**entity** +
+__необязательно__|string
+|===
+
+
+

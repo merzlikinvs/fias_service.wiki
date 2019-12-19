@@ -1,0 +1,362 @@
+
+[[_swagger_paths]]
+== Пути
+
+[[_swagger_ref-searchsubscriptionsusingget]]
+=== <<_swagger_searchsubscriptionsusingget,searchSubscriptions>>
+
+[[_swagger_ref-getaccountsubscriptionsusingget]]
+=== <<_swagger_getaccountsubscriptionsusingget,getAccountSubscriptions>>
+
+[[_swagger_ref-updateaccountusingput]]
+=== <<_swagger_updateaccountusingput,updateAccount>>
+
+[[_swagger_ref-removeaccountusingdelete]]
+=== <<_swagger_removeaccountusingdelete,removeAccount>>
+
+[[_swagger_ref-getpaymentsusingget]]
+=== <<_swagger_getpaymentsusingget,getPayments>>
+
+[[_swagger_ref-syncpaymentsusingput]]
+=== <<_swagger_syncpaymentsusingput,syncPayments>>
+
+[[_swagger_ref-getpaymentsusingget_1]]
+=== <<_swagger_getpaymentsusingget_1,getPayments>>
+
+[[_swagger_ref-deletepaymentsusingdelete]]
+=== <<_swagger_deletepaymentsusingdelete,deletePayments>>
+
+[[_swagger_ref-syncpaymentsusingput_1]]
+=== <<_swagger_syncpaymentsusingput_1,syncPayments>>
+
+[[_swagger_ref-getpaymentusingget]]
+=== <<_swagger_getpaymentusingget,getPayment>>
+
+[[_swagger_ref-updatepaymentusingpost]]
+=== <<_swagger_updatepaymentusingpost,updatePayment>>
+
+[[_swagger_ref-searchretailpointsusingget]]
+=== <<_swagger_searchretailpointsusingget,searchRetailPoints>>
+
+[[_swagger_ref-getretailpointusingget_1]]
+=== <<_swagger_getretailpointusingget_1,getRetailPoint>>
+
+[[_swagger_ref-getstatementsusingget]]
+=== <<_swagger_getstatementsusingget,getStatements>>
+
+[[_swagger_ref-deletestatementsusingdelete]]
+=== <<_swagger_deletestatementsusingdelete,deleteStatements>>
+
+[[_swagger_ref-getstatementpdfusingget]]
+=== <<_swagger_getstatementpdfusingget,getStatementPdf>>
+
+[[_swagger_ref-searchrequestsusingget]]
+=== <<_swagger_searchrequestsusingget,searchRequests>>
+
+[[_swagger_ref-requestusingpost]]
+=== <<_swagger_requestusingpost,request>>
+
+[[_swagger_ref-getrequestusingget]]
+=== <<_swagger_getrequestusingget,getRequest>>
+
+[[_swagger_ref-requestusingput]]
+=== <<_swagger_requestusingput,request>>
+
+[[_swagger_ref-deleterequestusingdelete]]
+=== <<_swagger_deleterequestusingdelete,deleteRequest>>
+
+[[_swagger_ref-getaddressusingget]]
+=== <<_swagger_getaddressusingget,getAddress>>
+
+[[_swagger_ref-deleteaddressusingdelete]]
+=== <<_swagger_deleteaddressusingdelete,deleteAddress>>
+
+[[_swagger_ref-getfotousingget]]
+=== <<_swagger_getfotousingget,getFoto>>
+
+[[_swagger_ref-deletefotousingdelete]]
+=== <<_swagger_deletefotousingdelete,deleteFoto>>
+
+[[_swagger_ref-getpassportusingget]]
+=== <<_swagger_getpassportusingget,getPassport>>
+
+[[_swagger_ref-deletepassportusingdelete]]
+=== <<_swagger_deletepassportusingdelete,deletePassport>>
+
+[[_swagger_ref-getsnilsusingget]]
+=== <<_swagger_getsnilsusingget,getSnils>>
+
+[[_swagger_ref-deletesnilsusingdelete]]
+=== <<_swagger_deletesnilsusingdelete,deleteSnils>>
+
+[[_swagger_ref-setstatususingpost]]
+=== <<_swagger_setstatususingpost,setStatus>>
+
+[[_swagger_ref-searchrequestsusingget_1]]
+=== <<_swagger_searchrequestsusingget_1,searchRequests>>
+
+[[_swagger_ref-requestusingpost_1]]
+=== <<_swagger_requestusingpost_1,request>>
+
+[[_swagger_ref-getrequestusingget_1]]
+=== <<_swagger_getrequestusingget_1,getRequest>>
+
+[[_swagger_ref-requestusingput_1]]
+=== <<_swagger_requestusingput_1,request>>
+
+[[_swagger_ref-deleterequestusingdelete_1]]
+=== <<_swagger_deleterequestusingdelete_1,deleteRequest>>
+
+[[_swagger_ref-getaddressusingget_1]]
+=== <<_swagger_getaddressusingget_1,getAddress>>
+
+[[_swagger_ref-deleteaddressusingdelete_1]]
+=== <<_swagger_deleteaddressusingdelete_1,deleteAddress>>
+
+[[_swagger_ref-getfotousingget_1]]
+=== <<_swagger_getfotousingget_1,getFoto>>
+
+[[_swagger_ref-deletefotousingdelete_1]]
+=== <<_swagger_deletefotousingdelete_1,deleteFoto>>
+
+[[_swagger_ref-getpassportusingget_1]]
+=== <<_swagger_getpassportusingget_1,getPassport>>
+
+[[_swagger_ref-deletepassportusingdelete_1]]
+=== <<_swagger_deletepassportusingdelete_1,deletePassport>>
+
+[[_swagger_ref-getsnilsusingget_1]]
+=== <<_swagger_getsnilsusingget_1,getSnils>>
+
+[[_swagger_ref-deletesnilsusingdelete_1]]
+=== <<_swagger_deletesnilsusingdelete_1,deleteSnils>>
+
+[[_swagger_ref-setstatususingpost_1]]
+=== <<_swagger_setstatususingpost_1,setStatus>>
+
+[[_swagger_ref-syncdocumentsusingpost]]
+=== <<_swagger_syncdocumentsusingpost,syncDocuments>>
+
+[[_swagger_ref-mscatalogsyncusingget]]
+=== <<_swagger_mscatalogsyncusingget,msCatalogSync>>
+
+[[_swagger_ref-getdocumentbyrecordidusingget]]
+=== <<_swagger_getdocumentbyrecordidusingget,getDocumentByRecordId>>
+
+[[_swagger_ref-deletedocumentbyrecordidusingdelete]]
+=== <<_swagger_deletedocumentbyrecordidusingdelete,deleteDocumentByRecordId>>
+
+[[_swagger_ref-gettopdocumentbyemailusingget]]
+=== <<_swagger_gettopdocumentbyemailusingget,getTopDocumentByEmail>>
+
+[[_swagger_ref-gettopdocumentbydocidusingget]]
+=== <<_swagger_gettopdocumentbydocidusingget,getTopDocumentByDocId>>
+
+[[_swagger_ref-deletedocumentbydocidusingdelete]]
+=== <<_swagger_deletedocumentbydocidusingdelete,deleteDocumentByDocId>>
+
+[[_swagger_ref-mscatalogsyncusingget_2]]
+=== <<_swagger_mscatalogsyncusingget_2,msCatalogSync>>
+
+[[_swagger_ref-mscatalogsyncusingget_1]]
+=== <<_swagger_mscatalogsyncusingget_1,msCatalogSync>>
+
+[[_swagger_ref-getmsdocumentqueueinfousingget]]
+=== <<_swagger_getmsdocumentqueueinfousingget,getMsDocumentQueueInfo>>
+
+[[_swagger_ref-getnotificationsusingget]]
+=== <<_swagger_getnotificationsusingget,Получить все уведомления>>
+
+[[_swagger_ref-updatenotificationusingput]]
+=== <<_swagger_updatenotificationusingput,Обновить существующее уведомление>>
+
+[[_swagger_ref-createnotificationusingpost]]
+=== <<_swagger_createnotificationusingpost,Создать новое уведомление>>
+
+[[_swagger_ref-getnotificationusingget]]
+=== <<_swagger_getnotificationusingget,Получить уведомление по идентификатору>>
+
+[[_swagger_ref-deletenotificationusingdelete]]
+=== <<_swagger_deletenotificationusingdelete,Удалить уведомление>>
+
+[[_swagger_ref-getboundretailpointsusingget]]
+=== <<_swagger_getboundretailpointsusingget,Получить список точек связанных с уведомлением>>
+
+[[_swagger_ref-bindretailpointsusingpost]]
+=== <<_swagger_bindretailpointsusingpost,Привязать точки к уведомлению>>
+
+[[_swagger_ref-bindallretailpointsusingpost]]
+=== <<_swagger_bindallretailpointsusingpost,Привязать все точки к уведомлению>>
+
+[[_swagger_ref-unbindretailpointsusingpost]]
+=== <<_swagger_unbindretailpointsusingpost,Отвязать точки от уведомлению>>
+
+[[_swagger_ref-unbindallretailpointsusingpost]]
+=== <<_swagger_unbindallretailpointsusingpost,Отвязать все точки от уведомлению>>
+
+[[_swagger_ref-getregistrationusingget]]
+=== <<_swagger_getregistrationusingget,getRegistration>>
+
+[[_swagger_ref-deleteregistrationusingdelete]]
+=== <<_swagger_deleteregistrationusingdelete,deleteRegistration>>
+
+[[_swagger_ref-syncregistrationstateusingpost]]
+=== <<_swagger_syncregistrationstateusingpost,syncRegistrationState>>
+
+[[_swagger_ref-runsendingreportsusingpost]]
+=== <<_swagger_runsendingreportsusingpost,runSendingReports>>
+
+[[_swagger_ref-addemployeerecipientusingpost]]
+=== <<_swagger_addemployeerecipientusingpost,addEmployeeRecipient>>
+
+[[_swagger_ref-deleteemployeerecipientusingdelete]]
+=== <<_swagger_deleteemployeerecipientusingdelete,deleteEmployeeRecipient>>
+
+[[_swagger_ref-getlastsignrequestusingget]]
+=== <<_swagger_getlastsignrequestusingget,getLastSignRequest>>
+
+[[_swagger_ref-activatesignrequestapplicationusingpost]]
+=== <<_swagger_activatesignrequestapplicationusingpost,activateSignRequestApplication>>
+
+[[_swagger_ref-getsignrequesterrorsusingget]]
+=== <<_swagger_getsignrequesterrorsusingget,getSignRequestErrors>>
+
+[[_swagger_ref-hidesignrequestapplicationusingpost]]
+=== <<_swagger_hidesignrequestapplicationusingpost,hideSignRequestApplication>>
+
+[[_swagger_ref-showsignrequestapplicationusingpost]]
+=== <<_swagger_showsignrequestapplicationusingpost,showSignRequestApplication>>
+
+[[_swagger_ref-searchrequestsusingget_2]]
+=== <<_swagger_searchrequestsusingget_2,searchRequests>>
+
+[[_swagger_ref-requestusingpost_2]]
+=== <<_swagger_requestusingpost_2,request>>
+
+[[_swagger_ref-getrequestusingget_2]]
+=== <<_swagger_getrequestusingget_2,getRequest>>
+
+[[_swagger_ref-requestusingput_2]]
+=== <<_swagger_requestusingput_2,request>>
+
+[[_swagger_ref-deleterequestusingdelete_2]]
+=== <<_swagger_deleterequestusingdelete_2,deleteRequest>>
+
+[[_swagger_ref-setstatususingpost_2]]
+=== <<_swagger_setstatususingpost_2,setStatus>>
+
+[[_swagger_ref-changeblockingstateusingput]]
+=== <<_swagger_changeblockingstateusingput,changeBlockingState>>
+
+[[_swagger_ref-exportusercatalogusingget]]
+=== <<_swagger_exportusercatalogusingget,exportUserCatalog>>
+
+[[_swagger_ref-exportkktreportusingget]]
+=== <<_swagger_exportkktreportusingget,exportKktReport>>
+
+[[_swagger_ref-getkktsusingget]]
+=== <<_swagger_getkktsusingget,getKKTs>>
+
+[[_swagger_ref-setuserpasswordusingpost]]
+=== <<_swagger_setuserpasswordusingpost,setUserPassword>>
+
+[[_swagger_ref-getworkingassetsusingget]]
+=== <<_swagger_getworkingassetsusingget,getWorkingAssets>>
+
+[[_swagger_ref-getv2catalogusingget]]
+=== <<_swagger_getv2catalogusingget,getV2Catalog>>
+
+[[_swagger_ref-downloadusersalesreportusingget]]
+=== <<_swagger_downloadusersalesreportusingget,downloadUserSalesReport>>
+
+[[_swagger_ref-salesreportusingget]]
+=== <<_swagger_salesreportusingget,salesReport>>
+
+[[_swagger_ref-getshiftsusingget]]
+=== <<_swagger_getshiftsusingget,getShifts>>
+
+[[_swagger_ref-getusershiftdocusingget]]
+=== <<_swagger_getusershiftdocusingget,getUserShiftDoc>>
+
+[[_swagger_ref-getusershiftdocumentsusingget]]
+=== <<_swagger_getusershiftdocumentsusingget,getUserShiftDocuments>>
+
+[[_swagger_ref-getusershiftmoneydocumentsforuserusingget]]
+=== <<_swagger_getusershiftmoneydocumentsforuserusingget,getUserShiftMoneyDocumentsForUser>>
+
+[[_swagger_ref-userretailpointsusingget]]
+=== <<_swagger_userretailpointsusingget,userRetailPoints>>
+
+[[_swagger_ref-allusersusingget]]
+=== <<_swagger_allusersusingget,allUsers>>
+
+[[_swagger_ref-getretailpointusingget]]
+=== <<_swagger_getretailpointusingget,getRetailPoint>>
+
+[[_swagger_ref-storeretailpointsettingsusingput]]
+=== <<_swagger_storeretailpointsettingsusingput,storeRetailPointSettings>>
+
+[[_swagger_ref-enablealipaypaymentsettingsusingpost]]
+=== <<_swagger_enablealipaypaymentsettingsusingpost,enableAlipayPaymentSettings>>
+
+[[_swagger_ref-getshiftsusingget_1]]
+=== <<_swagger_getshiftsusingget_1,getShifts>>
+
+[[_swagger_ref-getshiftusingget]]
+=== <<_swagger_getshiftusingget,getShift>>
+
+[[_swagger_ref-getcashdocsusingget]]
+=== <<_swagger_getcashdocsusingget,getCashDocs>>
+
+[[_swagger_ref-getmoneydocsusingget]]
+=== <<_swagger_getmoneydocsusingget,getMoneyDocs>>
+
+[[_swagger_ref-registerwebuserusingpost]]
+=== <<_swagger_registerwebuserusingpost,registerWebUser>>
+
+[[_swagger_ref-setuseremailusingpost]]
+=== <<_swagger_setuseremailusingpost,setUserEmail>>
+
+[[_swagger_ref-setfeaturesetusingpost]]
+=== <<_swagger_setfeaturesetusingpost,setFeatureSet>>
+
+[[_swagger_ref-getintegrationsusingget]]
+=== <<_swagger_getintegrationsusingget,getIntegrations>>
+
+[[_swagger_ref-sendcredentialsnotificationusingpost]]
+=== <<_swagger_sendcredentialsnotificationusingpost,sendCredentialsNotification>>
+
+[[_swagger_ref-getcredentialsnotificationstateusingget]]
+=== <<_swagger_getcredentialsnotificationstateusingget,getCredentialsNotificationState>>
+
+[[_swagger_ref-setuserpasswordusingpost_1]]
+=== <<_swagger_setuserpasswordusingpost_1,setUserPassword>>
+
+[[_swagger_ref-setuserphoneusingpost]]
+=== <<_swagger_setuserphoneusingpost,setUserPhone>>
+
+[[_swagger_ref-addrolesusingpost]]
+=== <<_swagger_addrolesusingpost,addRoles>>
+
+[[_swagger_ref-deleterolesusingdelete]]
+=== <<_swagger_deleterolesusingdelete,deleteRoles>>
+
+[[_swagger_ref-getsessionusingget]]
+=== <<_swagger_getsessionusingget,getSession>>
+
+[[_swagger_ref-sendtemporarypasswordusingpost]]
+=== <<_swagger_sendtemporarypasswordusingpost,sendTemporaryPassword>>
+
+[[_swagger_ref-setusercompanynameusingpost]]
+=== <<_swagger_setusercompanynameusingpost,setUserCompanyName>>
+
+[[_swagger_ref-setuserusernameusingpost]]
+=== <<_swagger_setuserusernameusingpost,setUserUsername>>
+
+[[_swagger_ref-getuserusingget]]
+=== <<_swagger_getuserusingget,getUser>>
+
+[[_swagger_ref-getusersusingget]]
+=== <<_swagger_getusersusingget,getUsers>>
+
+

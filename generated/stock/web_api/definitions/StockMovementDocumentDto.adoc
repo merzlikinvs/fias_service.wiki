@@ -1,0 +1,25 @@
+
+[[_swagger_stockmovementdocumentdto]]
+=== StockMovementDocumentDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**id** +
+__обязательно__|string
+|**number** +
+__необязательно__|string
+|**providerName** +
+__необязательно__|string
+|**quantity** +
+__обязательно__|<<_swagger_quantity,Quantity>>
+|**shiftId** +
+__необязательно__|string
+|**sum** +
+__необязательно__|<<_swagger_money,Money>>
+|**type** +
+__обязательно__|enum (PROVIDER_SUPPLY, PROVIDER_RETURN, WRITE_OFF, INVENTORY, SALE, RETURN)
+|===
+
+
+

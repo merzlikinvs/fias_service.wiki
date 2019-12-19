@@ -1,0 +1,47 @@
+
+[[_swagger_createsubscriptionusingpost]]
+=== createSubscription
+....
+POST /v1/billing/subscriptions
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Body**|**createSubscriptionRequest** +
+__обязательно__|createSubscriptionRequest|<<_swagger_createsubscriptionrequest,CreateSubscriptionRequest>>
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_createsubscriptionresponse,CreateSubscriptionResponse>>
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `application/json`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-controller
+
+
+

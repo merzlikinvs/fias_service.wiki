@@ -1,0 +1,29 @@
+
+[[_swagger_definitions]]
+== Определения
+
+[[_swagger_ref-expiringfnresponse]]
+=== <<_swagger_expiringfnresponse,ExpiringFnResponse>>
+
+[[_swagger_ref-fiscalinfo]]
+=== <<_swagger_fiscalinfo,FiscalInfo>>
+
+[[_swagger_ref-kkminfodto]]
+=== <<_swagger_kkminfodto,KKMInfoDto>>
+
+[[_swagger_ref-kktmode]]
+=== <<_swagger_kktmode,KKTMode>>
+
+[[_swagger_ref-kktregistration]]
+=== <<_swagger_kktregistration,KKTRegistration>>
+
+[[_swagger_ref-kktdto]]
+=== <<_swagger_kktdto,KktDto>>
+
+[[_swagger_ref-ofd]]
+=== <<_swagger_ofd,OFD>>
+
+[[_swagger_ref-workmodes]]
+=== <<_swagger_workmodes,WorkModes>>
+
+

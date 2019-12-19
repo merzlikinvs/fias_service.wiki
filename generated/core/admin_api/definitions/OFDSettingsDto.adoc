@@ -1,0 +1,15 @@
+
+[[_swagger_ofdsettingsdto]]
+=== OFDSettingsDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**props** +
+__обязательно__|object
+|**senderAddress** +
+__необязательно__|string
+|===
+
+
+

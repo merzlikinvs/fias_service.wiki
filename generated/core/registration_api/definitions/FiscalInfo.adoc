@@ -1,0 +1,51 @@
+
+[[_swagger_fiscalinfo]]
+=== FiscalInfo
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**address** +
+__обязательно__|string
+|**firstStalledDocDate** +
+__необязательно__|string (date-time)
+|**firstStalledDocNum** +
+__необязательно__|integer (int32)
+|**fnErrors** +
+__обязательно__|< enum (EMERG_CRYPTO_REPLACE, CRYPTO_EOL, FN_MEM_OVERFLOW, OFD_TIMEOUT, FN_CRITICAL_ERROR) > array
+|**fnExpirationDate** +
+__обязательно__|string (date-time)
+|**fnNo** +
+__обязательно__|string
+|**inn** +
+__обязательно__|string
+|**jurAddress** +
+__необязательно__|string
+|**kktMode** +
+__необязательно__|<<_swagger_kktmode,KKTMode>>
+|**ofdChannel** +
+__необязательно__|string
+|**ofdHost** +
+__обязательно__|string
+|**ofdINN** +
+__обязательно__|string
+|**ofdName** +
+__необязательно__|string
+|**ofdPort** +
+__обязательно__|integer (int32)
+|**regDate** +
+__обязательно__|string (date-time)
+|**regDoneCnt** +
+__необязательно__|integer (int32)
+|**regNo** +
+__обязательно__|string
+|**regRemainsCnt** +
+__необязательно__|integer (int32)
+|**stalledDocCnt** +
+__обязательно__|integer (int32)
+|**taxCode** +
+__необязательно__|< enum (COMMON, SIMPLIFIED, SIMPLIFIED_WITH_EXPENSE, ENVD, COMMON_AGRICULTURAL, PATENT) > array
+|===
+
+
+

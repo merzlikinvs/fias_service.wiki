@@ -1,0 +1,33 @@
+
+[[_swagger_registrationkkminfodto]]
+=== RegistrationKKMInfoDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**agentTags** +
+__необязательно__|< string > array
+|**fnNo** +
+__необязательно__|string
+|**modelId** +
+__необязательно__|integer (int32)
+|**modelName** +
+__необязательно__|string
+|**platform** +
+__необязательно__|enum (ANDROID, WINDOWS, ATOL)
+|**props** +
+__обязательно__|object
+|**registeredCompanyName** +
+__необязательно__|string
+|**serialNo** +
+__необязательно__|string
+|**taxModes** +
+__необязательно__|< string > array
+|**vendorId** +
+__необязательно__|integer (int32)
+|**vendorName** +
+__необязательно__|string
+|===
+
+
+

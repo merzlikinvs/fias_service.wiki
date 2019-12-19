@@ -1,0 +1,19 @@
+
+[[_swagger_createchangefeaturesetrequestresponse]]
+=== CreateChangeFeatureSetRequestResponse
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**created** +
+__необязательно__|Дата создания заявки|string (date-time)
+|**currentFeatureSet** +
+__необязательно__|Тарифный план на момент отправки заявки|enum (basic, start, standard)
+|**paymentPeriod** +
+__необязательно__|Период оплаты|enum (EVERY_MONTH, EVERY_SIX_MONTHS, EVERY_YEAR)
+|**requestedFeatureSet** +
+__необязательно__|Желаемый тарифный план|enum (basic, start, standard)
+|===
+
+
+

@@ -1,0 +1,23 @@
+
+[[_swagger_billingaccountwithsubscriptions]]
+=== BillingAccountWithSubscriptions
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**companyName** +
+__обязательно__|string
+|**id** +
+__обязательно__|string
+|**inn** +
+__обязательно__|string
+|**kpp** +
+__необязательно__|string
+|**recurrentPaymentEnabled** +
+__обязательно__|boolean
+|**subscriptions** +
+__обязательно__|< <<_swagger_subscription,Subscription>> > array
+|===
+
+
+

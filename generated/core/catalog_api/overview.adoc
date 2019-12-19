@@ -1,0 +1,26 @@
+= AvanPOS REST API
+
+
+[[_swagger_overview]]
+== Обзор
+REST API for work with AvanPOS:Middle server
+
+
+=== Информация о версии
+[%hardbreaks]
+__Версия__ : 1.0
+
+
+=== Схема URI
+[%hardbreaks]
+__Узел__ : localhost:8080
+__Основной путь__ : /
+
+
+=== Теги
+
+* catalog-controller : Catalog Controller
+* catalog-v-2-controller : Catalog V 2 Controller
+
+
+

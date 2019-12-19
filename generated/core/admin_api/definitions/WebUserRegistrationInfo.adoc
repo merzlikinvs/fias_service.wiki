@@ -1,0 +1,31 @@
+
+[[_swagger_webuserregistrationinfo]]
+=== WebUserRegistrationInfo
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**email** +
+__обязательно__|**Шаблон** : `"^(?!.*[А-Яа-я]).*$"`|string
+|**password** +
+__необязательно__||string
+|**userName** +
+__необязательно__||string
+|**userCompanyName** +
+__необязательно__||string
+|**phone** +
+__необязательно__||string
+|**captcha** +
+__необязательно__||string
+|**msIntegrationEnabled** +
+__необязательно__||boolean
+|**msLogin** +
+__необязательно__||string
+|**msPassword** +
+__необязательно__||string
+|**vendorId** +
+__необязательно__||string
+|===
+
+
+

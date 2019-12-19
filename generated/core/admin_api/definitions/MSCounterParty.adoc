@@ -1,0 +1,79 @@
+
+[[_swagger_mscounterparty]]
+=== MSCounterParty
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**accountId** +
+__необязательно__||string
+|**accounts** +
+__необязательно__||<<_d3b79cc69d92a9929575f72993f02748,MSList«MSAccount»>>
+|**actualAddress** +
+__необязательно__||string
+|**archived** +
+__обязательно__||boolean
+|**attributes** +
+__необязательно__||< <<_swagger_msattribute,MSAttribute>> > array
+|**certificateDate** +
+__необязательно__|**Пример** : `"yyyy-MM-dd HH:mm:ss"`|string
+|**certificateNumber** +
+__необязательно__||string
+|**code** +
+__необязательно__||string
+|**companyType** +
+__необязательно__||enum (legal, entrepreneur, individual)
+|**contactpersons** +
+__необязательно__||<<_c7b95c9c79eaa9d327341b17d13eb903,MSList«MSContactPerson»>>
+|**description** +
+__необязательно__||string
+|**discounts** +
+__необязательно__||<<_4304e36421f987c4e97873e0a8243f08,MSList«MSDiscount»>>
+|**email** +
+__необязательно__||string
+|**externalCode** +
+__необязательно__||string
+|**fax** +
+__необязательно__||string
+|**group** +
+__необязательно__||<<_swagger_msgroup,MSGroup>>
+|**id** +
+__необязательно__||string
+|**inn** +
+__необязательно__||string
+|**kpp** +
+__необязательно__||string
+|**legalAddress** +
+__необязательно__||string
+|**legalTitle** +
+__необязательно__||string
+|**meta** +
+__необязательно__||<<_swagger_msmetadata,MSMetaData>>
+|**mobile** +
+__необязательно__||string
+|**name** +
+__необязательно__||string
+|**ogrn** +
+__необязательно__||string
+|**ogrnip** +
+__необязательно__||string
+|**okpo** +
+__необязательно__||string
+|**owner** +
+__необязательно__||object
+|**phone** +
+__необязательно__||string
+|**shared** +
+__обязательно__||boolean
+|**syncId** +
+__необязательно__||string
+|**tags** +
+__необязательно__||< string > array
+|**updated** +
+__необязательно__|**Пример** : `"yyyy-MM-dd HH:mm:ss"`|string
+|**version** +
+__необязательно__||integer (int32)
+|===
+
+
+

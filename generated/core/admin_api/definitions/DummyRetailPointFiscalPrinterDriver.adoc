@@ -1,0 +1,18 @@
+
+[[_swagger_dummyretailpointfiscalprinterdriver]]
+=== DummyRetailPointFiscalPrinterDriver
+[%hardbreaks]
+__Полиморфизм__ : Структура
+
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**protocol** +
+__необязательно__|string
+|**protocolByDelegate** +
+__необязательно__|string
+|===
+
+
+

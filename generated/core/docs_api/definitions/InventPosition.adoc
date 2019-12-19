@@ -1,0 +1,95 @@
+
+[[_swagger_inventposition]]
+=== InventPosition
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**agentInformation** +
+__необязательно__|<<_swagger_inventorypositionagentinformation,InventoryPositionAgentInformation>>
+|**alcoholType** +
+__необязательно__|enum (NO_ALCOHOL, LIGHT_ALCOHOL, ALCOHOL)
+|**allNoModifiers** +
+__необязательно__|< <<_swagger_goodmodifier,GoodModifier>> > array
+|**appliedModifiers** +
+__необязательно__|< <<_swagger_inventposition,InventPosition>> > array
+|**barcode** +
+__необязательно__|string
+|**baseGoodMinPrice** +
+__необязательно__|number
+|**baseGoodPrice** +
+__необязательно__|number
+|**basePrice** +
+__необязательно__|number
+|**baseQuantity** +
+__необязательно__|number
+|**baseSum** +
+__необязательно__|number
+|**bottleBarcodes** +
+__необязательно__|< string > array
+|**calculatedUnitPriceWithModifiers** +
+__необязательно__|number
+|**customsDeclarationNumber** +
+__необязательно__|string
+|**description** +
+__необязательно__|string
+|**discPercent** +
+__необязательно__|number
+|**discSum** +
+__необязательно__|number
+|**discounts** +
+__необязательно__|< <<_swagger_discountdoc,DiscountDoc>> > array
+|**goodBaseSum** +
+__необязательно__|number
+|**goodDiscSum** +
+__необязательно__|number
+|**goodPosSum** +
+__необязательно__|number
+|**id** +
+__обязательно__|string
+|**insurancePolicyNum** +
+__необязательно__|string
+|**inventCode** +
+__необязательно__|string
+|**inventoryType** +
+__необязательно__|enum (INVENTORY, FREE_SALE, PREPAID, PREPAID_CORRECTION, TOBACCO, OPERATION, SERVICE, OTHER_EXCISABLE, ALCOHOL, LIGHT_ALCOHOL, INTELLECTUAL_ACTIVITY, GAMBLING_BET, GAMBLING_PRIZE, LOTTERY, LOTTERY_PRIZE, PAYMENT, AGENT_COMISSION, COMPOSITE, ANOTHER, PROPERTY_RIGHT, NON_OPERATING_GAIN, INSURANCE_PREMIUM, INSURANCE_SERVICE, SALES_TAX, RESORT_FEE)
+|**itemType** +
+__необязательно__|enum (INVENTORY, FREE_SALE, PREPAID, PREPAID_CORRECTION, INSURANCE)
+|**measure** +
+__необязательно__|enum (pcs, kg, ltr, m, m2, m3, h, other)
+|**minPrice** +
+__необязательно__|number
+|**modifierGroupName** +
+__необязательно__|string
+|**name** +
+__необязательно__|string
+|**originCountryCode** +
+__необязательно__|string
+|**paymentMethod** +
+__необязательно__|enum (FULL_PREPAYMENT, PREPAYMENT, ADVANCE, FULL_PAYMENT, PARTIAL_PAYMENT, CREDIT, CREDIT_PAYMENT)
+|**posNum** +
+__необязательно__|integer (int32)
+|**posSum** +
+__необязательно__|number
+|**price** +
+__необязательно__|number
+|**quantity** +
+__обязательно__|number
+|**taxMode** +
+__необязательно__|enum (COMMON, SIMPLIFIED, SIMPLIFIED_WITH_EXPENSE, ENVD, COMMON_AGRICULTURAL, PATENT)
+|**type** +
+__необязательно__|enum (MAIN, SINGLE_MODIFIER, OPTIONAL_MODIFIER, OPTIONAL_NO_MODIFIER)
+|**userCode** +
+__необязательно__|string
+|**vatRevision** +
+__необязательно__|string
+|**vatTag** +
+__необязательно__|enum (1102, 1103, 1104, 1105, 1106, 1107)
+|**vatValue** +
+__необязательно__|number
+|**volume** +
+__необязательно__|number
+|===
+
+
+

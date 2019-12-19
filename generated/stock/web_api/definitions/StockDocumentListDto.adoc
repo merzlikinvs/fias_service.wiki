@@ -1,0 +1,25 @@
+
+[[_swagger_stockdocumentlistdto]]
+=== StockDocumentListDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**createDateTime** +
+__обязательно__|string (date-time)
+|**id** +
+__обязательно__|string
+|**number** +
+__необязательно__|string
+|**providerName** +
+__необязательно__|string
+|**status** +
+__обязательно__|enum (DRAFT, CLOSED)
+|**sum** +
+__необязательно__|<<_swagger_money,Money>>
+|**type** +
+__обязательно__|enum (PROVIDER_SUPPLY, PROVIDER_RETURN, WRITE_OFF, INVENTORY)
+|===
+
+
+

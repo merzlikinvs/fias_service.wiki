@@ -1,0 +1,31 @@
+
+[[_swagger_getkktregistrationusingget_1]]
+=== getKKTRegistration
+....
+GET /v1/kkt-registration
+....
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_kktregistration,KKTRegistration>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* kkt-controller
+
+
+

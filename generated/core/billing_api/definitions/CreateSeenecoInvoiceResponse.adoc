@@ -1,0 +1,13 @@
+
+[[_swagger_createseenecoinvoiceresponse]]
+=== CreateSeenecoInvoiceResponse
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**invoiceLink** +
+__обязательно__|string
+|===
+
+
+

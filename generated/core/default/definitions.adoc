@@ -1,0 +1,260 @@
+
+[[_swagger_definitions]]
+== Определения
+
+[[_swagger_ref-address]]
+=== <<_swagger_address,Address>>
+
+[[_swagger_ref-alcoholtimerestritiondto]]
+=== <<_swagger_alcoholtimerestritiondto,AlcoholTimeRestritionDto>>
+
+[[_swagger_ref-alipaypayment]]
+=== <<_swagger_alipaypayment,AlipayPayment>>
+
+[[_swagger_ref-alipaypaymentdetails]]
+=== <<_swagger_alipaypaymentdetails,AlipayPaymentDetails>>
+
+[[_swagger_ref-alipayproxysettings]]
+=== <<_swagger_alipayproxysettings,AlipayProxySettings>>
+
+[[_swagger_ref-bluetoothdatachanneldto]]
+=== <<_swagger_bluetoothdatachanneldto,BluetoothDataChannelDto>>
+
+[[_swagger_ref-cashdocagentinformation]]
+=== <<_swagger_cashdocagentinformation,CashDocAgentInformation>>
+
+[[_swagger_ref-cashdocagentinformationdto]]
+=== <<_swagger_cashdocagentinformationdto,CashDocAgentInformationDto>>
+
+[[_swagger_ref-cashdocdto]]
+=== <<_swagger_cashdocdto,CashDocDto>>
+
+[[_swagger_ref-cashdocfiscalinfo]]
+=== <<_swagger_cashdocfiscalinfo,CashDocFiscalInfo>>
+
+[[_swagger_ref-checksettingsdto]]
+=== <<_swagger_checksettingsdto,CheckSettingsDto>>
+
+[[_swagger_ref-clientinformation]]
+=== <<_swagger_clientinformation,ClientInformation>>
+
+[[_swagger_ref-clientinformationdto]]
+=== <<_swagger_clientinformationdto,ClientInformationDto>>
+
+[[_swagger_ref-command]]
+=== <<_swagger_command,Command>>
+
+[[_swagger_ref-commandadd]]
+=== <<_swagger_commandadd,CommandAdd>>
+
+[[_swagger_ref-commandclear]]
+=== <<_swagger_commandclear,CommandClear>>
+
+[[_swagger_ref-commanddelete]]
+=== <<_swagger_commanddelete,CommandDelete>>
+
+[[_swagger_ref-contractor]]
+=== <<_swagger_contractor,Contractor>>
+
+[[_swagger_ref-correctiondocdto]]
+=== <<_swagger_correctiondocdto,CorrectionDocDto>>
+
+[[_swagger_ref-datachanneldto]]
+=== <<_swagger_datachanneldto,DataChannelDto>>
+
+[[_swagger_ref-discountdoc]]
+=== <<_swagger_discountdoc,DiscountDoc>>
+
+[[_swagger_ref-dummydatachanneldto]]
+=== <<_swagger_dummydatachanneldto,DummyDataChannelDto>>
+
+[[_swagger_ref-dummyretailpointfiscalprinterdriverdto]]
+=== <<_swagger_dummyretailpointfiscalprinterdriverdto,DummyRetailPointFiscalPrinterDriverDto>>
+
+[[_swagger_ref-egaissettingsdto]]
+=== <<_swagger_egaissettingsdto,EGAISSettingsDto>>
+
+[[_swagger_ref-emuldatachanneldto]]
+=== <<_swagger_emuldatachanneldto,EmulDataChannelDto>>
+
+[[_swagger_ref-externalpaymentdetails]]
+=== <<_swagger_externalpaymentdetails,ExternalPaymentDetails>>
+
+[[_swagger_ref-fiscalinfo]]
+=== <<_swagger_fiscalinfo,FiscalInfo>>
+
+[[_swagger_ref-generalpayment]]
+=== <<_swagger_generalpayment,GeneralPayment>>
+
+[[_swagger_ref-goodmodifier]]
+=== <<_swagger_goodmodifier,GoodModifier>>
+
+[[_swagger_ref-hardwaresettingsdto]]
+=== <<_swagger_hardwaresettingsdto,HardwareSettingsDto>>
+
+[[_swagger_ref-hotkeygroup]]
+=== <<_swagger_hotkeygroup,HotKeyGroup>>
+
+[[_swagger_ref-ingenico]]
+=== <<_swagger_ingenico,Ingenico>>
+
+[[_swagger_ref-ingenicopaymentsdetails]]
+=== <<_swagger_ingenicopaymentsdetails,IngenicoPaymentsDetails>>
+
+[[_swagger_ref-inventitem]]
+=== <<_swagger_inventitem,InventItem>>
+
+[[_swagger_ref-inventitemgroup]]
+=== <<_swagger_inventitemgroup,InventItemGroup>>
+
+[[_swagger_ref-inventmodifiergroup]]
+=== <<_swagger_inventmodifiergroup,InventModifierGroup>>
+
+[[_swagger_ref-inventposition]]
+=== <<_swagger_inventposition,InventPosition>>
+
+[[_swagger_ref-inventpositiondto]]
+=== <<_swagger_inventpositiondto,InventPositionDto>>
+
+[[_swagger_ref-inventorypositionagentinformation]]
+=== <<_swagger_inventorypositionagentinformation,InventoryPositionAgentInformation>>
+
+[[_swagger_ref-inventorypositionagentinformationdto]]
+=== <<_swagger_inventorypositionagentinformationdto,InventoryPositionAgentInformationDto>>
+
+[[_swagger_ref-item2grouplink]]
+=== <<_swagger_item2grouplink,Item2GroupLink>>
+
+[[_swagger_ref-kkminfo]]
+=== <<_swagger_kkminfo,KKMInfo>>
+
+[[_swagger_ref-kktmode]]
+=== <<_swagger_kktmode,KKTMode>>
+
+[[_swagger_ref-loyaltysystemdata]]
+=== <<_swagger_loyaltysystemdata,LoyaltySystemData>>
+
+[[_swagger_ref-moneydocdto]]
+=== <<_swagger_moneydocdto,MoneyDocDto>>
+
+[[_swagger_ref-moneyposition]]
+=== <<_swagger_moneyposition,MoneyPosition>>
+
+[[_swagger_ref-ofdsettingsdto]]
+=== <<_swagger_ofdsettingsdto,OFDSettingsDto>>
+
+[[_swagger_ref-objectid]]
+=== <<_swagger_objectid,ObjectId>>
+
+[[_swagger_ref-orderdto]]
+=== <<_swagger_orderdto,OrderDto>>
+
+[[_swagger_ref-orderinfo]]
+=== <<_swagger_orderinfo,OrderInfo>>
+
+[[_swagger_ref-ordersettingsdto]]
+=== <<_swagger_ordersettingsdto,OrderSettingsDto>>
+
+[[_swagger_ref-possysteminfodto]]
+=== <<_swagger_possysteminfodto,POSSystemInfoDto>>
+
+[[_cc9a277c2de697fe148a053188b9519c]]
+=== <<_16ee07114febb19f172d7417d981df9e,PageResponse«CashDocDto»>>
+
+[[_9d36e918b60f263513c077716a225938]]
+=== <<_cbfa94049f45c84febdfb26a36fe969b,PageResponse«MoneyDocDto»>>
+
+[[_73f83dc8af1ff470507e40c51616347f]]
+=== <<_ad231738c6de7fa4acc7b9e0425b53e2,PageResponse«OrderDto»>>
+
+[[_412ae5c15472222e19ac6eecee25461f]]
+=== <<_f72bfdfdc32a7bd2c871c95ac0454786,PageResponse«ShiftDocDto»>>
+
+[[_swagger_ref-paymepayment]]
+=== <<_swagger_paymepayment,PaymePayment>>
+
+[[_swagger_ref-paymepaymentsdetails]]
+=== <<_swagger_paymepaymentsdetails,PaymePaymentsDetails>>
+
+[[_swagger_ref-paymentdetails]]
+=== <<_swagger_paymentdetails,PaymentDetails>>
+
+[[_swagger_ref-payments]]
+=== <<_swagger_payments,Payments>>
+
+[[_swagger_ref-pluggablepaymentdetails]]
+=== <<_swagger_pluggablepaymentdetails,PluggablePaymentDetails>>
+
+[[_swagger_ref-prepaid]]
+=== <<_swagger_prepaid,Prepaid>>
+
+[[_swagger_ref-printersettingsdto]]
+=== <<_swagger_printersettingsdto,PrinterSettingsDto>>
+
+[[_swagger_ref-processingsettingsdto]]
+=== <<_swagger_processingsettingsdto,ProcessingSettingsDto>>
+
+[[_swagger_ref-programmablefield]]
+=== <<_swagger_programmablefield,ProgrammableField>>
+
+[[_swagger_ref-registrationkkminfodto]]
+=== <<_swagger_registrationkkminfodto,RegistrationKKMInfoDto>>
+
+[[_swagger_ref-requestinfo]]
+=== <<_swagger_requestinfo,RequestInfo>>
+
+[[_swagger_ref-retailpointatolfiscalprinterdriverdto]]
+=== <<_swagger_retailpointatolfiscalprinterdriverdto,RetailPointAtolFiscalPrinterDriverDto>>
+
+[[_swagger_ref-retailpointfiscalprinterdriverdto]]
+=== <<_swagger_retailpointfiscalprinterdriverdto,RetailPointFiscalPrinterDriverDto>>
+
+[[_swagger_ref-retailpointfiscalprinterdto]]
+=== <<_swagger_retailpointfiscalprinterdto,RetailPointFiscalPrinterDto>>
+
+[[_swagger_ref-retailpointinfo]]
+=== <<_swagger_retailpointinfo,RetailPointInfo>>
+
+[[_swagger_ref-retailpointlight]]
+=== <<_swagger_retailpointlight,RetailPointLight>>
+
+[[_swagger_ref-retailpointsettingsdto]]
+=== <<_swagger_retailpointsettingsdto,RetailPointSettingsDto>>
+
+[[_swagger_ref-reverseposition]]
+=== <<_swagger_reverseposition,ReversePosition>>
+
+[[_swagger_ref-scalesettingsdto]]
+=== <<_swagger_scalesettingsdto,ScaleSettingsDto>>
+
+[[_swagger_ref-serialdatachanneldto]]
+=== <<_swagger_serialdatachanneldto,SerialDataChannelDto>>
+
+[[_swagger_ref-shiftdocdto]]
+=== <<_swagger_shiftdocdto,ShiftDocDto>>
+
+[[_swagger_ref-shifttotals]]
+=== <<_swagger_shifttotals,ShiftTotals>>
+
+[[_swagger_ref-simplediscount]]
+=== <<_swagger_simplediscount,SimpleDiscount>>
+
+[[_2e0f1e35faf914522eead91852a9cc86]]
+=== <<_16b68dfbc8f32b785c7c2c6f254beddd,Stream«Command»>>
+
+[[_16c93c6e643f3f992d70c5f540a01223]]
+=== <<_91c20a2135380ffc2ed7261eb8dc73fc,Stream«OrderDto»>>
+
+[[_793cb1743b9283d7c9875de7898dad02]]
+=== <<_583fccbff5d151cb147e24cf9b2e9508,Stream«RetailPointInfo»>>
+
+[[_19cb2442e44868c179b1f58f48bbb346]]
+=== <<_2e891ee0fa144262281f6f42517cd58e,Stream«RetailPointLight»>>
+
+[[_swagger_ref-tcpdatachanneldto]]
+=== <<_swagger_tcpdatachanneldto,TcpDataChannelDto>>
+
+[[_swagger_ref-timeperioddto]]
+=== <<_swagger_timeperioddto,TimePeriodDto>>
+
+

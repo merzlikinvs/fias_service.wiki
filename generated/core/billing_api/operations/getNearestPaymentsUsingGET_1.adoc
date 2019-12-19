@@ -1,0 +1,31 @@
+
+[[_swagger_getnearestpaymentsusingget_1]]
+=== Получить список ближайших списаний
+....
+GET /v1/billing/nearestPayments
+....
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|< <<_swagger_billingnearestpaymentdto,BillingNearestPaymentDTO>> > array
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-controller
+
+
+

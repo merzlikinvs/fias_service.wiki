@@ -1,0 +1,16 @@
+
+[[_swagger_createchangefeaturesetrequestrequest]]
+=== CreateChangeFeatureSetRequestRequest
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**paymentPeriod** +
+__необязательно__|Период оплаты|enum (EVERY_MONTH, EVERY_SIX_MONTHS, EVERY_YEAR)
+|**requestedFeatureSet** +
+__необязательно__|Желаемый тарифный план +
+**Шаблон** : `"^(standard)"`|string
+|===
+
+
+

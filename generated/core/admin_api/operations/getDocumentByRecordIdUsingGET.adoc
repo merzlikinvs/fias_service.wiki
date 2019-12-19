@@ -1,0 +1,41 @@
+
+[[_swagger_getdocumentbyrecordidusingget]]
+=== getDocumentByRecordId
+....
+GET /v1/admin/moysklad/backlog/doc/record/{recordId}
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Path**|**recordId** +
+__обязательно__|recordId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_msdoc,MSDoc>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* admin-moy-sklad-backlog-controller
+
+
+

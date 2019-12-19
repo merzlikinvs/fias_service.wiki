@@ -1,0 +1,17 @@
+
+[[_86b76b9a028c6c62315cddfa24261c2b]]
+=== PageResponse«BillingBalanceEventDTO»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**data** +
+__необязательно__|< <<_swagger_billingbalanceeventdto,BillingBalanceEventDTO>> > array
+|**pos** +
+__обязательно__|integer (int32)
+|**total_count** +
+__обязательно__|integer (int64)
+|===
+
+
+

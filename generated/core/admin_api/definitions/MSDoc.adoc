@@ -1,0 +1,71 @@
+
+[[_swagger_msdoc]]
+=== MSDoc
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**accountId** +
+__необязательно__||string
+|**agent** +
+__необязательно__||<<_swagger_msperson,MSPerson>>
+|**agentAccount** +
+__необязательно__||<<_swagger_msaccount,MSAccount>>
+|**applicable** +
+__необязательно__||boolean
+|**archived** +
+__обязательно__||boolean
+|**attributes** +
+__необязательно__||< <<_swagger_msattribute,MSAttribute>> > array
+|**code** +
+__необязательно__||string
+|**contract** +
+__необязательно__||<<_swagger_msobject,MSObject>>
+|**deleted** +
+__необязательно__|**Пример** : `"yyyy-MM-dd HH:mm:ss"`|string
+|**description** +
+__необязательно__||string
+|**externalCode** +
+__необязательно__||string
+|**group** +
+__необязательно__||<<_swagger_msgroup,MSGroup>>
+|**id** +
+__необязательно__||string
+|**meta** +
+__необязательно__||<<_swagger_msmetadata,MSMetaData>>
+|**moment** +
+__необязательно__|**Пример** : `"yyyy-MM-dd HH:mm:ss"`|string
+|**name** +
+__необязательно__||string
+|**organization** +
+__необязательно__||<<_swagger_msorganization,MSOrganization>>
+|**organizationAccount** +
+__необязательно__||<<_swagger_msaccount,MSAccount>>
+|**owner** +
+__необязательно__||object
+|**project** +
+__необязательно__||<<_swagger_msobject,MSObject>>
+|**retailStore** +
+__необязательно__||<<_swagger_msretailstore,MSRetailStore>>
+|**shared** +
+__обязательно__||boolean
+|**state** +
+__необязательно__||<<_swagger_msstate,MSState>>
+|**store** +
+__необязательно__||<<_swagger_msstore,MSStore>>
+|**sum** +
+__необязательно__||number
+|**syncId** +
+__необязательно__||string
+|**updated** +
+__необязательно__|**Пример** : `"yyyy-MM-dd HH:mm:ss"`|string
+|**vatEnabled** +
+__необязательно__||boolean
+|**vatIncluded** +
+__необязательно__||boolean
+|**version** +
+__необязательно__||integer (int32)
+|===
+
+
+

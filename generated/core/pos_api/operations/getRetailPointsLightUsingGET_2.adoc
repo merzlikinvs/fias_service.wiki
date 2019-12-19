@@ -1,0 +1,31 @@
+
+[[_swagger_getretailpointslightusingget_2]]
+=== getRetailPointsLight
+....
+GET /v2/retail-points
+....
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_2e891ee0fa144262281f6f42517cd58e,Stream«RetailPointLight»>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* retail-point-v-2-controller
+
+
+

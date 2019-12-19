@@ -1,0 +1,7 @@
+
+[[_swagger_inputstream]]
+=== InputStream
+__Тип__ : object
+
+
+

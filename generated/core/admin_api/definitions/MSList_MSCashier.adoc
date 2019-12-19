@@ -1,0 +1,17 @@
+
+[[_bc85dd78dd1d481d638fd6c5622d6cf8]]
+=== MSList«MSCashier»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**context** +
+__необязательно__|object
+|**meta** +
+__необязательно__|<<_swagger_mslistmetadata,MSListMetaData>>
+|**rows** +
+__необязательно__|< <<_swagger_mscashier,MSCashier>> > array
+|===
+
+
+

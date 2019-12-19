@@ -1,0 +1,31 @@
+
+[[_swagger_cashdocfiscalinfo]]
+=== CashDocFiscalInfo
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**checkNumber** +
+__обязательно__|integer (int32)
+|**checkType** +
+__обязательно__|enum (SALE, RETURN, RETURN_BY_SALE, SALE_BY_SOFT)
+|**date** +
+__обязательно__|string
+|**fnDocMark** +
+__обязательно__|integer (int64)
+|**fnDocNumber** +
+__обязательно__|integer (int32)
+|**fnNumber** +
+__обязательно__|string
+|**kktNumber** +
+__обязательно__|string
+|**qr** +
+__необязательно__|string
+|**shiftNumber** +
+__обязательно__|integer (int32)
+|**sum** +
+__обязательно__|number
+|===
+
+
+

@@ -1,0 +1,53 @@
+
+[[_swagger_storekkminfousingput_1]]
+=== Сохранить фискальную информацию по кассе
+....
+PUT /v1/retail-point/{retailPointId}/kkm
+....
+
+
+==== Описание
+Доступно только точкам
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Body**|**kkmInfo** +
+__обязательно__|kkmInfo|<<_swagger_kkminfodto,KKMInfoDto>>
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_kkminfodto,KKMInfoDto>>
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `application/json`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* kkm-controller
+
+
+

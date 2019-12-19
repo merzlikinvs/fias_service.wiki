@@ -1,0 +1,17 @@
+
+[[_16ee07114febb19f172d7417d981df9e]]
+=== PageResponse«CashDocDto»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**data** +
+__необязательно__|< <<_swagger_cashdocdto,CashDocDto>> > array
+|**pos** +
+__обязательно__|integer (int32)
+|**total_count** +
+__обязательно__|integer (int64)
+|===
+
+
+

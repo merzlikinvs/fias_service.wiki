@@ -1,0 +1,31 @@
+
+[[_swagger_billingsubscriptionpaymentdto]]
+=== BillingSubscriptionPaymentDTO
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**accountId** +
+__обязательно__|string
+|**clientDocNum** +
+__обязательно__|string
+|**id** +
+__обязательно__|string
+|**initialPayment** +
+__обязательно__|boolean
+|**orderDate** +
+__обязательно__|string (date-time)
+|**orderNumber** +
+__обязательно__|string
+|**paymentDate** +
+__обязательно__|string (date-time)
+|**paymentDocNum** +
+__обязательно__|string
+|**recurrent** +
+__обязательно__|boolean
+|**sum** +
+__обязательно__|number
+|===
+
+
+

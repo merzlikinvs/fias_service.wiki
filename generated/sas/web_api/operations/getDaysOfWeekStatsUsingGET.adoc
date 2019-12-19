@@ -1,0 +1,40 @@
+
+[[_swagger_getdaysofweekstatsusingget]]
+=== getDaysOfWeekStats
+....
+GET /v1/retail-point/{retailPointId}/stats/days
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Query**|**beginDate** +
+__обязательно__|beginDate|string (date-time)
+|**Query**|**endDate** +
+__обязательно__|endDate|string (date-time)
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_daysofweekstatistics,DaysOfWeekStatistics>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Теги
+
+* statistic-controller
+
+
+

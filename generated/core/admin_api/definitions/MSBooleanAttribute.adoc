@@ -1,0 +1,25 @@
+
+[[_swagger_msbooleanattribute]]
+=== MSBooleanAttribute
+[%hardbreaks]
+__Полиморфизм__ : Наследование
+__Дискриминатор__ : type
+
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**id** +
+__обязательно__|string
+|**meta** +
+__обязательно__|<<_swagger_msmetadata,MSMetaData>>
+|**name** +
+__обязательно__|string
+|**type** +
+__необязательно__|string
+|**value** +
+__необязательно__|boolean
+|===
+
+
+

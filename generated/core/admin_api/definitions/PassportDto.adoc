@@ -1,0 +1,21 @@
+
+[[_swagger_passportdto]]
+=== PassportDto
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**date** +
+__обязательно__||string (date-time)
+|**issuedBy** +
+__обязательно__|**Шаблон** : `"^.{0,200}$"`|string
+|**number** +
+__обязательно__||string
+|**serial** +
+__обязательно__||string
+|**unit** +
+__обязательно__|**Шаблон** : `"\\d{3}-\\d{3}"`|string
+|===
+
+
+

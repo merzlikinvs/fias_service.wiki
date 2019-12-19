@@ -1,0 +1,23 @@
+= API Модулькассы
+
+
+[[_overview]]
+== Обзор
+API сервера Модулькассы
+
+=== Пути
+[%hardbreaks]
+__Host__ : my.modulkassa.ru
+__BasePath__ : /
+
+=== Consumes
+
+* `application/json`
+
+
+=== Produces
+
+* `application/json`
+
+
+

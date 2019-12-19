@@ -1,0 +1,15 @@
+
+[[_swagger_integrationdto]]
+=== IntegrationDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**enabled** +
+__обязательно__|boolean
+|**name** +
+__обязательно__|string
+|===
+
+
+

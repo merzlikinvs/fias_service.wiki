@@ -1,0 +1,37 @@
+
+[[_swagger_url]]
+=== URL
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**authority** +
+__необязательно__|string
+|**content** +
+__необязательно__|object
+|**defaultPort** +
+__необязательно__|integer (int32)
+|**deserializedFields** +
+__необязательно__|<<_swagger_urlstreamhandler,URLStreamHandler>>
+|**file** +
+__необязательно__|string
+|**host** +
+__необязательно__|string
+|**path** +
+__необязательно__|string
+|**port** +
+__необязательно__|integer (int32)
+|**protocol** +
+__необязательно__|string
+|**query** +
+__необязательно__|string
+|**ref** +
+__необязательно__|string
+|**serializedHashCode** +
+__необязательно__|integer (int32)
+|**userInfo** +
+__необязательно__|string
+|===
+
+
+

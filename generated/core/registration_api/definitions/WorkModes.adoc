@@ -1,0 +1,23 @@
+
+[[_swagger_workmodes]]
+=== WorkModes
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**automaticMode** +
+__обязательно__|boolean
+|**encryption** +
+__обязательно__|boolean
+|**offlineMode** +
+__обязательно__|boolean
+|**onlinePaymentsMode** +
+__обязательно__|boolean
+|**servicesUseMode** +
+__обязательно__|boolean
+|**strictFormMode** +
+__обязательно__|boolean
+|===
+
+
+

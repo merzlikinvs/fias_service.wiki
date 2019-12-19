@@ -1,0 +1,15 @@
+
+[[_swagger_kktregistration]]
+=== KKTRegistration
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**ofds** +
+__необязательно__|< <<_swagger_ofd,OFD>> > array
+|**workModes** +
+__необязательно__|<<_swagger_workmodes,WorkModes>>
+|===
+
+
+

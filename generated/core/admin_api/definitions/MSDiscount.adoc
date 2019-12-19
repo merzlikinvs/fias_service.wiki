@@ -1,0 +1,21 @@
+
+[[_swagger_msdiscount]]
+=== MSDiscount
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**accountId** +
+__необязательно__|string
+|**attributes** +
+__необязательно__|< <<_swagger_msattribute,MSAttribute>> > array
+|**id** +
+__необязательно__|string
+|**meta** +
+__необязательно__|<<_swagger_msmetadata,MSMetaData>>
+|**owner** +
+__необязательно__|object
+|===
+
+
+

@@ -1,0 +1,81 @@
+
+[[_swagger_msorganization]]
+=== MSOrganization
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**accountId** +
+__необязательно__||string
+|**accounts** +
+__необязательно__||<<_d3b79cc69d92a9929575f72993f02748,MSList«MSAccount»>>
+|**actualAddress** +
+__необязательно__||string
+|**archived** +
+__обязательно__||boolean
+|**attributes** +
+__необязательно__||< <<_swagger_msattribute,MSAttribute>> > array
+|**certificateDate** +
+__необязательно__|**Пример** : `"yyyy-MM-dd HH:mm:ss"`|string
+|**certificateNumber** +
+__необязательно__||string
+|**code** +
+__необязательно__||string
+|**companyType** +
+__необязательно__||enum (legal, entrepreneur, individual)
+|**description** +
+__необязательно__||string
+|**egaisEnable** +
+__необязательно__||boolean
+|**email** +
+__необязательно__||string
+|**externalCode** +
+__необязательно__||string
+|**fax** +
+__необязательно__||string
+|**fsrarId** +
+__необязательно__||string
+|**group** +
+__необязательно__||<<_swagger_msgroup,MSGroup>>
+|**id** +
+__необязательно__||string
+|**inn** +
+__необязательно__||string
+|**kpp** +
+__необязательно__||string
+|**legalAddress** +
+__необязательно__||string
+|**legalTitle** +
+__необязательно__||string
+|**meta** +
+__необязательно__||<<_swagger_msmetadata,MSMetaData>>
+|**mobile** +
+__необязательно__||string
+|**name** +
+__необязательно__||string
+|**ogrn** +
+__необязательно__||string
+|**ogrnip** +
+__необязательно__||string
+|**okpo** +
+__необязательно__||string
+|**owner** +
+__необязательно__||object
+|**payerVat** +
+__необязательно__||boolean
+|**phone** +
+__необязательно__||string
+|**shared** +
+__обязательно__||boolean
+|**syncId** +
+__необязательно__||string
+|**updated** +
+__необязательно__|**Пример** : `"yyyy-MM-dd HH:mm:ss"`|string
+|**utmUrl** +
+__необязательно__||string
+|**version** +
+__необязательно__||integer (int32)
+|===
+
+
+

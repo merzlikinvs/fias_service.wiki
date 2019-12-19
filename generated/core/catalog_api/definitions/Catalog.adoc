@@ -1,0 +1,15 @@
+
+[[_swagger_catalog]]
+=== Catalog
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**id** +
+__обязательно__|string
+|**name** +
+__обязательно__|string
+|===
+
+
+

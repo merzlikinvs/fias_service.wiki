@@ -1,0 +1,19 @@
+
+[[_swagger_stockprovider]]
+=== StockProvider
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**address** +
+__необязательно__|string
+|**id** +
+__обязательно__|string
+|**inn** +
+__необязательно__|string
+|**name** +
+__обязательно__|string
+|===
+
+
+

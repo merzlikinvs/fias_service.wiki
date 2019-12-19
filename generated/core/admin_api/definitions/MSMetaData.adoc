@@ -1,0 +1,19 @@
+
+[[_swagger_msmetadata]]
+=== MSMetaData
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**href** +
+__необязательно__|string
+|**mediaType** +
+__необязательно__|string
+|**metadataHref** +
+__необязательно__|string
+|**type** +
+__необязательно__|string
+|===
+
+
+

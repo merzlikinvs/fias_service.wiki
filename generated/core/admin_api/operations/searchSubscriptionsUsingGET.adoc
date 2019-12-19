@@ -1,0 +1,47 @@
+
+[[_swagger_searchsubscriptionsusingget]]
+=== searchSubscriptions
+....
+GET /v1/admin/billing/account
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Query**|**count** +
+__необязательно__|count|integer (int32)|`10`
+|**Query**|**q** +
+__необязательно__|q|string|
+|**Query**|**recurrentPayment** +
+__необязательно__|recurrentPayment|boolean|
+|**Query**|**start** +
+__необязательно__|start|integer (int32)|`0`
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_2f8158a765a4e484ceb468fdcb94ec0b,PageResponse«BillingAccountWithSubscriptions»>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-account-admin-controller
+
+
+

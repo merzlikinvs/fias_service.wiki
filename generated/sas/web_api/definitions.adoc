@@ -1,0 +1,32 @@
+
+[[_swagger_definitions]]
+== Определения
+
+[[_swagger_ref-cashiersstatistics]]
+=== <<_swagger_cashiersstatistics,CashiersStatistics>>
+
+[[_swagger_ref-daysofweekstatistics]]
+=== <<_swagger_daysofweekstatistics,DaysOfWeekStatistics>>
+
+[[_swagger_ref-detailsstatistics]]
+=== <<_swagger_detailsstatistics,DetailsStatistics>>
+
+[[_swagger_ref-hoursofdaystatistics]]
+=== <<_swagger_hoursofdaystatistics,HoursOfDayStatistics>>
+
+[[_swagger_ref-inventoriesstatistics]]
+=== <<_swagger_inventoriesstatistics,InventoriesStatistics>>
+
+[[_swagger_ref-record]]
+=== <<_swagger_record,Record>>
+
+[[_swagger_ref-retailpointstate]]
+=== <<_swagger_retailpointstate,RetailPointState>>
+
+[[_swagger_ref-salesreport]]
+=== <<_swagger_salesreport,SalesReport>>
+
+[[_swagger_ref-summarystatistics]]
+=== <<_swagger_summarystatistics,SummaryStatistics>>
+
+

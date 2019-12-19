@@ -1,0 +1,19 @@
+
+[[_swagger_hardwaresettingsdto]]
+=== HardwareSettingsDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**printerSettings** +
+__необязательно__|<<_swagger_printersettingsdto,PrinterSettingsDto>>
+|**processing** +
+__необязательно__|<<_swagger_processingsettingsdto,ProcessingSettingsDto>>
+|**props** +
+__обязательно__|object
+|**scales** +
+__необязательно__|<<_swagger_scalesettingsdto,ScaleSettingsDto>>
+|===
+
+
+

@@ -1,0 +1,17 @@
+
+[[_swagger_datetimefieldtype]]
+=== DateTimeFieldType
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**durationType** +
+__необязательно__|<<_swagger_durationfieldtype,DurationFieldType>>
+|**name** +
+__необязательно__|string
+|**rangeDurationType** +
+__необязательно__|<<_swagger_durationfieldtype,DurationFieldType>>
+|===
+
+
+

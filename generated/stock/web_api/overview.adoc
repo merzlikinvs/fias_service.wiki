@@ -1,0 +1,39 @@
+= Stock service REST API
+
+
+[[_swagger_overview]]
+== Обзор
+REST API for work with AvanPOS:Middle server
+
+
+=== Информация о версии
+[%hardbreaks]
+__Версия__ : 1.0
+
+
+=== Схема URI
+[%hardbreaks]
+__Узел__ : localhost:8086
+__Основной путь__ : /
+
+
+=== Теги
+
+* stock-balance-changes-controller : Stock Balance Changes Controller
+* stock-balance-controller : Stock Balance Controller
+* stock-balance-integration-controller : Stock Balance Integration Controller
+* stock-document-controller : Stock Document Controller
+* stock-movement-controller : Stock Movement Controller
+
+
+=== Принимает
+
+* `application/json`
+
+
+=== Возвращает
+
+* `application/json`
+
+
+

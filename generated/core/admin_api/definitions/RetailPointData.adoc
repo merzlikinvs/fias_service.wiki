@@ -1,0 +1,41 @@
+
+[[_swagger_retailpointdata]]
+=== RetailPointData
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**address** +
+__обязательно__|string
+|**alipayEnabled** +
+__обязательно__|boolean
+|**amountAvgDoc** +
+__обязательно__|number
+|**amountPerDay** +
+__обязательно__|number
+|**amountPerMonth** +
+__обязательно__|number
+|**category** +
+__обязательно__|enum (FOOD_SHOP, FAST_FOOD_RESTAURANT, BEAUTY_SALON, CAR_PARTS_STORE, ELECTRONIC_EQUIPMENT_STORE, CLOSING_STORE, COSMETICS_STORE, FLOWER_SHOP, GIFT_SHOP, HOUSEWARES_STORE, FURNITURE_STORE, OTHER_EDUCATIONAL_SERVICE, TOY_STORE, GYM, TRAVEL_AGENCY, SPORT_SHOP, CAR_REPAIR, TABACCO_STORE, COURIER_SERVICE, HOTEL, FAST_FOOD, RESTAURANT, OTHER)
+|**checkHeader** +
+__необязательно__|string
+|**dayOffs** +
+__обязательно__|< enum (MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY) > array
+|**foreignCardsPercent** +
+__обязательно__|integer (int32)
+|**fullAddress** +
+__необязательно__|<<_swagger_address,Address>>
+|**name** +
+__обязательно__|string
+|**otherCategory** +
+__необязательно__|string
+|**posCount** +
+__обязательно__|integer (int32)
+|**website** +
+__необязательно__|string
+|**workTimes** +
+__обязательно__|string
+|===
+
+
+

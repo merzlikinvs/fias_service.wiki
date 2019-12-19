@@ -1,0 +1,21 @@
+
+[[_swagger_signrequestapplication]]
+=== SignRequestApplication
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**inn** +
+__обязательно__||string
+|**legalAddress** +
+__обязательно__||<<_swagger_fiasaddressdto,FIASAddressDto>>
+|**member** +
+__обязательно__||<<_swagger_memberdto,MemberDto>>
+|**physicalAddress** +
+__обязательно__||<<_swagger_fiasaddressdto,FIASAddressDto>>
+|**pinCode** +
+__обязательно__|**Шаблон** : `"\\d{6}"`|string
+|===
+
+
+

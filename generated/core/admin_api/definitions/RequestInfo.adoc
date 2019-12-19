@@ -1,0 +1,31 @@
+
+[[_swagger_requestinfo]]
+=== RequestInfo
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**id** +
+__обязательно__|<<_swagger_objectid,ObjectId>>
+|**requestDate** +
+__обязательно__|string (date-time)
+|**posVersion** +
+__необязательно__|string
+|**request** +
+__обязательно__|string
+|**userAgent** +
+__необязательно__|string
+|**remoteUser** +
+__необязательно__|string
+|**responseStatus** +
+__необязательно__|integer (int32)
+|**execTime** +
+__необязательно__|integer (int64)
+|**handlerMethod** +
+__необязательно__|string
+|**remoteAddress** +
+__необязательно__|string
+|===
+
+
+

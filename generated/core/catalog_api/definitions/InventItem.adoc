@@ -1,0 +1,88 @@
+
+[[_swagger_inventitem]]
+=== InventItem
+[%hardbreaks]
+__Полиморфизм__ : Структура
+
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**accountingQuantity** +
+__необязательно__||number
+|**additionalPrices** +
+__необязательно__||< <<_swagger_additionalprice,AdditionalPrice>> > array
+|**alcVolume** +
+__необязательно__||number
+|**alcoholType** +
+__необязательно__||enum (NO_ALCOHOL, LIGHT_ALCOHOL, ALCOHOL)
+|**articul** +
+__необязательно__||string
+|**barcode** +
+__необязательно__||string
+|**barcodes** +
+__необязательно__||< <<_swagger_barcode,Barcode>> > array
+|**defaultQuantity** +
+__необязательно__||number
+|**deptCode** +
+__необязательно__||integer (int32)
+|**extendedOptions** +
+__необязательно__||string
+|**groupId** +
+__необязательно__||string
+|**groupName** +
+__необязательно__||string
+|**inventCode** +
+__необязательно__|**Шаблон** : `"[a-zA-Zа-яА-Я0-9-_.~]+"`|string
+|**inventGroup** +
+__необязательно__||string
+|**inventoryType** +
+__необязательно__||enum (INVENTORY, FREE_SALE, PREPAID, PREPAID_CORRECTION, TOBACCO, OPERATION, SERVICE, OTHER_EXCISABLE, ALCOHOL, LIGHT_ALCOHOL, INTELLECTUAL_ACTIVITY, GAMBLING_BET, GAMBLING_PRIZE, LOTTERY, LOTTERY_PRIZE, PAYMENT, AGENT_COMISSION, COMPOSITE, ANOTHER, PROPERTY_RIGHT, NON_OPERATING_GAIN, INSURANCE_PREMIUM, INSURANCE_SERVICE, SALES_TAX, RESORT_FEE)
+|**isService** +
+__необязательно__||boolean
+|**itemType** +
+__необязательно__||enum (INVENTORY, FREE_SALE, PREPAID, PREPAID_CORRECTION, INSURANCE)
+|**measure** +
+__необязательно__||enum (pcs, kg, ltr, m, m2, m3, h, other)
+|**minPrice** +
+__необязательно__|**Максимальное значение** : `10000000000000000000`|number
+|**minimalStockBalance** +
+__необязательно__||number
+|**name** +
+__необязательно__||string
+|**optionalModifiers** +
+__необязательно__||< <<_swagger_goodmodifier,GoodModifier>> > array
+|**optionalNoModifiers** +
+__необязательно__||< <<_swagger_goodmodifier,GoodModifier>> > array
+|**options** +
+__необязательно__||<<_swagger_inventoptions,InventOptions>>
+|**packCapacity** +
+__необязательно__||number
+|**packingMode** +
+__необязательно__||enum (IS_PACK, NEED_PACK)
+|**price** +
+__необязательно__|**Максимальное значение** : `10000000000000000000`|number
+|**priceTagBarcode** +
+__необязательно__||string
+|**printText** +
+__необязательно__||string
+|**productVCode** +
+__необязательно__||integer (int32)
+|**requiredModifiers** +
+__необязательно__||< <<_swagger_modifiergroup,ModifierGroup>> > array
+|**sellRestrictPeriods** +
+__необязательно__||< <<_swagger_sellrestrictperiod,SellRestrictPeriod>> > array
+|**separateModifiers** +
+__обязательно__||boolean
+|**shortName** +
+__необязательно__||string
+|**taxMode** +
+__необязательно__||enum (COMMON, SIMPLIFIED, SIMPLIFIED_WITH_EXPENSE, ENVD, COMMON_AGRICULTURAL, PATENT)
+|**vatTag** +
+__необязательно__||enum (1102, 1103, 1104, 1105, 1106, 1107)
+|**volume** +
+__необязательно__||number
+|===
+
+
+

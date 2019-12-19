@@ -1,0 +1,23 @@
+
+[[_swagger_stockdocumentitemdto]]
+=== StockDocumentItemDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**factBalance** +
+__обязательно__|<<_swagger_quantity,Quantity>>
+|**inventory** +
+__обязательно__|<<_swagger_inventoryitem,InventoryItem>>
+|**planBalance** +
+__обязательно__|<<_swagger_quantity,Quantity>>
+|**price** +
+__обязательно__|<<_swagger_money,Money>>
+|**quantity** +
+__обязательно__|<<_swagger_quantity,Quantity>>
+|**sum** +
+__обязательно__|<<_swagger_money,Money>>
+|===
+
+
+

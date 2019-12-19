@@ -1,0 +1,29 @@
+= AvanPOS REST API
+
+
+[[_swagger_overview]]
+== Обзор
+REST API for work with AvanPOS:Middle server
+
+
+=== Информация о версии
+[%hardbreaks]
+__Версия__ : 1.0
+
+
+=== Схема URI
+[%hardbreaks]
+__Узел__ : localhost:8080
+__Основной путь__ : /
+
+
+=== Теги
+
+* billing-account-controller : Billing Account Controller
+* billing-controller : Billing Controller
+* billing-invoice-controller : Billing Invoice Controller
+* billing-partner-sales-controller : Billing Partner Sales Controller
+* billing-sync-error-controller : Billing Sync Error Controller
+
+
+

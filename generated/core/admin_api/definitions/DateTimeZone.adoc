@@ -1,0 +1,15 @@
+
+[[_swagger_datetimezone]]
+=== DateTimeZone
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**fixed** +
+__необязательно__|boolean
+|**id** +
+__необязательно__|string
+|===
+
+
+

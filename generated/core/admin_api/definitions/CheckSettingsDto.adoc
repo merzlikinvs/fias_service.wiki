@@ -1,0 +1,19 @@
+
+[[_swagger_checksettingsdto]]
+=== CheckSettingsDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**footerText** +
+__необязательно__|< string > array
+|**headerText** +
+__необязательно__|< string > array
+|**printCheckLink** +
+__необязательно__|boolean
+|**props** +
+__обязательно__|object
+|===
+
+
+

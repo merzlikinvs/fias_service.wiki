@@ -1,0 +1,44 @@
+
+[[_swagger_paths]]
+== Пути
+
+[[_swagger_ref-downloadsalesreportusingget]]
+=== <<_swagger_downloadsalesreportusingget,downloadSalesReport>>
+
+[[_swagger_ref-salesreportusingget]]
+=== <<_swagger_salesreportusingget,salesReport>>
+
+[[_swagger_ref-downloadsalesreportusingget_1]]
+=== <<_swagger_downloadsalesreportusingget_1,downloadSalesReport>>
+
+[[_swagger_ref-salesreportusingget_1]]
+=== <<_swagger_salesreportusingget_1,salesReport>>
+
+[[_swagger_ref-getcashiersstatsusingget]]
+=== <<_swagger_getcashiersstatsusingget,getCashiersStats>>
+
+[[_swagger_ref-getretailpointstateusingget]]
+=== <<_swagger_getretailpointstateusingget,getRetailPointState>>
+
+[[_swagger_ref-getdaysofweekstatsusingget]]
+=== <<_swagger_getdaysofweekstatsusingget,getDaysOfWeekStats>>
+
+[[_swagger_ref-getdetailsstatsusingget]]
+=== <<_swagger_getdetailsstatsusingget,getDetailsStats>>
+
+[[_swagger_ref-downloadusingget]]
+=== <<_swagger_downloadusingget,download>>
+
+[[_swagger_ref-gethoursofdaystatsusingget]]
+=== <<_swagger_gethoursofdaystatsusingget,getHoursOfDayStats>>
+
+[[_swagger_ref-getinventoriesstatsusingget]]
+=== <<_swagger_getinventoriesstatsusingget,getInventoriesStats>>
+
+[[_swagger_ref-getsummarystatsusingget_1]]
+=== <<_swagger_getsummarystatsusingget_1,getSummaryStats>>
+
+[[_swagger_ref-statusreportusingget]]
+=== <<_swagger_statusreportusingget,statusReport>>
+
+

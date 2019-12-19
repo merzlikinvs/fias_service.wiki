@@ -1,0 +1,49 @@
+
+[[_swagger_fiasaddressdto]]
+=== FIASAddressDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**address** +
+__необязательно__|string
+|**block** +
+__необязательно__|string
+|**block_type** +
+__необязательно__|string
+|**building** +
+__необязательно__|string
+|**city** +
+__необязательно__|string
+|**city_type** +
+__необязательно__|string
+|**fias_id** +
+__необязательно__|string
+|**flat** +
+__необязательно__|string
+|**flat_type** +
+__необязательно__|string
+|**house** +
+__необязательно__|string
+|**house_type** +
+__необязательно__|string
+|**input_type** +
+__необязательно__|enum (SUGGEST, MANUAL)
+|**kladr_id** +
+__необязательно__|string
+|**latitude** +
+__необязательно__|string
+|**longitude** +
+__необязательно__|string
+|**postal_code** +
+__необязательно__|string
+|**region** +
+__необязательно__|string
+|**settlement** +
+__необязательно__|string
+|**street** +
+__необязательно__|string
+|===
+
+
+

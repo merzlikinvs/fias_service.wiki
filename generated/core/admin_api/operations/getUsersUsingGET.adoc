@@ -1,0 +1,49 @@
+
+[[_swagger_getusersusingget]]
+=== getUsers
+....
+GET /v2/admin/users
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Query**|**count** +
+__необязательно__|count|integer (int32)|`10`
+|**Query**|**q** +
+__необязательно__|q|string|
+|**Query**|**sortDirection** +
+__необязательно__|sortDirection|string|`"asc"`
+|**Query**|**sortField** +
+__необязательно__|sortField|string|`"creationDate"`
+|**Query**|**start** +
+__необязательно__|start|integer (int32)|`0`
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_e68675c3274d7ab1ed0e17775adc3ad1,PageResponse«UserDto»>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* admin-v-2-controller
+
+
+

@@ -1,0 +1,27 @@
+
+[[_swagger_address]]
+=== Address
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**address** +
+__необязательно__|string
+|**block** +
+__необязательно__|string
+|**city** +
+__необязательно__|string
+|**custom** +
+__необязательно__|boolean
+|**flat** +
+__необязательно__|string
+|**house** +
+__необязательно__|string
+|**region** +
+__необязательно__|string
+|**street** +
+__необязательно__|string
+|===
+
+
+

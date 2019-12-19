@@ -1,0 +1,43 @@
+
+[[_swagger_deleteinvoiceusingdelete]]
+=== deleteInvoice
+....
+DELETE /v1/billing/control/invoice
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Query**|**id** +
+__обязательно__|id|string
+|**Query**|**invoiceId** +
+__обязательно__|invoiceId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|< string, string > map
+|**204**|No Content|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-controller
+
+
+

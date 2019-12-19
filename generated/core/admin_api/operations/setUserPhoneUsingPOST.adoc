@@ -1,0 +1,49 @@
+
+[[_swagger_setuserphoneusingpost]]
+=== setUserPhone
+....
+POST /v2/admin/user/{email}/phone
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Path**|**email** +
+__обязательно__|email|string
+|**Body**|**phoneDto** +
+__обязательно__|phoneDto|<<_swagger_phonedto,PhoneDto>>
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|Без содержимого
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `application/json`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* admin-v-2-user-controller
+
+
+

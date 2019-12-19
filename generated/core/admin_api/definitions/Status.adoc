@@ -1,0 +1,13 @@
+
+[[_swagger_status]]
+=== Status
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**msg** +
+__обязательно__|string
+|===
+
+
+

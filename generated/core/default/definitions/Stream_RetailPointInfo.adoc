@@ -1,0 +1,13 @@
+
+[[_583fccbff5d151cb147e24cf9b2e9508]]
+=== Stream«RetailPointInfo»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**parallel** +
+__необязательно__|boolean
+|===
+
+
+

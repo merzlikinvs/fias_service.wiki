@@ -1,0 +1,79 @@
+
+[[_swagger_inventoriesstatistics]]
+=== InventoriesStatistics
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**avgCashSum** +
+__обязательно__|number
+|**cashDocCount** +
+__обязательно__|integer (int32)
+|**count** +
+__обязательно__|integer (int32)
+|**data** +
+__обязательно__|< <<_swagger_record,Record>> > array
+|**moneyDocCount** +
+__обязательно__|integer (int32)
+|**percentReturnsByCard** +
+__обязательно__|number
+|**percentReturnsByCash** +
+__обязательно__|number
+|**percentSalesByCard** +
+__обязательно__|number
+|**percentSalesByCash** +
+__обязательно__|number
+|**returnsDocCount** +
+__обязательно__|integer (int32)
+|**sumCashDrawerAfterClose** +
+__обязательно__|number
+|**sumCorrectionIn** +
+__обязательно__|number
+|**sumCorrectionOut** +
+__обязательно__|number
+|**sumMoneyIn** +
+__обязательно__|number
+|**sumMoneyOut** +
+__обязательно__|number
+|**sumMoneyTotal** +
+__обязательно__|number
+|**sumReturns** +
+__обязательно__|number
+|**sumReturnsByCard** +
+__обязательно__|number
+|**sumReturnsByCash** +
+__обязательно__|number
+|**sumReturnsByPrepaid** +
+__обязательно__|number
+|**sumSales** +
+__обязательно__|number
+|**sumSalesByCard** +
+__обязательно__|number
+|**sumSalesByCash** +
+__обязательно__|number
+|**sumSalesByPrepaid** +
+__обязательно__|number
+|**sumSalesTotal** +
+__обязательно__|number
+|**sumSalesTotalByCard** +
+__обязательно__|number
+|**sumSalesTotalByCash** +
+__обязательно__|number
+|**sumSalesTotalByPrepaid** +
+__обязательно__|number
+|**sumTotal** +
+__обязательно__|number
+|**sumTotalByCard** +
+__обязательно__|number
+|**sumTotalByCash** +
+__обязательно__|number
+|**sumTotalByPrepaid** +
+__обязательно__|number
+|**totalCount** +
+__обязательно__|integer (int64)
+|**totalDocCount** +
+__обязательно__|integer (int32)
+|===
+
+
+

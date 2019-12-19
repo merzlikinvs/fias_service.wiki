@@ -1,0 +1,53 @@
+
+[[_swagger_mscontactperson]]
+=== MSContactPerson
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**accountId** +
+__необязательно__||string
+|**agent** +
+__необязательно__||<<_swagger_mscounterparty,MSCounterParty>>
+|**archived** +
+__обязательно__||boolean
+|**attributes** +
+__необязательно__||< <<_swagger_msattribute,MSAttribute>> > array
+|**code** +
+__необязательно__||string
+|**description** +
+__необязательно__||string
+|**email** +
+__необязательно__||string
+|**externalCode** +
+__необязательно__||string
+|**fax** +
+__необязательно__||string
+|**group** +
+__необязательно__||<<_swagger_msgroup,MSGroup>>
+|**id** +
+__необязательно__||string
+|**meta** +
+__необязательно__||<<_swagger_msmetadata,MSMetaData>>
+|**mobile** +
+__необязательно__||string
+|**name** +
+__необязательно__||string
+|**owner** +
+__необязательно__||object
+|**phone** +
+__необязательно__||string
+|**position** +
+__необязательно__||string
+|**shared** +
+__обязательно__||boolean
+|**syncId** +
+__необязательно__||string
+|**updated** +
+__необязательно__|**Пример** : `"yyyy-MM-dd HH:mm:ss"`|string
+|**version** +
+__необязательно__||integer (int32)
+|===
+
+
+

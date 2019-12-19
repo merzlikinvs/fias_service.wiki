@@ -1,0 +1,54 @@
+
+[[_swagger_findusingget_1]]
+=== find
+....
+GET /v1/retail-point/{retailPointId}/documents
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Query**|**count** +
+__необязательно__|count|integer (int32)|`50`
+|**Query**|**from** +
+__необязательно__|from|string (date)|
+|**Query**|**provider** +
+__необязательно__|provider|string|
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string|
+|**Query**|**sortDirection** +
+__необязательно__|sortDirection|string|`"asc"`
+|**Query**|**sortField** +
+__необязательно__|sortField|string|`"createDateTime"`
+|**Query**|**start** +
+__необязательно__|start|integer (int32)|`0`
+|**Query**|**status** +
+__необязательно__|status|enum (DRAFT, CLOSED)|
+|**Query**|**to** +
+__необязательно__|to|string (date)|
+|**Query**|**types** +
+__необязательно__|types|< enum (PROVIDER_SUPPLY, PROVIDER_RETURN, WRITE_OFF, INVENTORY) > array(multi)|
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_452cda550452213f29d827da5e48f051,PageResponse«StockDocumentListDto»>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Теги
+
+* stock-document-controller
+
+
+

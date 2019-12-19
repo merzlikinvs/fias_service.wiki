@@ -1,0 +1,57 @@
+
+[[_swagger_requestusingput_1]]
+=== request
+....
+PUT /v1/admin/light-start/request/{requestId}
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**FormData**|**address** +
+__необязательно__|address|file
+|**FormData**|**foto** +
+__необязательно__|foto|file
+|**FormData**|**passport** +
+__необязательно__|passport|file
+|**Body**|**request** +
+__обязательно__|request|<<_swagger_lightstartrequestrequest,LightStartRequestRequest>>
+|**Path**|**requestId** +
+__обязательно__|requestId|string
+|**FormData**|**snils** +
+__необязательно__|snils|file
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_lightstartrequestresponse,LightStartRequestResponse>>
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `multipart/form-data`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* light-start-admin-controller
+
+
+

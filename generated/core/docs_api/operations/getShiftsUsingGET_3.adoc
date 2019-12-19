@@ -1,0 +1,51 @@
+
+[[_swagger_getshiftsusingget_3]]
+=== Получить постранично список смен
+....
+GET /v1/retail-point/{retailPointId}/shift
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Query**|**count** +
+__необязательно__|Кол-во документов на странице|integer (int32)|`1000`
+|**Query**|**onlyFiscal** +
+__необязательно__|Возвращать только смены с признаком fiscalInfo|boolean|`"false"`
+|**Path**|**retailPointId** +
+__необязательно__|Идентификатор точки|string|
+|**Query**|**sortDirection** +
+__необязательно__|Порядок сортировки|string|`"asc"`
+|**Query**|**sortField** +
+__необязательно__|Поле сортировки|string|`"shiftNum"`
+|**Query**|**start** +
+__необязательно__|Индекс документа с которого начинается страница|integer (int32)|`0`
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_f72bfdfdc32a7bd2c871c95ac0454786,PageResponse«ShiftDocDto»>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* shift-doc-v-1-controller
+
+
+

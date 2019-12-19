@@ -1,0 +1,21 @@
+
+[[_swagger_stockbalancedto]]
+=== StockBalanceDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**balance** +
+__обязательно__|<<_swagger_quantity,Quantity>>
+|**inventoryCode** +
+__обязательно__|string
+|**inventoryMeasure** +
+__необязательно__|enum (pcs, kg, ltr, m, m2, m3, h, other)
+|**inventoryMinimalBalance** +
+__обязательно__|<<_swagger_quantity,Quantity>>
+|**inventoryName** +
+__необязательно__|string
+|===
+
+
+

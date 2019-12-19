@@ -1,0 +1,69 @@
+
+[[_swagger_lightstartrequestresponse]]
+=== LightStartRequestResponse
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**adminMessage** +
+__необязательно__|string
+|**agentTags** +
+__необязательно__|< enum (BANK_PAY_AGENT, BANK_PAY_SUBAGENT, PAY_AGENT, PAY_SUBAGENT, ATTORNEY, COMMISSION_AGENT, AGENT) > array
+|**courierEnabled** +
+__обязательно__|boolean
+|**courierPlace** +
+__необязательно__|string
+|**created** +
+__обязательно__|string (date-time)
+|**docs** +
+__обязательно__|<<_swagger_lightstartrequestdocsdto,LightStartRequestDocsDto>>
+|**email** +
+__необязательно__|string
+|**exciseEnabled** +
+__обязательно__|boolean
+|**executor** +
+__необязательно__|string
+|**fiscalServiceEnabled** +
+__обязательно__|boolean
+|**id** +
+__обязательно__|string
+|**inn** +
+__необязательно__|string
+|**kpp** +
+__необязательно__|string
+|**mobileRetailPoint** +
+__обязательно__|boolean
+|**mobileRetailPointPlace** +
+__необязательно__|string
+|**otherPhysicalRetailPointPlace** +
+__необязательно__|string
+|**personConsent** +
+__обязательно__|boolean
+|**phone** +
+__необязательно__|string
+|**physicalRetailPoint** +
+__обязательно__|boolean
+|**physicalRetailPointPlace** +
+__необязательно__|string
+|**retailPointAddress** +
+__необязательно__|string
+|**retailPointFullAddress** +
+__необязательно__|<<_swagger_address,Address>>
+|**retailPointName** +
+__необязательно__|string
+|**servicesOnlyEnabled** +
+__обязательно__|boolean
+|**status** +
+__обязательно__|enum (NEW, PROCESSING, DONE)
+|**taxModes** +
+__обязательно__|< enum (COMMON, SIMPLIFIED, SIMPLIFIED_WITH_EXPENSE, ENVD, COMMON_AGRICULTURAL, PATENT) > array
+|**vatTag** +
+__необязательно__|enum (1102, 1103, 1104, 1105, 1106, 1107)
+|**website** +
+__необязательно__|string
+|**whiteLabel** +
+__необязательно__|string
+|===
+
+
+

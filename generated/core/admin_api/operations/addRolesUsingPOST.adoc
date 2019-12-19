@@ -1,0 +1,49 @@
+
+[[_swagger_addrolesusingpost]]
+=== addRoles
+....
+POST /v2/admin/user/{email}/role
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Path**|**email** +
+__обязательно__|email|string
+|**Body**|**roles** +
+__обязательно__|roles|< string > array
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_user,User>>
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `application/json`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* admin-v-2-user-controller
+
+
+

@@ -1,0 +1,50 @@
+
+[[_swagger_paths]]
+== Пути
+
+[[_swagger_ref-getnotificationsusingget_3]]
+=== <<_swagger_getnotificationsusingget_3,Получить все уведомления>>
+
+[[_swagger_ref-updatenotificationusingput_2]]
+=== <<_swagger_updatenotificationusingput_2,Обновить существующее уведомление>>
+
+[[_swagger_ref-createnotificationusingpost_2]]
+=== <<_swagger_createnotificationusingpost_2,Создать новое уведомление>>
+
+[[_swagger_ref-getnotificationusingget_2]]
+=== <<_swagger_getnotificationusingget_2,Получить уведомление по идентификатору>>
+
+[[_swagger_ref-deletenotificationusingdelete_2]]
+=== <<_swagger_deletenotificationusingdelete_2,Удалить уведомление>>
+
+[[_swagger_ref-getboundretailpointsusingget_2]]
+=== <<_swagger_getboundretailpointsusingget_2,Получить список точек связанных с уведомлением>>
+
+[[_swagger_ref-bindretailpointsusingpost_2]]
+=== <<_swagger_bindretailpointsusingpost_2,Привязать точки к уведомлению>>
+
+[[_swagger_ref-bindallretailpointsusingpost_2]]
+=== <<_swagger_bindallretailpointsusingpost_2,Привязать все точки к уведомлению>>
+
+[[_swagger_ref-unbindretailpointsusingpost_2]]
+=== <<_swagger_unbindretailpointsusingpost_2,Отвязать точки от уведомлению>>
+
+[[_swagger_ref-unbindallretailpointsusingpost_2]]
+=== <<_swagger_unbindallretailpointsusingpost_2,Отвязать все точки от уведомлению>>
+
+[[_swagger_ref-sendaccountnotificationsusingpost_2]]
+=== <<_swagger_sendaccountnotificationsusingpost_2,sendAccountNotifications>>
+
+[[_swagger_ref-sendnotificationsusingpost_2]]
+=== <<_swagger_sendnotificationsusingpost_2,sendNotifications>>
+
+[[_swagger_ref-getnotificationsusingget_4]]
+=== <<_swagger_getnotificationsusingget_4,Инкрементальное получение уведомлений>>
+
+[[_swagger_ref-sendcredentialsnotificationusingpost_2]]
+=== <<_swagger_sendcredentialsnotificationusingpost_2,sendCredentialsNotification>>
+
+[[_swagger_ref-getcredentialsnotificationstateusingget_2]]
+=== <<_swagger_getcredentialsnotificationstateusingget_2,getCredentialsNotificationState>>
+
+

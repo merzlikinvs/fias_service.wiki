@@ -1,0 +1,37 @@
+
+[[_swagger_shifttotals]]
+=== ShiftTotals
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**cashIns** +
+__обязательно__|number
+|**cashOuts** +
+__обязательно__|number
+|**closedAfterError** +
+__обязательно__|boolean
+|**corrIns** +
+__обязательно__|number
+|**corrOuts** +
+__обязательно__|number
+|**returns** +
+__обязательно__|number
+|**returnsByCard** +
+__обязательно__|number
+|**returnsByCash** +
+__обязательно__|number
+|**returnsByPrepaid** +
+__обязательно__|number
+|**sales** +
+__обязательно__|number
+|**salesByCard** +
+__обязательно__|number
+|**salesByCash** +
+__обязательно__|number
+|**salesByPrepaid** +
+__обязательно__|number
+|===
+
+
+

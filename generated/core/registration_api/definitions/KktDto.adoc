@@ -1,0 +1,55 @@
+
+[[_swagger_kktdto]]
+=== KktDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**address** +
+__необязательно__|string
+|**agentTags** +
+__необязательно__|< enum (BANK_PAY_AGENT, BANK_PAY_SUBAGENT, PAY_AGENT, PAY_SUBAGENT, ATTORNEY, COMMISSION_AGENT, AGENT) > array
+|**atolKKT** +
+__обязательно__|boolean
+|**errorCode** +
+__необязательно__|integer (int32)
+|**errorMessage** +
+__необязательно__|string
+|**fiscalSign** +
+__необязательно__|string
+|**fnNumber** +
+__необязательно__|string
+|**inn** +
+__необязательно__|string
+|**kktModel** +
+__необязательно__|string
+|**kktSerialNumber** +
+__необязательно__|string
+|**legalAddress** +
+__необязательно__|string
+|**name** +
+__необязательно__|string
+|**ofd** +
+__необязательно__|<<_swagger_ofd,OFD>>
+|**registered** +
+__обязательно__|boolean
+|**registrationAttemptsLeft** +
+__необязательно__|integer (int32)
+|**registrationCheckNo** +
+__необязательно__|string
+|**rn** +
+__необязательно__|string
+|**taxArrangements** +
+__необязательно__|< string > array
+|**time** +
+__необязательно__|string (date-time)
+|**userName** +
+__необязательно__|string
+|**workModes** +
+__необязательно__|< string > array
+|**isAtolKKT** +
+__необязательно__|boolean
+|===
+
+
+

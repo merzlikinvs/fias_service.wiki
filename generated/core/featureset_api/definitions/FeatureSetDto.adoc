@@ -1,0 +1,29 @@
+
+[[_swagger_featuresetdto]]
+=== FeatureSetDto
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**autoRegistrationKktEnabled** +
+__необязательно__|Автовзвод разрешен|boolean
+|**fiscalServiceEnabled** +
+__необязательно__|Сервис фискализации разрешен|boolean
+|**integrationsEnabled** +
+__необязательно__|Интеграции разрешены|boolean
+|**name** +
+__необязательно__|Название функционального плана|enum (basic, start, standard)
+|**ordersEnabled** +
+__необязательно__|Заказы разрешены|boolean
+|**recurrentPaymentsEnabled** +
+__необязательно__|Рекурентные платежи разрешены|boolean
+|**retailPointCount** +
+__необязательно__|Кол-во разрешенных точек|integer (int32)
+|**signApplicationFormEnabled** +
+__необязательно__|Анкета на эцп разрешена|boolean
+|**stockEnabled** +
+__необязательно__|Склад разрешен|boolean
+|===
+
+
+

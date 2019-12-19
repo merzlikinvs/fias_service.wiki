@@ -1,0 +1,31 @@
+
+[[_swagger_allusersusingget]]
+=== allUsers
+....
+GET /v1/admin/users
+....
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_6626f85025cdb55bfb097840836d68c1,Stream«User»>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* admin-controller
+
+
+

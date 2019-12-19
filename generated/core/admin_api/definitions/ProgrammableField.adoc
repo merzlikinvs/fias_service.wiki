@@ -1,0 +1,23 @@
+
+[[_swagger_programmablefield]]
+=== ProgrammableField
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**field** +
+__обязательно__|integer (int32)
+|**model** +
+__обязательно__|integer (int32)
+|**printerManufacturer** +
+__необязательно__|string
+|**props** +
+__обязательно__|object
+|**table** +
+__обязательно__|integer (int32)
+|**value** +
+__необязательно__|string
+|===
+
+
+

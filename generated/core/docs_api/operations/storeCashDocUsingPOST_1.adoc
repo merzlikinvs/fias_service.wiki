@@ -1,0 +1,51 @@
+
+[[_swagger_storecashdocusingpost_1]]
+=== Сохранить чек
+....
+POST /v1/retail-point/{retailPointId}/shift/{shiftDocId}/cashdoc
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Body**|**cashDocDto** +
+__обязательно__|cashDocDto|<<_swagger_cashdocdto,CashDocDto>>
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|**Path**|**shiftDocId** +
+__обязательно__|shiftDocId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_cashdocdto,CashDocDto>>
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `application/json`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* cash-doc-v-1-controller
+
+
+

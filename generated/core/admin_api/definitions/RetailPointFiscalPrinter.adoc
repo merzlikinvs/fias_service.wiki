@@ -1,0 +1,17 @@
+
+[[_swagger_retailpointfiscalprinter]]
+=== RetailPointFiscalPrinter
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**driver** +
+__необязательно__|<<_swagger_retailpointfiscalprinterdriver,RetailPointFiscalPrinterDriver>>
+|**driverByDelegate** +
+__необязательно__|<<_swagger_retailpointfiscalprinterdriver,RetailPointFiscalPrinterDriver>>
+|**model** +
+__необязательно__|string
+|===
+
+
+

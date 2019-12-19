@@ -1,0 +1,25 @@
+
+[[_swagger_mslistmetadata]]
+=== MSListMetaData
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**href** +
+__обязательно__|string
+|**limit** +
+__обязательно__|integer (int32)
+|**mediaType** +
+__обязательно__|string
+|**metadataHref** +
+__необязательно__|string
+|**offset** +
+__обязательно__|integer (int32)
+|**size** +
+__обязательно__|integer (int32)
+|**type** +
+__обязательно__|string
+|===
+
+
+

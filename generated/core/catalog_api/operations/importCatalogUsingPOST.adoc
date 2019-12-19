@@ -1,0 +1,47 @@
+
+[[_swagger_importcatalogusingpost]]
+=== importCatalog
+....
+POST /v1/upload-catalog
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**FormData**|**file** +
+__обязательно__|file|file
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|object
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `multipart/form-data`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* catalog-controller
+
+
+

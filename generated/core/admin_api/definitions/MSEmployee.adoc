@@ -1,0 +1,73 @@
+
+[[_swagger_msemployee]]
+=== MSEmployee
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**accountId** +
+__необязательно__||string
+|**archived** +
+__обязательно__||boolean
+|**attributes** +
+__необязательно__||< <<_swagger_msattribute,MSAttribute>> > array
+|**cashier** +
+__необязательно__||<<_swagger_mscashier,MSCashier>>
+|**city** +
+__необязательно__||string
+|**code** +
+__необязательно__||string
+|**description** +
+__необязательно__||string
+|**email** +
+__необязательно__||string
+|**externalCode** +
+__необязательно__||string
+|**fax** +
+__необязательно__||string
+|**firstName** +
+__необязательно__||string
+|**fullName** +
+__необязательно__||string
+|**group** +
+__необязательно__||<<_swagger_msgroup,MSGroup>>
+|**icqNumber** +
+__необязательно__||string
+|**id** +
+__необязательно__||string
+|**lastName** +
+__необязательно__||string
+|**meta** +
+__необязательно__||<<_swagger_msmetadata,MSMetaData>>
+|**middleName** +
+__необязательно__||string
+|**mobile** +
+__необязательно__||string
+|**name** +
+__необязательно__||string
+|**owner** +
+__необязательно__||object
+|**phone** +
+__необязательно__||string
+|**postalAddress** +
+__необязательно__||string
+|**postalCode** +
+__необязательно__||string
+|**shared** +
+__обязательно__||boolean
+|**shortFio** +
+__необязательно__||string
+|**skype** +
+__необязательно__||string
+|**syncId** +
+__необязательно__||string
+|**uid** +
+__необязательно__||string
+|**updated** +
+__необязательно__|**Пример** : `"yyyy-MM-dd HH:mm:ss"`|string
+|**version** +
+__необязательно__||integer (int32)
+|===
+
+
+

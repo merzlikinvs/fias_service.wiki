@@ -1,0 +1,37 @@
+
+[[_swagger_shiftdocdto]]
+=== ShiftDocDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**cashier** +
+__необязательно__|<<_swagger_contractor,Contractor>>
+|**closeDate** +
+__необязательно__|string (date-time)
+|**id** +
+__необязательно__|string
+|**kkmInfo** +
+__необязательно__|<<_swagger_kkminfo,KKMInfo>>
+|**kkmInfoReceiveStatus** +
+__необязательно__|enum (NOT_NEEDED, SUCCESS, FAILURE)
+|**lastCheckNum** +
+__необязательно__|integer (int32)
+|**lastMoneyCheckNum** +
+__необязательно__|integer (int32)
+|**openDate** +
+__необязательно__|string (date-time)
+|**shiftNum** +
+__обязательно__|integer (int32)
+|**shiftTotals** +
+__необязательно__|<<_swagger_shifttotals,ShiftTotals>>
+|**shiftType** +
+__обязательно__|enum (OPERATIONAL, INVENTORY, EXTERNAL, POSTPONED)
+|**systemInfo** +
+__необязательно__|<<_swagger_possysteminfodto,POSSystemInfoDto>>
+|**userCode** +
+__необязательно__|string
+|===
+
+
+

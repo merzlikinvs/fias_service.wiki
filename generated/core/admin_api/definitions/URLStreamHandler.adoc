@@ -1,0 +1,7 @@
+
+[[_swagger_urlstreamhandler]]
+=== URLStreamHandler
+__Тип__ : object
+
+
+

@@ -1,0 +1,15 @@
+
+[[_swagger_item2grouplink]]
+=== Item2GroupLink
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**groupId** +
+__обязательно__|string
+|**inventItems** +
+__обязательно__|< string > array
+|===
+
+
+

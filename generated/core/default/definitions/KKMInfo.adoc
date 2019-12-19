@@ -1,0 +1,41 @@
+
+[[_swagger_kkminfo]]
+=== KKMInfo
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**channel** +
+__необязательно__|string
+|**cutState** +
+__необязательно__|string
+|**ffdFnVersion** +
+__необязательно__|string
+|**ffdKktVersion** +
+__необязательно__|string
+|**firmwareVersion** +
+__необязательно__|string
+|**fiscalInfo** +
+__необязательно__|<<_swagger_fiscalinfo,FiscalInfo>>
+|**fiscalled** +
+__обязательно__|boolean
+|**fnSoftware** +
+__необязательно__|string
+|**fnVersion** +
+__необязательно__|string
+|**modelName** +
+__необязательно__|string
+|**protocol** +
+__необязательно__|string
+|**rate** +
+__необязательно__|string
+|**serialNo** +
+__обязательно__|string
+|**shiftNum** +
+__необязательно__|integer (int32)
+|**withOFD** +
+__обязательно__|boolean
+|===
+
+
+

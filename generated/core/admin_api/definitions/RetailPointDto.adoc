@@ -1,0 +1,37 @@
+
+[[_swagger_retailpointdto]]
+=== RetailPointDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**address** +
+__необязательно__|string
+|**billingSubscription** +
+__необязательно__|<<_swagger_billingsubscription,BillingSubscription>>
+|**fullAddress** +
+__необязательно__|<<_swagger_address,Address>>
+|**id** +
+__необязательно__|string
+|**inn** +
+__необязательно__|string
+|**kkmInfo** +
+__необязательно__|<<_swagger_kkminfo,KKMInfo>>
+|**kktStatus** +
+__необязательно__|enum (POS_NOT_LINKED, POS_VERSION_OUTDATED, KKT_NOT_PLUGGED, KKT_NOT_ENABLED_FOR_FZ54, FN_NOT_PLUGGED, NOT_REGISTERED, REGISTERED)
+|**lastShift** +
+__необязательно__|<<_swagger_shiftdocdto,ShiftDocDto>>
+|**name** +
+__необязательно__|string
+|**payments** +
+__необязательно__|<<_swagger_payments,Payments>>
+|**phone** +
+__необязательно__|string
+|**registrationRequestStatus** +
+__необязательно__|enum (NOT_EXISTS, DRAFT, STARTED, OFD_WAIT_DECL_SIGN, DECL_SIGNING, OFD_WAIT_IRUD, OFD_WAIT_RNM, OFD_WAIT_REPORT, OFD_WAIT_REPORT_SIGN, REPORT_SIGNING, OFD_WAIT_FOR_FINAL_RESPONSE, REPORT_PRINT_REQUESTED, REPORT_PRINT_ERROR, REPORT_PRINTED, REGISTERED, ERROR)
+|**settings** +
+__необязательно__|<<_swagger_retailpointsettings,RetailPointSettings>>
+|===
+
+
+

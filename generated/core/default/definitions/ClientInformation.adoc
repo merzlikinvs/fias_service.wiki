@@ -1,0 +1,17 @@
+
+[[_swagger_clientinformation]]
+=== ClientInformation
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**documentNumber** +
+__необязательно__|string
+|**inn** +
+__необязательно__|string
+|**name** +
+__необязательно__|string
+|===
+
+
+

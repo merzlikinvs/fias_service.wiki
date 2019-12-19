@@ -1,0 +1,17 @@
+
+[[_swagger_subscriptionserviceitem]]
+=== SubscriptionServiceItem
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**name** +
+__обязательно__|string
+|**articul** +
+__обязательно__|string
+|**price** +
+__обязательно__|number
+|===
+
+
+

@@ -1,0 +1,17 @@
+
+[[_swagger_timeperioddto]]
+=== TimePeriodDto
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**beginTime** +
+__необязательно__|**Пример** : `"HH:mm:ss"`|string
+|**endTime** +
+__необязательно__|**Пример** : `"HH:mm:ss"`|string
+|**props** +
+__обязательно__||object
+|===
+
+
+

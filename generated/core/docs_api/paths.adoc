@@ -1,0 +1,74 @@
+
+[[_swagger_paths]]
+== Пути
+
+[[_swagger_ref-getretailpointcashdocsusingget_1]]
+=== <<_swagger_getretailpointcashdocsusingget_1,Поиск чеков по запросу>>
+
+[[_swagger_ref-getrecentshiftsusingget_1]]
+=== <<_swagger_getrecentshiftsusingget_1,getRecentShifts>>
+
+[[_swagger_ref-getretailpointmoneydocsusingget_1]]
+=== <<_swagger_getretailpointmoneydocsusingget_1,getRetailPointMoneyDocs>>
+
+[[_swagger_ref-getshiftsusingget_3]]
+=== <<_swagger_getshiftsusingget_3,Получить постранично список смен>>
+
+[[_swagger_ref-storeshiftdocusingpost_1]]
+=== <<_swagger_storeshiftdocusingpost_1,storeShiftDoc>>
+
+[[_swagger_ref-getordersusingget_4]]
+=== <<_swagger_getordersusingget_4,getOrders>>
+
+[[_swagger_ref-storeorderusingpost_2]]
+=== <<_swagger_storeorderusingpost_2,storeOrder>>
+
+[[_swagger_ref-getorderusingget_3]]
+=== <<_swagger_getorderusingget_3,getOrder>>
+
+[[_swagger_ref-deleteorderusingdelete_3]]
+=== <<_swagger_deleteorderusingdelete_3,deleteOrder>>
+
+[[_swagger_ref-getordersusingget_5]]
+=== <<_swagger_getordersusingget_5,getOrders>>
+
+[[_swagger_ref-storeorderusingpost_3]]
+=== <<_swagger_storeorderusingpost_3,storeOrder>>
+
+[[_swagger_ref-getorderusingget_4]]
+=== <<_swagger_getorderusingget_4,getOrder>>
+
+[[_swagger_ref-deleteorderusingdelete_4]]
+=== <<_swagger_deleteorderusingdelete_4,deleteOrder>>
+
+[[_swagger_ref-getshiftdocusingget_1]]
+=== <<_swagger_getshiftdocusingget_1,getShiftDoc>>
+
+[[_swagger_ref-deleteshiftdocusingdelete_1]]
+=== <<_swagger_deleteshiftdocusingdelete_1,deleteShiftDoc>>
+
+[[_swagger_ref-getshiftdocumentsusingget_1]]
+=== <<_swagger_getshiftdocumentsusingget_1,Получить список чеков смены>>
+
+[[_swagger_ref-storecashdocusingpost_1]]
+=== <<_swagger_storecashdocusingpost_1,Сохранить чек>>
+
+[[_swagger_ref-getcashdocusingget_1]]
+=== <<_swagger_getcashdocusingget_1,Получить чек>>
+
+[[_swagger_ref-deletecashdocusingdelete_1]]
+=== <<_swagger_deletecashdocusingdelete_1,Удалить чек>>
+
+[[_swagger_ref-getshiftcorrectiondocumentsusingget_1]]
+=== <<_swagger_getshiftcorrectiondocumentsusingget_1,getShiftCorrectionDocuments>>
+
+[[_swagger_ref-storecorrectiondocusingpost_1]]
+=== <<_swagger_storecorrectiondocusingpost_1,storeCorrectionDoc>>
+
+[[_swagger_ref-getshiftmoneydocumentsusingget_1]]
+=== <<_swagger_getshiftmoneydocumentsusingget_1,getShiftMoneyDocuments>>
+
+[[_swagger_ref-storemoneydocusingpost_1]]
+=== <<_swagger_storemoneydocusingpost_1,storeMoneyDoc>>
+
+

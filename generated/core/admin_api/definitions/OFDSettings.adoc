@@ -1,0 +1,13 @@
+
+[[_swagger_ofdsettings]]
+=== OFDSettings
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**senderAddress** +
+__необязательно__|string
+|===
+
+
+

@@ -1,0 +1,15 @@
+
+[[_swagger_retailpointstate]]
+=== RetailPointState
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**hasSales** +
+__обязательно__|boolean
+|**linkedPoint** +
+__обязательно__|boolean
+|===
+
+
+

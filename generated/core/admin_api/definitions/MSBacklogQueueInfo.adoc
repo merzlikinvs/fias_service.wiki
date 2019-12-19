@@ -1,0 +1,15 @@
+
+[[_swagger_msbacklogqueueinfo]]
+=== MSBacklogQueueInfo
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**size** +
+__обязательно__|integer (int64)
+|**topRecordId** +
+__необязательно__|string
+|===
+
+
+

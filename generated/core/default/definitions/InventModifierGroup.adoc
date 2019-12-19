@@ -1,0 +1,21 @@
+
+[[_swagger_inventmodifiergroup]]
+=== InventModifierGroup
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**code** +
+__обязательно__|string
+|**inventCode** +
+__обязательно__|string
+|**modifierGroupType** +
+__обязательно__|enum (REQUIRED, OPTIONAL, OPTIONAL_NO)
+|**modifiers** +
+__обязательно__|< <<_swagger_goodmodifier,GoodModifier>> > array
+|**name** +
+__обязательно__|string
+|===
+
+
+

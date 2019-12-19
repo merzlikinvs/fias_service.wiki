@@ -1,0 +1,19 @@
+
+[[_swagger_alipayproxysettings]]
+=== AlipayProxySettings
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**address** +
+__необязательно__|string
+|**login** +
+__необязательно__|string
+|**password** +
+__необязательно__|string
+|**port** +
+__необязательно__|integer (int32)
+|===
+
+
+

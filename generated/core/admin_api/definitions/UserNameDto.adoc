@@ -1,0 +1,13 @@
+
+[[_swagger_usernamedto]]
+=== UserNameDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**userName** +
+__обязательно__|string
+|===
+
+
+

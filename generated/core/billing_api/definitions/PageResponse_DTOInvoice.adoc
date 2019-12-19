@@ -1,0 +1,17 @@
+
+[[_a99cb064af86387a666ed77029d0c03b]]
+=== PageResponse«DTOInvoice»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**data** +
+__необязательно__|< <<_swagger_dtoinvoice,DTOInvoice>> > array
+|**pos** +
+__обязательно__|integer (int32)
+|**total_count** +
+__обязательно__|integer (int64)
+|===
+
+
+

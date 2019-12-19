@@ -1,0 +1,15 @@
+
+[[_swagger_rowimporterror]]
+=== RowImportError
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**errorText** +
+__обязательно__|string
+|**lineNumber** +
+__обязательно__|integer (int32)
+|===
+
+
+

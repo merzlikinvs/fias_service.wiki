@@ -1,0 +1,27 @@
+
+[[_swagger_resource]]
+=== Resource
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**description** +
+__необязательно__|string
+|**file** +
+__необязательно__|<<_swagger_file,File>>
+|**filename** +
+__необязательно__|string
+|**inputStream** +
+__необязательно__|<<_swagger_inputstream,InputStream>>
+|**open** +
+__необязательно__|boolean
+|**readable** +
+__необязательно__|boolean
+|**uri** +
+__необязательно__|<<_swagger_uri,URI>>
+|**url** +
+__необязательно__|<<_swagger_url,URL>>
+|===
+
+
+

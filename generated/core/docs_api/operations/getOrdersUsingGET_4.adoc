@@ -1,0 +1,41 @@
+
+[[_swagger_getordersusingget_4]]
+=== getOrders
+....
+GET /v1/retail-point/{retailPointId}/shift/$external$/cashdoc
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_91c20a2135380ffc2ed7261eb8dc73fc,Stream«OrderDto»>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* order-v-1-controller
+
+
+

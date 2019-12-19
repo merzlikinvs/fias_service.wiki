@@ -1,0 +1,31 @@
+
+[[_swagger_tradingacquiringrequestdto]]
+=== TradingAcquiringRequestDto
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**inn** +
+__обязательно__||string
+|**kpp** +
+__необязательно__|**Шаблон** : `"^\\d{9}$\|^$"`|string
+|**companyName** +
+__необязательно__||string
+|**companyAddress** +
+__необязательно__||string
+|**ogrn** +
+__необязательно__||string
+|**retailPoint** +
+__обязательно__||<<_swagger_retailpointdata,RetailPointData>>
+|**delivery** +
+__обязательно__||enum (PICKUP, LEGAL_ADDRESS, POS_ADDRESS)
+|**personConsent** +
+__необязательно__||boolean
+|**adminMessage** +
+__необязательно__||string
+|**executor** +
+__необязательно__||string
+|===
+
+
+

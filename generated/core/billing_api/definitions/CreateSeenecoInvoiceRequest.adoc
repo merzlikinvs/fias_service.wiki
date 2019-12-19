@@ -1,0 +1,14 @@
+
+[[_swagger_createseenecoinvoicerequest]]
+=== CreateSeenecoInvoiceRequest
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**sum** +
+__обязательно__|**Минимальное значение** : `10` +
+**Максимальное значение** : `100000`|number
+|===
+
+
+

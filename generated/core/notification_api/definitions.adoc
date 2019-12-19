@@ -1,0 +1,23 @@
+
+[[_swagger_definitions]]
+== Определения
+
+[[_swagger_ref-addnotificationcommand]]
+=== <<_swagger_addnotificationcommand,AddNotificationCommand>>
+
+[[_swagger_ref-boundretailpointsdto]]
+=== <<_swagger_boundretailpointsdto,BoundRetailPointsDto>>
+
+[[_swagger_ref-deletenotificationcommand]]
+=== <<_swagger_deletenotificationcommand,DeleteNotificationCommand>>
+
+[[_swagger_ref-notificationcommand]]
+=== <<_swagger_notificationcommand,NotificationCommand>>
+
+[[_swagger_ref-notificationdto]]
+=== <<_swagger_notificationdto,NotificationDto>>
+
+[[_swagger_ref-usercredentialsnotificationstate]]
+=== <<_swagger_usercredentialsnotificationstate,UserCredentialsNotificationState>>
+
+

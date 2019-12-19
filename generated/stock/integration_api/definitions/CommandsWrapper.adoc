@@ -1,0 +1,13 @@
+
+[[_swagger_commandswrapper]]
+=== CommandsWrapper
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**items** +
+__обязательно__|< <<_swagger_command,Command>> > array
+|===
+
+
+

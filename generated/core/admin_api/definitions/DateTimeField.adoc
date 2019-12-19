@@ -1,0 +1,29 @@
+
+[[_swagger_datetimefield]]
+=== DateTimeField
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**durationField** +
+__необязательно__|<<_swagger_durationfield,DurationField>>
+|**leapDurationField** +
+__необязательно__|<<_swagger_durationfield,DurationField>>
+|**lenient** +
+__необязательно__|boolean
+|**maximumValue** +
+__необязательно__|integer (int32)
+|**minimumValue** +
+__необязательно__|integer (int32)
+|**name** +
+__необязательно__|string
+|**rangeDurationField** +
+__необязательно__|<<_swagger_durationfield,DurationField>>
+|**supported** +
+__необязательно__|boolean
+|**type** +
+__необязательно__|<<_swagger_datetimefieldtype,DateTimeFieldType>>
+|===
+
+
+

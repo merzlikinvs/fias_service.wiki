@@ -1,0 +1,45 @@
+
+[[_swagger_getinvoicesusingget]]
+=== Получить список счетов аккаунта
+....
+GET /v1/billing/account/{accountId}/invoices
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Path**|**accountId** +
+__необязательно__|Идентификатор аккаунта|string|
+|**Query**|**count** +
+__необязательно__|count|integer (int32)|`10`
+|**Query**|**start** +
+__необязательно__|start|integer (int32)|`0`
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_a99cb064af86387a666ed77029d0c03b,PageResponse«DTOInvoice»>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-account-controller
+
+
+

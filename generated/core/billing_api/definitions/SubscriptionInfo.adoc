@@ -1,0 +1,25 @@
+
+[[_swagger_subscriptioninfo]]
+=== SubscriptionInfo
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**creationDate** +
+__обязательно__|string (date-time)
+|**orderDocNum** +
+__обязательно__|string
+|**posItem** +
+__обязательно__|<<_swagger_subscriptionpositem,SubscriptionPosItem>>
+|**retailPointInfo** +
+__необязательно__|<<_swagger_subscriptionretailpointinfo,SubscriptionRetailPointInfo>>
+|**salesDocNum** +
+__обязательно__|string
+|**serviceItem** +
+__обязательно__|<<_swagger_subscriptionserviceitem,SubscriptionServiceItem>>
+|**startDate** +
+__обязательно__|string (date-time)
+|===
+
+
+

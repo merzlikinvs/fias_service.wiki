@@ -1,0 +1,26 @@
+
+[[_swagger_paths]]
+== Пути
+
+[[_swagger_ref-getkkminfolistusingget_1]]
+=== <<_swagger_getkkminfolistusingget_1,Получить список фискальной информации по всем кассам пользователя>>
+
+[[_swagger_ref-getexpiringfnusingget_1]]
+=== <<_swagger_getexpiringfnusingget_1,Получить список истекающих фн'ов пользователя>>
+
+[[_swagger_ref-registerkktusingpost_1]]
+=== <<_swagger_registerkktusingpost_1,registerKKT>>
+
+[[_swagger_ref-getkktregistrationusingget_1]]
+=== <<_swagger_getkktregistrationusingget_1,getKKTRegistration>>
+
+[[_swagger_ref-getkktusingget_1]]
+=== <<_swagger_getkktusingget_1,getKKT>>
+
+[[_swagger_ref-getkkminfousingget_1]]
+=== <<_swagger_getkkminfousingget_1,Получить фискальную информацию по кассе>>
+
+[[_swagger_ref-storekkminfousingput_1]]
+=== <<_swagger_storekkminfousingput_1,Сохранить фискальную информацию по кассе>>
+
+

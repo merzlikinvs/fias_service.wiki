@@ -1,0 +1,43 @@
+
+[[_swagger_downloadretailpointcatalogusingget]]
+=== downloadRetailPointCatalog
+....
+GET /v1/retail-point/{retailPointId}/download-catalog
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Query**|**format** +
+__необязательно__|format|string|`"xls"`
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string|
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* catalog-controller
+
+
+

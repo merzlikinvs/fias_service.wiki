@@ -1,0 +1,41 @@
+
+[[_swagger_deletesnilsusingdelete]]
+=== deleteSnils
+....
+DELETE /v1/admin/flight-normal/request/{requestId}/doc/snils
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Path**|**requestId** +
+__обязательно__|requestId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|Без содержимого
+|**204**|No Content|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* flight-normal-admin-controller
+
+
+

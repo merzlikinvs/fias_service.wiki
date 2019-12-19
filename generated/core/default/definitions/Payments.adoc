@@ -1,0 +1,29 @@
+
+[[_swagger_payments]]
+=== Payments
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**alipay** +
+__необязательно__|<<_swagger_alipaypayment,AlipayPayment>>
+|**cash** +
+__необязательно__|<<_swagger_generalpayment,GeneralPayment>>
+|**external** +
+__необязательно__|<<_swagger_generalpayment,GeneralPayment>>
+|**ingenico** +
+__необязательно__|<<_swagger_ingenico,Ingenico>>
+|**mock** +
+__необязательно__|<<_swagger_generalpayment,GeneralPayment>>
+|**payme** +
+__необязательно__|<<_swagger_paymepayment,PaymePayment>>
+|**prepaid** +
+__необязательно__|<<_swagger_prepaid,Prepaid>>
+|**props** +
+__обязательно__|object
+|**sberbank** +
+__необязательно__|<<_swagger_generalpayment,GeneralPayment>>
+|===
+
+
+

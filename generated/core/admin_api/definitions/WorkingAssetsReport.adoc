@@ -1,0 +1,19 @@
+
+[[_swagger_workingassetsreport]]
+=== WorkingAssetsReport
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**total_return_card** +
+__необязательно__|number
+|**total_returns_cash** +
+__необязательно__|number
+|**total_sale_card** +
+__необязательно__|number
+|**total_sales_cash** +
+__необязательно__|number
+|===
+
+
+

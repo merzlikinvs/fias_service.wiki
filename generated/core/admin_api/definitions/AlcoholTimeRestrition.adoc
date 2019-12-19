@@ -1,0 +1,15 @@
+
+[[_swagger_alcoholtimerestrition]]
+=== AlcoholTimeRestrition
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**hardDrinks** +
+__необязательно__|<<_swagger_timeperiod,TimePeriod>>
+|**softDrinks** +
+__необязательно__|<<_swagger_timeperiod,TimePeriod>>
+|===
+
+
+

@@ -1,0 +1,17 @@
+
+[[_swagger_pageresponse_orderdtov2]]
+=== PageResponse_OrderDtoV2
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**data** +
+__необязательно__|Список заказов на странице|< <<_swagger_orderdtov2,OrderDtoV2>> > array
+|**pos** +
+__обязательно__|**Пример** : `2`|integer (int32)
+|**total_count** +
+__обязательно__|**Пример** : `3`|integer (int64)
+|===
+
+
+

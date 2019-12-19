@@ -1,0 +1,23 @@
+
+[[_swagger_egaissettings]]
+=== EGAISSettings
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**handleSoftDrinks** +
+__обязательно__|boolean
+|**kpp** +
+__необязательно__|string
+|**retailPointName** +
+__необязательно__|string
+|**shouldOpenTare** +
+__обязательно__|boolean
+|**utmHost** +
+__необязательно__|string
+|**utmTimeout** +
+__обязательно__|integer (int32)
+|===
+
+
+

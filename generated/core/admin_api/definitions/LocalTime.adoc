@@ -1,0 +1,29 @@
+
+[[_swagger_localtime]]
+=== LocalTime
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**chronology** +
+__необязательно__|<<_swagger_chronology,Chronology>>
+|**fieldTypes** +
+__необязательно__|< <<_swagger_datetimefieldtype,DateTimeFieldType>> > array
+|**fields** +
+__необязательно__|< <<_swagger_datetimefield,DateTimeField>> > array
+|**hourOfDay** +
+__необязательно__|integer (int32)
+|**millisOfDay** +
+__необязательно__|integer (int32)
+|**millisOfSecond** +
+__необязательно__|integer (int32)
+|**minuteOfHour** +
+__необязательно__|integer (int32)
+|**secondOfMinute** +
+__необязательно__|integer (int32)
+|**values** +
+__необязательно__|< integer (int32) > array
+|===
+
+
+

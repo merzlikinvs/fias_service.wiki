@@ -1,0 +1,15 @@
+
+[[_swagger_timeperiod]]
+=== TimePeriod
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**beginTime** +
+__необязательно__|<<_swagger_localtime,LocalTime>>
+|**endTime** +
+__необязательно__|<<_swagger_localtime,LocalTime>>
+|===
+
+
+

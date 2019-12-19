@@ -1,0 +1,17 @@
+
+[[_07f884f18043ff15f006c3b781b61999]]
+=== PageResponse«LightStartRequestResponse»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**data** +
+__необязательно__|< <<_swagger_lightstartrequestresponse,LightStartRequestResponse>> > array
+|**pos** +
+__обязательно__|integer (int32)
+|**total_count** +
+__обязательно__|integer (int64)
+|===
+
+
+

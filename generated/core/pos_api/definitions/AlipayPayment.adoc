@@ -1,0 +1,47 @@
+
+[[_swagger_alipaypayment]]
+=== AlipayPayment
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**alipayPublicKey** +
+__необязательно__|string
+|**buttonText** +
+__необязательно__|string
+|**currency** +
+__необязательно__|string
+|**customerTimeout** +
+__необязательно__|string
+|**enabled** +
+__обязательно__|boolean
+|**gateway** +
+__необязательно__|string
+|**merchantId** +
+__необязательно__|string
+|**merchantIndustry** +
+__необязательно__|string
+|**merchantName** +
+__необязательно__|string
+|**name** +
+__необязательно__|string
+|**partnerId** +
+__необязательно__|string
+|**partnerPrivateKey** +
+__необязательно__|string
+|**printName** +
+__необязательно__|string
+|**props** +
+__обязательно__|object
+|**proxy** +
+__необязательно__|<<_swagger_alipayproxysettings,AlipayProxySettings>>
+|**storeId** +
+__необязательно__|string
+|**storeName** +
+__необязательно__|string
+|**terminalId** +
+__необязательно__|string
+|===
+
+
+

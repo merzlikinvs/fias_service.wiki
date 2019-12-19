@@ -1,0 +1,17 @@
+
+[[_swagger_definitions]]
+== Определения
+
+[[_swagger_ref-command]]
+=== <<_swagger_command,Command>>
+
+[[_swagger_ref-commandadd]]
+=== <<_swagger_commandadd,CommandAdd>>
+
+[[_swagger_ref-commanddelete]]
+=== <<_swagger_commanddelete,CommandDelete>>
+
+[[_swagger_ref-commandswrapper]]
+=== <<_swagger_commandswrapper,CommandsWrapper>>
+
+

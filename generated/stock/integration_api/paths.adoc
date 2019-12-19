@@ -1,0 +1,8 @@
+
+[[_swagger_paths]]
+== Пути
+
+[[_swagger_ref-storechangesetusingpost]]
+=== <<_swagger_storechangesetusingpost,Установка текущего остатка товаров>>
+
+

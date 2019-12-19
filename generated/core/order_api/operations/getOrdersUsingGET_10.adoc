@@ -1,0 +1,36 @@
+
+[[_swagger_getordersusingget_10]]
+=== getOrders
+....
+GET /v2/retail-point/{retailPointId}/order
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_list_orderdtov2,List_OrderDtoV2>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Точка продаж не найдена|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+

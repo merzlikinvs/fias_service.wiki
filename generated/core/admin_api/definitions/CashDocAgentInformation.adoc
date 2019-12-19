@@ -1,0 +1,29 @@
+
+[[_swagger_cashdocagentinformation]]
+=== CashDocAgentInformation
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**commissionAgentPhone** +
+__необязательно__|string
+|**contractorPhone** +
+__необязательно__|string
+|**operation** +
+__необязательно__|string
+|**paymentAgentPhone** +
+__необязательно__|string
+|**tags** +
+__необязательно__|< enum (BANK_PAY_AGENT, BANK_PAY_SUBAGENT, PAY_AGENT, PAY_SUBAGENT, ATTORNEY, COMMISSION_AGENT, AGENT) > array
+|**transferOperatorAddress** +
+__необязательно__|string
+|**transferOperatorInn** +
+__необязательно__|string
+|**transferOperatorName** +
+__необязательно__|string
+|**transferOperatorPhone** +
+__необязательно__|string
+|===
+
+
+

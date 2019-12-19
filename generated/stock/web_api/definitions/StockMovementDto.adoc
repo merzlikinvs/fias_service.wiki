@@ -1,0 +1,21 @@
+
+[[_swagger_stockmovementdto]]
+=== StockMovementDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**document** +
+__обязательно__|<<_swagger_stockmovementdocumentdto,StockMovementDocumentDto>>
+|**inventoryCode** +
+__обязательно__|string
+|**inventoryMeasure** +
+__необязательно__|enum (pcs, kg, ltr, m, m2, m3, h, other)
+|**inventoryName** +
+__необязательно__|string
+|**movementDateTime** +
+__обязательно__|string (date-time)
+|===
+
+
+

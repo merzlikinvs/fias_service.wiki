@@ -1,0 +1,45 @@
+
+[[_swagger_getcatalogentityusingget]]
+=== getCatalogEntity
+....
+GET /v1/retail-point/{retailPointId}/catalog/{catalogType}/{entityId}
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Path**|**catalogType** +
+__обязательно__|catalogType|enum (INVENTORY, HOT_KEYS, CONTRACTOR, ITEM_GROUP, MODIFIER_GROUP, SIMPLE_DISCOUNT, ITEM2GROUP_LINK)
+|**Path**|**entityId** +
+__обязательно__|entityId|string
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_catalogentity,CatalogEntity>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* catalog-controller
+
+
+

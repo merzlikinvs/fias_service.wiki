@@ -1,0 +1,49 @@
+
+[[_swagger_createentityusingpost]]
+=== createEntity
+....
+POST /v1/retail-point/{retailPointId}/catalog
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Body**|**catalogEntity** +
+__обязательно__|catalogEntity|<<_swagger_catalogentity,CatalogEntity>>
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_catalogitemdto,CatalogItemDto>>
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `application/json`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* catalog-controller
+
+
+

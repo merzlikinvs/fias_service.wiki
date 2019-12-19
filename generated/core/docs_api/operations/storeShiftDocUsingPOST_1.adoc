@@ -1,0 +1,49 @@
+
+[[_swagger_storeshiftdocusingpost_1]]
+=== storeShiftDoc
+....
+POST /v1/retail-point/{retailPointId}/shift
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|**Body**|**shiftDocDto** +
+__обязательно__|shiftDocDto|<<_swagger_shiftdocdto,ShiftDocDto>>
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_shiftdocdto,ShiftDocDto>>
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `application/json`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* shift-doc-v-1-controller
+
+
+

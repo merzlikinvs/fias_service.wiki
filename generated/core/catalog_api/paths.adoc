@@ -1,0 +1,47 @@
+
+[[_swagger_paths]]
+== Пути
+
+[[_swagger_ref-exportcatalogusingget]]
+=== <<_swagger_exportcatalogusingget,exportCatalog>>
+
+[[_swagger_ref-exportcatalogusingget_1]]
+=== <<_swagger_exportcatalogusingget_1,exportCatalog>>
+
+[[_swagger_ref-getfullcatalogusingget]]
+=== <<_swagger_getfullcatalogusingget,getFullCatalog>>
+
+[[_swagger_ref-updateentityusingput]]
+=== <<_swagger_updateentityusingput,updateEntity>>
+
+[[_swagger_ref-createentityusingpost]]
+=== <<_swagger_createentityusingpost,createEntity>>
+
+[[_swagger_ref-storechangesetusingpost]]
+=== <<_swagger_storechangesetusingpost,storeChangeSet>>
+
+[[_swagger_ref-getnamedcatalogusingget]]
+=== <<_swagger_getnamedcatalogusingget,getNamedCatalog>>
+
+[[_swagger_ref-getcatalogentityusingget]]
+=== <<_swagger_getcatalogentityusingget,getCatalogEntity>>
+
+[[_swagger_ref-deleteentityusingdelete]]
+=== <<_swagger_deleteentityusingdelete,deleteEntity>>
+
+[[_swagger_ref-downloadretailpointcatalogusingget]]
+=== <<_swagger_downloadretailpointcatalogusingget,downloadRetailPointCatalog>>
+
+[[_swagger_ref-importretailpointcatalogusingpost]]
+=== <<_swagger_importretailpointcatalogusingpost,importRetailPointCatalog>>
+
+[[_swagger_ref-importcatalogusingpost]]
+=== <<_swagger_importcatalogusingpost,importCatalog>>
+
+[[_swagger_ref-getfullcatalogusingget_1]]
+=== <<_swagger_getfullcatalogusingget_1,getFullCatalog>>
+
+[[_swagger_ref-storechangesetusingpost_1]]
+=== <<_swagger_storechangesetusingpost_1,storeChangeSet>>
+
+

@@ -1,0 +1,17 @@
+
+[[_swagger_yandexerrorresponse]]
+=== YandexErrorResponse
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**code** +
+__обязательно__|integer (int32)
+|**errors** +
+__необязательно__|< <<_swagger_yandexfielderror,YandexFieldError>> > array
+|**message** +
+__обязательно__|string
+|===
+
+
+

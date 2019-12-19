@@ -1,0 +1,46 @@
+
+[[_swagger_findusingget_2]]
+=== find
+....
+GET /v1/retail-point/{retailPointId}/stock-movements
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Query**|**count** +
+__необязательно__|count|integer (int32)|`50`
+|**Query**|**from** +
+__обязательно__|from|string (date)|
+|**Query**|**inventoryCode** +
+__обязательно__|inventoryCode|string|
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string|
+|**Query**|**start** +
+__необязательно__|start|integer (int32)|`0`
+|**Query**|**to** +
+__обязательно__|to|string (date)|
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_a69366878a6961ddc0f9bfe346476496,PageResponse«StockMovementDto»>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Теги
+
+* stock-movement-controller
+
+
+

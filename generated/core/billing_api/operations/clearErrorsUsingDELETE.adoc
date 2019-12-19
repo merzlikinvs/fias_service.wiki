@@ -1,0 +1,31 @@
+
+[[_swagger_clearerrorsusingdelete]]
+=== clearErrors
+....
+DELETE /v1/billing/control/sync-errors
+....
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|Без содержимого
+|**204**|No Content|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-sync-error-controller
+
+
+

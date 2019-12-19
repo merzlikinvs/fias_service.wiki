@@ -1,0 +1,49 @@
+
+[[_swagger_file]]
+=== File
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**absolute** +
+__необязательно__|boolean
+|**absoluteFile** +
+__необязательно__|<<_swagger_file,File>>
+|**absolutePath** +
+__необязательно__|string
+|**canonicalFile** +
+__необязательно__|<<_swagger_file,File>>
+|**canonicalPath** +
+__необязательно__|string
+|**directory** +
+__необязательно__|boolean
+|**executable** +
+__необязательно__|boolean
+|**file** +
+__необязательно__|boolean
+|**freeSpace** +
+__необязательно__|integer (int64)
+|**hidden** +
+__необязательно__|boolean
+|**lastModified** +
+__необязательно__|integer (int64)
+|**name** +
+__необязательно__|string
+|**parent** +
+__необязательно__|string
+|**parentFile** +
+__необязательно__|<<_swagger_file,File>>
+|**path** +
+__необязательно__|string
+|**readable** +
+__необязательно__|boolean
+|**totalSpace** +
+__необязательно__|integer (int64)
+|**usableSpace** +
+__необязательно__|integer (int64)
+|**writable** +
+__необязательно__|boolean
+|===
+
+
+

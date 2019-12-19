@@ -1,0 +1,13 @@
+
+[[_swagger_featuresetdto]]
+=== FeatureSetDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**name** +
+__обязательно__|enum (basic, start, standard)
+|===
+
+
+

@@ -1,0 +1,7 @@
+
+[[_swagger_catalogentity]]
+=== CatalogEntity
+__Тип__ : object
+
+
+

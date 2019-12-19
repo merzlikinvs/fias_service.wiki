@@ -1,0 +1,64 @@
+----
+/v2/retail-point/12345678-90ab-cdef-1234-000000000000/order
+----
+
+[source,json]
+----
+{
+  "id" : "4f4c789c-3863-41d3-aea9-c35b5a9e7f18",
+  "remoteId" : "4f4c789c-3863-41d3-aea9-c35b5a9e7f18",
+  "documentNumber" : "ORDER-12345",
+  "documentType" : "SALE",
+  "documentDateTime" : "2019-09-18T14:41:04+07:00",
+  "inventPositions" : [ {
+    "agentInformation" : {
+      "commissionAgentPhone" : "string",
+      "contractorInn" : "string",
+      "contractorName" : "string",
+      "contractorPhone" : "string",
+      "operation" : "string",
+      "phone" : "string",
+      "tags" : [ "string" ],
+      "transferOperatorAddress" : "string",
+      "transferOperatorInn" : "string",
+      "transferOperatorName" : "string",
+      "transferOperatorPhone" : "string"
+    },
+    "barcode" : "string",
+    "customsDeclarationNumber" : "string",
+    "description" : "string",
+    "inventCode" : "string",
+    "inventoryType" : "string",
+    "itemType" : "string",
+    "measure" : "string",
+    "minPrice" : 0.0,
+    "name" : "string",
+    "originCountryCode" : "string",
+    "price" : 0.0,
+    "quantity" : 0.0,
+    "taxMode" : "string",
+    "vatTag" : 0
+  } ],
+  "customerContact" : "+71234567890",
+  "responseURL" : "https://your-callback-service.com/complete-order?id=1",
+  "description" : "string",
+  "checkComment" : "string",
+  "checkCommentChanged" : true,
+  "agentInformation" : {
+    "commissionAgentPhone" : "string",
+    "contractorPhone" : "string",
+    "operation" : "string",
+    "paymentAgentPhone" : "string",
+    "tags" : [ "string" ],
+    "transferOperatorAddress" : "string",
+    "transferOperatorInn" : "string",
+    "transferOperatorName" : "string",
+    "transferOperatorPhone" : "string"
+  },
+  "clientInformation" : {
+    "documentNumber" : "string",
+    "inn" : "string",
+    "name" : "string"
+  }
+}
+----

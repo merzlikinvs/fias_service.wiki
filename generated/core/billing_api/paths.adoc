@@ -1,0 +1,146 @@
+
+[[_swagger_paths]]
+== Пути
+
+[[_swagger_ref-getbalanceusingget]]
+=== <<_swagger_getbalanceusingget,Вернуть баланс аккаунта>>
+
+[[_swagger_ref-getbalanceeventsusingget]]
+=== <<_swagger_getbalanceeventsusingget,Получить список списаний/оплат>>
+
+[[_swagger_ref-getinvoicesusingget]]
+=== <<_swagger_getinvoicesusingget,Получить список счетов аккаунта>>
+
+[[_swagger_ref-createseenecoinvoiceusingpost]]
+=== <<_swagger_createseenecoinvoiceusingpost,Создать счет в Seeneco>>
+
+[[_swagger_ref-getnearestpaymentsusingget]]
+=== <<_swagger_getnearestpaymentsusingget,Получить список ближайших списаний>>
+
+[[_swagger_ref-getaccountpaymentsusingget]]
+=== <<_swagger_getaccountpaymentsusingget,getAccountPayments>>
+
+[[_swagger_ref-addpaymentusingpost]]
+=== <<_swagger_addpaymentusingpost,addPayment>>
+
+[[_swagger_ref-getstatementsusingget_1]]
+=== <<_swagger_getstatementsusingget_1,Получить список УПД документов>>
+
+[[_swagger_ref-getsubscriptionsusingget]]
+=== <<_swagger_getsubscriptionsusingget,Получить список подписок аккаунта>>
+
+[[_swagger_ref-getaccountsusingget]]
+=== <<_swagger_getaccountsusingget,Получить список аккаунтов>>
+
+[[_swagger_ref-buyposusingpost]]
+=== <<_swagger_buyposusingpost,buyPos>>
+
+[[_swagger_ref-removeaccountusingdelete_1]]
+=== <<_swagger_removeaccountusingdelete_1,removeAccount>>
+
+[[_swagger_ref-resyncaccountbalancebymonthusingpost]]
+=== <<_swagger_resyncaccountbalancebymonthusingpost,resyncAccountBalanceByMonth>>
+
+[[_swagger_ref-resyncinternalinvoicesusingpost]]
+=== <<_swagger_resyncinternalinvoicesusingpost,resyncInternalInvoices>>
+
+[[_swagger_ref-sendaccountnotificationsusingpost]]
+=== <<_swagger_sendaccountnotificationsusingpost,sendAccountNotifications>>
+
+[[_swagger_ref-resyncpaymentsusingpost]]
+=== <<_swagger_resyncpaymentsusingpost,reSyncPayments>>
+
+[[_swagger_ref-resyncrecommendedpaymentsusingpost]]
+=== <<_swagger_resyncrecommendedpaymentsusingpost,resyncRecommendedPayments>>
+
+[[_swagger_ref-removesubscriptionusingdelete]]
+=== <<_swagger_removesubscriptionusingdelete,removeSubscription>>
+
+[[_swagger_ref-getaccountlistusingget]]
+=== <<_swagger_getaccountlistusingget,getAccountList>>
+
+[[_swagger_ref-resyncbalanceusingpost]]
+=== <<_swagger_resyncbalanceusingpost,reSyncBalance>>
+
+[[_swagger_ref-resyncinternalinvoicesusingpost_1]]
+=== <<_swagger_resyncinternalinvoicesusingpost_1,resyncInternalInvoices>>
+
+[[_swagger_ref-deleteinvoiceusingdelete]]
+=== <<_swagger_deleteinvoiceusingdelete,deleteInvoice>>
+
+[[_swagger_ref-resyncinvoicesusingpost]]
+=== <<_swagger_resyncinvoicesusingpost,resyncInvoices>>
+
+[[_swagger_ref-sendnotificationsusingpost]]
+=== <<_swagger_sendnotificationsusingpost,sendNotifications>>
+
+[[_swagger_ref-storepartnerposinfousingpost]]
+=== <<_swagger_storepartnerposinfousingpost,storePartnerPosInfo>>
+
+[[_swagger_ref-initsubscriptionsyncusingpost]]
+=== <<_swagger_initsubscriptionsyncusingpost,initSubscriptionSync>>
+
+[[_swagger_ref-fullresyncpaymentsusingpost]]
+=== <<_swagger_fullresyncpaymentsusingpost,fullResyncPayments>>
+
+[[_swagger_ref-resyncrecommendedpaymentsusingpost_1]]
+=== <<_swagger_resyncrecommendedpaymentsusingpost_1,resyncRecommendedPayments>>
+
+[[_swagger_ref-redistributepaymentsusingpost]]
+=== <<_swagger_redistributepaymentsusingpost,reDistributePayments>>
+
+[[_swagger_ref-getsubscriptionslistusingget]]
+=== <<_swagger_getsubscriptionslistusingget,getSubscriptionsList>>
+
+[[_swagger_ref-resyncsubscriptionusingpost]]
+=== <<_swagger_resyncsubscriptionusingpost,resyncSubscription>>
+
+[[_swagger_ref-getsyncerrorsusingget]]
+=== <<_swagger_getsyncerrorsusingget,getSyncErrors>>
+
+[[_swagger_ref-clearerrorsusingdelete]]
+=== <<_swagger_clearerrorsusingdelete,clearErrors>>
+
+[[_swagger_ref-getaccountsubscriptionsusingget_1]]
+=== <<_swagger_getaccountsubscriptionsusingget_1,getAccountSubscriptions>>
+
+[[_swagger_ref-getuserinvoicesusingget]]
+=== <<_swagger_getuserinvoicesusingget,getUserInvoices>>
+
+[[_swagger_ref-getinvoicepdfusingget]]
+=== <<_swagger_getinvoicepdfusingget,Получить счет в pdf>>
+
+[[_swagger_ref-createseenecoinvoiceusingpost_1]]
+=== <<_swagger_createseenecoinvoiceusingpost_1,Создать счет в Seeneco>>
+
+[[_swagger_ref-getnearestpaymentsusingget_1]]
+=== <<_swagger_getnearestpaymentsusingget_1,Получить список ближайших списаний>>
+
+[[_swagger_ref-recurrentpaymentsstatususingget]]
+=== <<_swagger_recurrentpaymentsstatususingget,recurrentPaymentsStatus>>
+
+[[_swagger_ref-disablerecurrentpaymentsusingpost]]
+=== <<_swagger_disablerecurrentpaymentsusingpost,disableRecurrentPayments>>
+
+[[_swagger_ref-enablerecurrentpaymentsusingpost]]
+=== <<_swagger_enablerecurrentpaymentsusingpost,enableRecurrentPayments>>
+
+[[_swagger_ref-getsubscriptioninfousingget]]
+=== <<_swagger_getsubscriptioninfousingget,getSubscriptionInfo>>
+
+[[_swagger_ref-getuserstatementsusingget]]
+=== <<_swagger_getuserstatementsusingget,Получить список УПД документов>>
+
+[[_swagger_ref-getstatementpdfusingget_1]]
+=== <<_swagger_getstatementpdfusingget_1,Скачать документ УПД в PDF>>
+
+[[_swagger_ref-createstatementusingpost]]
+=== <<_swagger_createstatementusingpost,Создать УПД документ>>
+
+[[_swagger_ref-getusersubscriptionsusingget]]
+=== <<_swagger_getusersubscriptionsusingget,getUserSubscriptions>>
+
+[[_swagger_ref-createsubscriptionusingpost]]
+=== <<_swagger_createsubscriptionusingpost,createSubscription>>
+
+

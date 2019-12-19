@@ -1,0 +1,15 @@
+
+[[_swagger_msaccountdto]]
+=== MsAccountDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**login** +
+__обязательно__|string
+|**password** +
+__обязательно__|string
+|===
+
+
+

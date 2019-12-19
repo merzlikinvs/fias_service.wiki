@@ -1,0 +1,49 @@
+
+[[_swagger_correctiondocdto]]
+=== CorrectionDocDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**amount** +
+__обязательно__|number
+|**cashier** +
+__необязательно__|<<_swagger_contractor,Contractor>>
+|**correctionType** +
+__обязательно__|enum (SALE, RETURN)
+|**dateTime** +
+__обязательно__|string (date-time)
+|**documentDate** +
+__обязательно__|string (date-time)
+|**documentName** +
+__обязательно__|string
+|**documentNumber** +
+__обязательно__|string
+|**documentType** +
+__обязательно__|enum (CUSTOM, REGULATION)
+|**fiscalDocumentDateTime** +
+__обязательно__|string (date-time)
+|**fiscalDocumentNumber** +
+__обязательно__|string
+|**fiscalDocumentSign** +
+__обязательно__|string
+|**id** +
+__обязательно__|string
+|**paymentType** +
+__обязательно__|enum (CASH, CARD, PREPAID, CREDIT)
+|**shiftDoc** +
+__необязательно__|<<_swagger_shiftdocdto,ShiftDocDto>>
+|**shiftNum** +
+__необязательно__|integer (int32)
+|**taxMode** +
+__необязательно__|enum (COMMON, SIMPLIFIED, SIMPLIFIED_WITH_EXPENSE, ENVD, COMMON_AGRICULTURAL, PATENT)
+|**userCode** +
+__необязательно__|string
+|**vatRevision** +
+__необязательно__|string
+|**vatTag** +
+__обязательно__|enum (1102, 1103, 1104, 1105, 1106, 1107)
+|===
+
+
+

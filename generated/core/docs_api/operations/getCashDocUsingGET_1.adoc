@@ -1,0 +1,45 @@
+
+[[_swagger_getcashdocusingget_1]]
+=== Получить чек
+....
+GET /v1/retail-point/{retailPointId}/shift/{shiftDocId}/cashdoc/{cashDocId}
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Path**|**cashDocId** +
+__обязательно__|cashDocId|string
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string
+|**Path**|**shiftDocId** +
+__обязательно__|shiftDocId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_cashdocdto,CashDocDto>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* cash-doc-v-1-controller
+
+
+

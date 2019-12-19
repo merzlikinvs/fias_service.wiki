@@ -1,0 +1,13 @@
+
+[[_swagger_flightnormalrequeststatusdto]]
+=== FlightNormalRequestStatusDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**status** +
+__обязательно__|enum (NEW, PROCESSING, DONE)
+|===
+
+
+

@@ -1,0 +1,41 @@
+
+[[_swagger_getrequestusingget_1]]
+=== getRequest
+....
+GET /v1/admin/light-start/request/{requestId}
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Path**|**requestId** +
+__обязательно__|requestId|string
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_lightstartrequestresponse,LightStartRequestResponse>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* light-start-admin-controller
+
+
+

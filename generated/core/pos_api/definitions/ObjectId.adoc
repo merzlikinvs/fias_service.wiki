@@ -1,0 +1,25 @@
+
+[[_swagger_objectid]]
+=== ObjectId
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**counter** +
+__необязательно__|integer (int32)
+|**date** +
+__необязательно__|string (date-time)
+|**machineIdentifier** +
+__необязательно__|integer (int32)
+|**processIdentifier** +
+__необязательно__|integer (int32)
+|**time** +
+__необязательно__|integer (int64)
+|**timeSecond** +
+__необязательно__|integer (int32)
+|**timestamp** +
+__необязательно__|integer (int32)
+|===
+
+
+

@@ -1,0 +1,25 @@
+
+[[_swagger_createstatementrequest]]
+=== CreateStatementRequest
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**customerAddress** +
+__необязательно__|Адрес покупателя|string
+|**docDate** +
+__необязательно__|Дата счет фактуры|string (date-time)
+|**docNum** +
+__необязательно__|Номер счет фактуры|string
+|**statementPositions** +
+__необязательно__|Позиции документа|< <<_swagger_statementposition,StatementPosition>> > array
+|**sum** +
+__необязательно__|Общая стоимость товаров без налога|number
+|**totalIncludingVat** +
+__необязательно__|Общая стоимость товаров с налогом|number
+|**vatSum** +
+__необязательно__|Сумма налога|number
+|===
+
+
+

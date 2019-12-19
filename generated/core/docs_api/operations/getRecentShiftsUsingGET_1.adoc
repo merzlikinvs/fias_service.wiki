@@ -1,0 +1,43 @@
+
+[[_swagger_getrecentshiftsusingget_1]]
+=== getRecentShifts
+....
+GET /v1/retail-point/{retailPointId}/get-recent-shifts
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Query**|**days** +
+__необязательно__|days|integer (int32)|`14`
+|**Path**|**retailPointId** +
+__обязательно__|retailPointId|string|
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|< <<_swagger_shiftdocdto,ShiftDocDto>> > array
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* shift-doc-v-1-controller
+
+
+

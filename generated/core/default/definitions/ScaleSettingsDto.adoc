@@ -1,0 +1,17 @@
+
+[[_swagger_scalesettingsdto]]
+=== ScaleSettingsDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**port** +
+__обязательно__|string
+|**props** +
+__обязательно__|object
+|**protocol** +
+__обязательно__|enum (CAS, SHTRIH)
+|===
+
+
+

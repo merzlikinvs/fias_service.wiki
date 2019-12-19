@@ -1,0 +1,41 @@
+
+[[_swagger_paths]]
+== Пути
+
+[[_swagger_ref-getorderusingget_8]]
+=== <<_swagger_getorderusingget_8,getOrder>>
+
+[[_swagger_ref-deleteorderusingdelete_8]]
+=== <<_swagger_deleteorderusingdelete_8,deleteOrder>>
+
+[[_swagger_ref-getorderusingget_9]]
+=== <<_swagger_getorderusingget_9,getOrder>>
+
+[[_swagger_ref-deleteorderusingdelete_9]]
+=== <<_swagger_deleteorderusingdelete_9,deleteOrder>>
+
+[[_swagger_ref-importretailpointcatalogusingpost_3]]
+=== <<_swagger_importretailpointcatalogusingpost_3,importRetailPointCatalog>>
+
+[[_swagger_ref-getordersusingget_10]]
+=== <<_swagger_getordersusingget_10,getOrders>>
+
+[[_swagger_ref-editusingput_2]]
+=== <<_swagger_editusingput_2,Изменение существующего заказа>>
+
+[[_swagger_ref-storeusingpost_2]]
+=== <<_swagger_storeusingpost_2,Создание нового заказа>>
+
+[[_swagger_ref-getorderusingget_10]]
+=== <<_swagger_getorderusingget_10,Получение заказа>>
+
+[[_swagger_ref-deleteorderusingdelete_10]]
+=== <<_swagger_deleteorderusingdelete_10,Удаление заказа>>
+
+[[_swagger_ref-getordersusingget_11]]
+=== <<_swagger_getordersusingget_11,getOrders>>
+
+[[_swagger_ref-deleteordersusingdelete_4]]
+=== <<_swagger_deleteordersusingdelete_4,deleteOrders>>
+
+

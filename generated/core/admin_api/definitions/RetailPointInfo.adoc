@@ -1,0 +1,47 @@
+
+[[_swagger_retailpointinfo]]
+=== RetailPointInfo
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**address** +
+__необязательно__|string
+|**fullAddress** +
+__необязательно__|<<_swagger_address,Address>>
+|**id** +
+__необязательно__|string
+|**inn** +
+__необязательно__|string
+|**kkmInfo** +
+__необязательно__|<<_swagger_registrationkkminfodto,RegistrationKKMInfoDto>>
+|**kktStatus** +
+__необязательно__|enum (POS_NOT_LINKED, POS_VERSION_OUTDATED, KKT_NOT_PLUGGED, KKT_NOT_ENABLED_FOR_FZ54, FN_NOT_PLUGGED, NOT_REGISTERED, REGISTERED)
+|**lastRequestInfo** +
+__необязательно__|<<_swagger_requestinfo,RequestInfo>>
+|**name** +
+__необязательно__|string
+|**payments** +
+__необязательно__|<<_swagger_payments,Payments>>
+|**phone** +
+__необязательно__|string
+|**pointsWithSharedCatalog** +
+__необязательно__|< string > array
+|**posLinkToken** +
+__необязательно__|string
+|**props** +
+__обязательно__|object
+|**registrationRequestStatus** +
+__необязательно__|enum (NOT_EXISTS, DRAFT, STARTED, OFD_WAIT_DECL_SIGN, DECL_SIGNING, OFD_WAIT_IRUD, OFD_WAIT_RNM, OFD_WAIT_REPORT, OFD_WAIT_REPORT_SIGN, REPORT_SIGNING, OFD_WAIT_FOR_FINAL_RESPONSE, REPORT_PRINT_REQUESTED, REPORT_PRINT_ERROR, REPORT_PRINTED, REGISTERED, ERROR)
+|**remotePointInfo** +
+__необязательно__|<<_swagger_retailpointinfo,RetailPointInfo>>
+|**settings** +
+__необязательно__|<<_swagger_retailpointsettingsdto,RetailPointSettingsDto>>
+|**timeZoneId** +
+__необязательно__|string
+|**type** +
+__необязательно__|enum (INDEPENDENT, SHARED)
+|===
+
+
+

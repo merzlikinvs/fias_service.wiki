@@ -1,0 +1,43 @@
+
+[[_swagger_getaccountpaymentsusingget]]
+=== getAccountPayments
+....
+GET /v1/billing/account/{accountId}/payments
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Path**|**accountId** +
+__обязательно__|accountId|string|
+|**Query**|**with-virtual** +
+__необязательно__|with-virtual|boolean|`"false"`
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|< <<_swagger_billingsubscriptionpayment,BillingSubscriptionPayment>> > array
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-controller
+
+
+

@@ -1,0 +1,21 @@
+
+[[_swagger_billingaccountdto]]
+=== BillingAccountDto
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**accountId** +
+__необязательно__|ID абонента|string
+|**balance** +
+__необязательно__|Остаток на балансе|number
+|**companyName** +
+__необязательно__|Название компании|string
+|**modulbankClient** +
+__необязательно__|Является клиентом модульбанка|boolean
+|**recurrentPayments** +
+__необязательно__|Подключены рекуррентные платежи|boolean
+|===
+
+
+

@@ -1,0 +1,45 @@
+
+[[_swagger_getstatementsusingget]]
+=== getStatements
+....
+GET /v1/admin/billing/statements
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Query**|**count** +
+__необязательно__|count|integer (int32)|`10`
+|**Query**|**q** +
+__необязательно__|q|string|
+|**Query**|**start** +
+__необязательно__|start|integer (int32)|`0`
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_0c550a4495866296c2602f33a1aa8f1b,PageResponse«BillingStatementResponse»>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-statement-admin-controller
+
+
+

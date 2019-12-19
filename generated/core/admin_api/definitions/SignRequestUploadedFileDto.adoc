@@ -1,0 +1,17 @@
+
+[[_swagger_signrequestuploadedfiledto]]
+=== SignRequestUploadedFileDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**contentType** +
+__обязательно__|string
+|**fileName** +
+__обязательно__|string
+|**sendDate** +
+__обязательно__|string (date-time)
+|===
+
+
+

@@ -1,0 +1,17 @@
+
+[[_d0f775aa00f74820994af253f2ad3829]]
+=== PageResponse«DTOStatement»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**data** +
+__необязательно__|< <<_swagger_dtostatement,DTOStatement>> > array
+|**pos** +
+__обязательно__|integer (int32)
+|**total_count** +
+__обязательно__|integer (int64)
+|===
+
+
+

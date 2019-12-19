@@ -1,0 +1,69 @@
+
+[[_swagger_msretailstore]]
+=== MSRetailStore
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**accountId** +
+__необязательно__||string
+|**acquire** +
+__необязательно__||<<_swagger_mscounterparty,MSCounterParty>>
+|**active** +
+__необязательно__||boolean
+|**address** +
+__необязательно__||string
+|**archived** +
+__обязательно__||boolean
+|**attributes** +
+__необязательно__||< <<_swagger_msattribute,MSAttribute>> > array
+|**cashiers** +
+__необязательно__||<<_bc85dd78dd1d481d638fd6c5622d6cf8,MSList«MSCashier»>>
+|**code** +
+__необязательно__||string
+|**controlCashierChoice** +
+__необязательно__||boolean
+|**controlShippingStock** +
+__необязательно__||boolean
+|**customerOrderStates** +
+__необязательно__||< <<_swagger_msstate,MSState>> > array
+|**description** +
+__необязательно__||string
+|**discountEnable** +
+__необязательно__||boolean
+|**discountMaxPercent** +
+__необязательно__||integer (int32)
+|**externalCode** +
+__необязательно__||string
+|**group** +
+__необязательно__||<<_swagger_msgroup,MSGroup>>
+|**id** +
+__необязательно__||string
+|**lastOperationNames** +
+__необязательно__||< <<_swagger_msoperationname,MSOperationName>> > array
+|**meta** +
+__необязательно__||<<_swagger_msmetadata,MSMetaData>>
+|**name** +
+__необязательно__||string
+|**orderToState** +
+__необязательно__||<<_swagger_msstate,MSState>>
+|**organization** +
+__необязательно__||<<_swagger_msorganization,MSOrganization>>
+|**owner** +
+__необязательно__||object
+|**priceType** +
+__необязательно__||string
+|**shared** +
+__обязательно__||boolean
+|**store** +
+__необязательно__||<<_swagger_msstore,MSStore>>
+|**syncId** +
+__необязательно__||string
+|**updated** +
+__необязательно__|**Пример** : `"yyyy-MM-dd HH:mm:ss"`|string
+|**version** +
+__необязательно__||integer (int32)
+|===
+
+
+

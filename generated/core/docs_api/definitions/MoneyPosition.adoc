@@ -1,0 +1,21 @@
+
+[[_swagger_moneyposition]]
+=== MoneyPosition
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**createDateTime** +
+__необязательно__|string
+|**paymentDetails** +
+__необязательно__|<<_swagger_paymentdetails,PaymentDetails>>
+|**paymentType** +
+__необязательно__|enum (CASH, CARD, PREPAID, CREDIT)
+|**sum** +
+__необязательно__|number
+|**userCode** +
+__необязательно__|string
+|===
+
+
+

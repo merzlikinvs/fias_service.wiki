@@ -1,0 +1,23 @@
+
+[[_swagger_ingenico]]
+=== Ingenico
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**buttonText** +
+__необязательно__|string
+|**currencyCode** +
+__необязательно__|string
+|**enabled** +
+__обязательно__|boolean
+|**name** +
+__необязательно__|string
+|**printName** +
+__необязательно__|string
+|**props** +
+__обязательно__|object
+|===
+
+
+

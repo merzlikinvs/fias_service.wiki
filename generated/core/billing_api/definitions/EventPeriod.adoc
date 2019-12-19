@@ -1,0 +1,15 @@
+
+[[_swagger_eventperiod]]
+=== EventPeriod
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**beginDate** +
+__необязательно__|Начало периода|string (date-time)
+|**endDate** +
+__необязательно__|Конец периода|string (date-time)
+|===
+
+
+

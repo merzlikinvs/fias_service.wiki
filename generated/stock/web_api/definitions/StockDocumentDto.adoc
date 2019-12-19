@@ -1,0 +1,31 @@
+
+[[_swagger_stockdocumentdto]]
+=== StockDocumentDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**comment** +
+__необязательно__|string
+|**createDateTime** +
+__обязательно__|string (date-time)
+|**documentDateTime** +
+__обязательно__|string (date-time)
+|**documentSum** +
+__обязательно__|<<_swagger_money,Money>>
+|**id** +
+__обязательно__|string
+|**items** +
+__обязательно__|< <<_swagger_stockdocumentitemdto,StockDocumentItemDto>> > array
+|**number** +
+__обязательно__|string
+|**provider** +
+__необязательно__|<<_swagger_stockprovider,StockProvider>>
+|**status** +
+__обязательно__|enum (DRAFT, CLOSED)
+|**type** +
+__обязательно__|enum (PROVIDER_SUPPLY, PROVIDER_RETURN, WRITE_OFF, INVENTORY)
+|===
+
+
+

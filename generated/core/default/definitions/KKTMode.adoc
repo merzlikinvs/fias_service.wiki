@@ -1,0 +1,23 @@
+
+[[_swagger_kktmode]]
+=== KKTMode
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**autoMode** +
+__обязательно__|boolean
+|**autonomusMode** +
+__обязательно__|boolean
+|**encryptData** +
+__обязательно__|boolean
+|**usedForBlanks** +
+__обязательно__|boolean
+|**usedForInternet** +
+__обязательно__|boolean
+|**usedForServices** +
+__обязательно__|boolean
+|===
+
+
+

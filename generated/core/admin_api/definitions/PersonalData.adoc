@@ -1,0 +1,19 @@
+
+[[_swagger_personaldata]]
+=== PersonalData
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**city** +
+__необязательно__|string
+|**email** +
+__необязательно__|string
+|**name** +
+__необязательно__|string
+|**phone** +
+__необязательно__|string
+|===
+
+
+

@@ -1,0 +1,13 @@
+
+[[_swagger_importresult]]
+=== ImportResult
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**result** +
+__обязательно__|string
+|===
+
+
+

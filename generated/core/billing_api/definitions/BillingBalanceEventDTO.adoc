@@ -1,0 +1,27 @@
+
+[[_swagger_billingbalanceeventdto]]
+=== BillingBalanceEventDTO
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**date** +
+__необязательно__|Дата события|string (date-time)
+|**name** +
+__необязательно__|Наименование события|string
+|**period** +
+__необязательно__|Период|<<_swagger_eventperiod,EventPeriod>>
+|**serviceName** +
+__необязательно__|Название услуга|string
+|**sum** +
+__необязательно__|Сумма оплаты/списания|number
+|**sumBalance** +
+__необязательно__|Сумма баланса|number
+|**sumIn** +
+__необязательно__|Сумма оплаты|number
+|**sumOut** +
+__необязательно__|Сумма списания|number
+|===
+
+
+

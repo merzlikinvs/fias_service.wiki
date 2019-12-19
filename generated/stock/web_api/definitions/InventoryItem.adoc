@@ -1,0 +1,21 @@
+
+[[_swagger_inventoryitem]]
+=== InventoryItem
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**barcode** +
+__необязательно__|string
+|**inventoryCode** +
+__обязательно__|string
+|**measure** +
+__необязательно__|enum (pcs, kg, ltr, m, m2, m3, h, other)
+|**minimalBalance** +
+__обязательно__|<<_swagger_quantity,Quantity>>
+|**name** +
+__необязательно__|string
+|===
+
+
+

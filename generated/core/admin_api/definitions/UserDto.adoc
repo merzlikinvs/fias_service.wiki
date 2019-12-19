@@ -1,0 +1,41 @@
+
+[[_swagger_userdto]]
+=== UserDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**activated** +
+__необязательно__|boolean
+|**activationToken** +
+__необязательно__|string
+|**blocked** +
+__необязательно__|boolean
+|**companyId** +
+__необязательно__|string
+|**creationDate** +
+__необязательно__|string (date-time)
+|**email** +
+__необязательно__|string
+|**featureSet** +
+__необязательно__|enum (basic, start, standard)
+|**id** +
+__необязательно__|string
+|**phone** +
+__необязательно__|string
+|**retailPoints** +
+__необязательно__|< <<_swagger_retailpointdto,RetailPointDto>> > array
+|**retailPointsCount** +
+__необязательно__|integer (int64)
+|**roles** +
+__необязательно__|< string > array
+|**userCompanyName** +
+__необязательно__|string
+|**userFullName** +
+__необязательно__|string
+|**vendorId** +
+__необязательно__|string
+|===
+
+
+

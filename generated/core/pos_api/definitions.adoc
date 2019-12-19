@@ -1,0 +1,119 @@
+
+[[_swagger_definitions]]
+== Определения
+
+[[_swagger_ref-address]]
+=== <<_swagger_address,Address>>
+
+[[_swagger_ref-alcoholtimerestritiondto]]
+=== <<_swagger_alcoholtimerestritiondto,AlcoholTimeRestritionDto>>
+
+[[_swagger_ref-alipaypayment]]
+=== <<_swagger_alipaypayment,AlipayPayment>>
+
+[[_swagger_ref-alipayproxysettings]]
+=== <<_swagger_alipayproxysettings,AlipayProxySettings>>
+
+[[_swagger_ref-bluetoothdatachanneldto]]
+=== <<_swagger_bluetoothdatachanneldto,BluetoothDataChannelDto>>
+
+[[_swagger_ref-checksettingsdto]]
+=== <<_swagger_checksettingsdto,CheckSettingsDto>>
+
+[[_swagger_ref-datachanneldto]]
+=== <<_swagger_datachanneldto,DataChannelDto>>
+
+[[_swagger_ref-dummydatachanneldto]]
+=== <<_swagger_dummydatachanneldto,DummyDataChannelDto>>
+
+[[_swagger_ref-dummyretailpointfiscalprinterdriverdto]]
+=== <<_swagger_dummyretailpointfiscalprinterdriverdto,DummyRetailPointFiscalPrinterDriverDto>>
+
+[[_swagger_ref-egaissettingsdto]]
+=== <<_swagger_egaissettingsdto,EGAISSettingsDto>>
+
+[[_swagger_ref-emuldatachanneldto]]
+=== <<_swagger_emuldatachanneldto,EmulDataChannelDto>>
+
+[[_swagger_ref-generalpayment]]
+=== <<_swagger_generalpayment,GeneralPayment>>
+
+[[_swagger_ref-hardwaresettingsdto]]
+=== <<_swagger_hardwaresettingsdto,HardwareSettingsDto>>
+
+[[_swagger_ref-ingenico]]
+=== <<_swagger_ingenico,Ingenico>>
+
+[[_swagger_ref-ofdsettingsdto]]
+=== <<_swagger_ofdsettingsdto,OFDSettingsDto>>
+
+[[_swagger_ref-objectid]]
+=== <<_swagger_objectid,ObjectId>>
+
+[[_swagger_ref-ordersettingsdto]]
+=== <<_swagger_ordersettingsdto,OrderSettingsDto>>
+
+[[_swagger_ref-paymepayment]]
+=== <<_swagger_paymepayment,PaymePayment>>
+
+[[_swagger_ref-payments]]
+=== <<_swagger_payments,Payments>>
+
+[[_swagger_ref-prepaid]]
+=== <<_swagger_prepaid,Prepaid>>
+
+[[_swagger_ref-printersettingsdto]]
+=== <<_swagger_printersettingsdto,PrinterSettingsDto>>
+
+[[_swagger_ref-processingsettingsdto]]
+=== <<_swagger_processingsettingsdto,ProcessingSettingsDto>>
+
+[[_swagger_ref-programmablefield]]
+=== <<_swagger_programmablefield,ProgrammableField>>
+
+[[_swagger_ref-registrationkkminfodto]]
+=== <<_swagger_registrationkkminfodto,RegistrationKKMInfoDto>>
+
+[[_swagger_ref-requestinfo]]
+=== <<_swagger_requestinfo,RequestInfo>>
+
+[[_swagger_ref-retailpointatolfiscalprinterdriverdto]]
+=== <<_swagger_retailpointatolfiscalprinterdriverdto,RetailPointAtolFiscalPrinterDriverDto>>
+
+[[_swagger_ref-retailpointfiscalprinterdriverdto]]
+=== <<_swagger_retailpointfiscalprinterdriverdto,RetailPointFiscalPrinterDriverDto>>
+
+[[_swagger_ref-retailpointfiscalprinterdto]]
+=== <<_swagger_retailpointfiscalprinterdto,RetailPointFiscalPrinterDto>>
+
+[[_swagger_ref-retailpointinfo]]
+=== <<_swagger_retailpointinfo,RetailPointInfo>>
+
+[[_swagger_ref-retailpointlight]]
+=== <<_swagger_retailpointlight,RetailPointLight>>
+
+[[_swagger_ref-retailpointsettingsdto]]
+=== <<_swagger_retailpointsettingsdto,RetailPointSettingsDto>>
+
+[[_swagger_ref-scalesettingsdto]]
+=== <<_swagger_scalesettingsdto,ScaleSettingsDto>>
+
+[[_swagger_ref-serialdatachanneldto]]
+=== <<_swagger_serialdatachanneldto,SerialDataChannelDto>>
+
+[[_793cb1743b9283d7c9875de7898dad02]]
+=== <<_583fccbff5d151cb147e24cf9b2e9508,Stream«RetailPointInfo»>>
+
+[[_19cb2442e44868c179b1f58f48bbb346]]
+=== <<_2e891ee0fa144262281f6f42517cd58e,Stream«RetailPointLight»>>
+
+[[_swagger_ref-tcpdatachanneldto]]
+=== <<_swagger_tcpdatachanneldto,TcpDataChannelDto>>
+
+[[_swagger_ref-timeperioddto]]
+=== <<_swagger_timeperioddto,TimePeriodDto>>
+
+[[_swagger_ref-userregistrationdto]]
+=== <<_swagger_userregistrationdto,UserRegistrationDto>>
+
+

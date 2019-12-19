@@ -1,0 +1,95 @@
+
+[[_swagger_retailpointsettingsdto]]
+=== RetailPointSettingsDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**aboutModulPosUrl** +
+__необязательно__|string
+|**alcoholSaleTime** +
+__необязательно__|<<_swagger_alcoholtimerestritiondto,AlcoholTimeRestritionDto>>
+|**autoPayoutOnShiftClose** +
+__необязательно__|boolean
+|**catalogUpdateInterval** +
+__необязательно__|integer (int32)
+|**checkRoundNumber** +
+__необязательно__|number
+|**checkSettings** +
+__необязательно__|<<_swagger_checksettingsdto,CheckSettingsDto>>
+|**continueCheckClose** +
+__обязательно__|boolean
+|**creditAllowed** +
+__обязательно__|boolean
+|**defaultTaxMode** +
+__необязательно__|enum (COMMON, SIMPLIFIED, SIMPLIFIED_WITH_EXPENSE, ENVD, COMMON_AGRICULTURAL, PATENT)
+|**defaultVatTag** +
+__необязательно__|integer (int32)
+|**egaisSettings** +
+__необязательно__|<<_swagger_egaissettingsdto,EGAISSettingsDto>>
+|**egaisWebUIURL** +
+__необязательно__|string
+|**fiscalPrinter** +
+__необязательно__|<<_swagger_retailpointfiscalprinterdto,RetailPointFiscalPrinterDto>>
+|**fiscalServiceEnabled** +
+__обязательно__|boolean
+|**freeSaleBarcode** +
+__необязательно__|string
+|**freeSaleEnabled** +
+__обязательно__|boolean
+|**freeSaleVatTag** +
+__необязательно__|integer (int32)
+|**hardwareSettings** +
+__необязательно__|<<_swagger_hardwaresettingsdto,HardwareSettingsDto>>
+|**isContinueCheckClose** +
+__обязательно__|boolean
+|**isPostponeAllowed** +
+__обязательно__|boolean
+|**isPriceEditAllowed** +
+__обязательно__|boolean
+|**movePostponeToNextShift** +
+__обязательно__|boolean
+|**moveRemainsToNextShift** +
+__необязательно__|boolean
+|**ofdEnabled** +
+__необязательно__|boolean
+|**ofdSettings** +
+__необязательно__|<<_swagger_ofdsettingsdto,OFDSettingsDto>>
+|**orderSettings** +
+__необязательно__|<<_swagger_ordersettingsdto,OrderSettingsDto>>
+|**positionRoundNumber** +
+__необязательно__|number
+|**postponeAllowed** +
+__обязательно__|boolean
+|**prepaidAllowed** +
+__обязательно__|boolean
+|**priceEditAllowed** +
+__обязательно__|boolean
+|**printOnShiftClose** +
+__необязательно__|< string > array
+|**props** +
+__обязательно__|object
+|**remoteFnPassword** +
+__необязательно__|string
+|**remoteFnRetailPointId** +
+__необязательно__|string
+|**remoteFnUsername** +
+__необязательно__|string
+|**returnWithoutSaleAllowed** +
+__необязательно__|boolean
+|**showBatteryReplacementNotification** +
+__обязательно__|boolean
+|**statusUpdateInterval** +
+__необязательно__|integer (int32)
+|**stockBalanceEnabled** +
+__обязательно__|boolean
+|**stopFnServiceOnErrors** +
+__обязательно__|boolean
+|**tobaccoDatamatrixRequest** +
+__обязательно__|boolean
+|**weightBarcodeFormat** +
+__необязательно__|string
+|===
+
+
+

@@ -1,0 +1,47 @@
+
+[[_swagger_createseenecoinvoiceusingpost_1]]
+=== Создать счет в Seeneco
+....
+POST /v1/billing/invoices/seeneco
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Body**|**request** +
+__обязательно__|request|<<_swagger_createseenecoinvoicerequest,CreateSeenecoInvoiceRequest>>
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_createseenecoinvoiceresponse,CreateSeenecoInvoiceResponse>>
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `application/json`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* billing-invoice-controller
+
+
+

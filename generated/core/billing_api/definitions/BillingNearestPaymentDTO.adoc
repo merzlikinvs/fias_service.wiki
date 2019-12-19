@@ -1,0 +1,19 @@
+
+[[_swagger_billingnearestpaymentdto]]
+=== BillingNearestPaymentDTO
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**accountId** +
+__необязательно__|Идентификатор аккаунта|string
+|**date** +
+__необязательно__|Дата списания|string (date)
+|**recommendedSum** +
+__необязательно__|Сумма рекомендуемого платежа|number
+|**sum** +
+__необязательно__|Сумма списания|number
+|===
+
+
+

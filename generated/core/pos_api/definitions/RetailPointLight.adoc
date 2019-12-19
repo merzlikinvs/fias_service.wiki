@@ -1,0 +1,21 @@
+
+[[_swagger_retailpointlight]]
+=== RetailPointLight
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**address** +
+__необязательно__|string
+|**fiscalServiceEnabled** +
+__необязательно__|boolean
+|**id** +
+__обязательно__|string
+|**name** +
+__обязательно__|string
+|**posLinkToken** +
+__необязательно__|string
+|===
+
+
+

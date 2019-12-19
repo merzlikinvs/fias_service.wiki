@@ -1,0 +1,51 @@
+
+[[_swagger_getretailpointcashdocsusingget]]
+=== Поиск чеков по запросу
+....
+GET /v1/retail-point/{retailPointId}/cashdocs
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Query**|**count** +
+__необязательно__|Кол-во документов на странице|integer (int32)|`1000`
+|**Query**|**q** +
+__необязательно__|Запрос в формате RSQL|string|
+|**Path**|**retailPointId** +
+__необязательно__|Идентификатор точки|string|
+|**Query**|**sortDirection** +
+__необязательно__|Порядок сортировки|string|`"asc"`
+|**Query**|**sortField** +
+__необязательно__|Поле сортировки|string|`"endDateTime"`
+|**Query**|**start** +
+__необязательно__|Индекс документа с которого начинается страница|integer (int32)|`0`
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_16ee07114febb19f172d7417d981df9e,PageResponse«CashDocDto»>>
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* cash-doc-v-1-controller
+
+
+

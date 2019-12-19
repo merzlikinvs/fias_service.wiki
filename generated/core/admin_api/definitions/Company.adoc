@@ -1,0 +1,29 @@
+
+[[_swagger_company]]
+=== Company
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**blocked** +
+__необязательно__|boolean
+|**companyName** +
+__необязательно__|string
+|**id** +
+__обязательно__|string
+|**inn** +
+__необязательно__|string
+|**kpp** +
+__необязательно__|string
+|**msIntegrationEnabled** +
+__обязательно__|boolean
+|**msLogin** +
+__необязательно__|string
+|**msPassword** +
+__необязательно__|string
+|**stockEnabled** +
+__обязательно__|boolean
+|===
+
+
+

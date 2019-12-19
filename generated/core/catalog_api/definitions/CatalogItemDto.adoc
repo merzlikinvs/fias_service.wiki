@@ -1,0 +1,23 @@
+
+[[_swagger_catalogitemdto]]
+=== CatalogItemDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**catalog** +
+__обязательно__|<<_swagger_catalog,Catalog>>
+|**catalogEntity** +
+__обязательно__|<<_swagger_catalogentity,CatalogEntity>>
+|**catalogId** +
+__обязательно__|string
+|**entityId** +
+__обязательно__|string
+|**modificationTime** +
+__обязательно__|integer (int64)
+|**removed** +
+__обязательно__|boolean
+|===
+
+
+

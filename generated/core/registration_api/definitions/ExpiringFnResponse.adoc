@@ -1,0 +1,19 @@
+
+[[_swagger_expiringfnresponse]]
+=== ExpiringFnResponse
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**days** +
+__необязательно__|Количество оставшихся дней|integer (int32)
+|**fnNo** +
+__необязательно__|Серийный номер фн|string
+|**retailPointId** +
+__необязательно__|Ид точки|string
+|**retailPointName** +
+__необязательно__|Название точки|string
+|===
+
+
+

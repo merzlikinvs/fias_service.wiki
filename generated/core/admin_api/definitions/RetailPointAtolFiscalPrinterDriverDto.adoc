@@ -1,0 +1,31 @@
+
+[[_swagger_retailpointatolfiscalprinterdriverdto]]
+=== RetailPointAtolFiscalPrinterDriverDto
+[%hardbreaks]
+__Полиморфизм__ : Наследование
+__Дискриминатор__ : protocol
+
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**protocol** +
+__необязательно__|string
+|**accessPassword** +
+__необязательно__|integer (int32)
+|**channel** +
+__необязательно__|<<_swagger_retailpointatoldatachanneldto,RetailPointAtolDataChannelDto>>
+|**modelCode** +
+__необязательно__|integer (int32)
+|**nativeProtocol** +
+__необязательно__|integer (int32)
+|**ofdPort** +
+__необязательно__|string
+|**props** +
+__обязательно__|object
+|**userPassword** +
+__необязательно__|integer (int32)
+|===
+
+
+

@@ -1,0 +1,27 @@
+
+[[_swagger_flightnormalrequestdto]]
+=== FlightNormalRequestDto
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**phone** +
+__необязательно__||string
+|**inn** +
+__обязательно__||string
+|**kpp** +
+__необязательно__|**Шаблон** : `"^\\d{9}$\|^$"`|string
+|**reRegistrationLight** +
+__необязательно__||boolean
+|**personConsent** +
+__необязательно__||boolean
+|**adminMessage** +
+__необязательно__||string
+|**whiteLabel** +
+__необязательно__|**Шаблон** : `"(modulkassa\|raif)"`|string
+|**executor** +
+__необязательно__||string
+|===
+
+
+

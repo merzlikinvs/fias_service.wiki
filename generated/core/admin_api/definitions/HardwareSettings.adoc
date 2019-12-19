@@ -1,0 +1,17 @@
+
+[[_swagger_hardwaresettings]]
+=== HardwareSettings
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**printerSettings** +
+__необязательно__|<<_swagger_printersettings,PrinterSettings>>
+|**processing** +
+__необязательно__|<<_swagger_processingsettings,ProcessingSettings>>
+|**scales** +
+__необязательно__|<<_swagger_scalesettings,ScaleSettings>>
+|===
+
+
+

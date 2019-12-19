@@ -1,0 +1,15 @@
+
+[[_swagger_boundretailpointsdto]]
+=== BoundRetailPointsDto
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**emails** +
+__необязательно__|Список email клиентов|< string > array
+|**pointIds** +
+__необязательно__|Список идентификаторов точек|< string > array
+|===
+
+
+

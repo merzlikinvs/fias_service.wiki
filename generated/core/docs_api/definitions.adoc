@@ -1,0 +1,125 @@
+
+[[_swagger_definitions]]
+== Определения
+
+[[_swagger_ref-alipaypaymentdetails]]
+=== <<_swagger_alipaypaymentdetails,AlipayPaymentDetails>>
+
+[[_swagger_ref-cashdocagentinformation]]
+=== <<_swagger_cashdocagentinformation,CashDocAgentInformation>>
+
+[[_swagger_ref-cashdocdto]]
+=== <<_swagger_cashdocdto,CashDocDto>>
+
+[[_swagger_ref-cashdocfiscalinfo]]
+=== <<_swagger_cashdocfiscalinfo,CashDocFiscalInfo>>
+
+[[_swagger_ref-clientinformation]]
+=== <<_swagger_clientinformation,ClientInformation>>
+
+[[_swagger_ref-clientinformationdto]]
+=== <<_swagger_clientinformationdto,ClientInformationDto>>
+
+[[_swagger_ref-contractor]]
+=== <<_swagger_contractor,Contractor>>
+
+[[_swagger_ref-correctiondocdto]]
+=== <<_swagger_correctiondocdto,CorrectionDocDto>>
+
+[[_swagger_ref-discountdoc]]
+=== <<_swagger_discountdoc,DiscountDoc>>
+
+[[_swagger_ref-externalpaymentdetails]]
+=== <<_swagger_externalpaymentdetails,ExternalPaymentDetails>>
+
+[[_swagger_ref-fiscalinfo]]
+=== <<_swagger_fiscalinfo,FiscalInfo>>
+
+[[_swagger_ref-goodmodifier]]
+=== <<_swagger_goodmodifier,GoodModifier>>
+
+[[_swagger_ref-hotkeygroup]]
+=== <<_swagger_hotkeygroup,HotKeyGroup>>
+
+[[_swagger_ref-ingenicopaymentsdetails]]
+=== <<_swagger_ingenicopaymentsdetails,IngenicoPaymentsDetails>>
+
+[[_swagger_ref-inventitem]]
+=== <<_swagger_inventitem,InventItem>>
+
+[[_swagger_ref-inventitemgroup]]
+=== <<_swagger_inventitemgroup,InventItemGroup>>
+
+[[_swagger_ref-inventmodifiergroup]]
+=== <<_swagger_inventmodifiergroup,InventModifierGroup>>
+
+[[_swagger_ref-inventposition]]
+=== <<_swagger_inventposition,InventPosition>>
+
+[[_swagger_ref-inventpositiondto]]
+=== <<_swagger_inventpositiondto,InventPositionDto>>
+
+[[_swagger_ref-inventorypositionagentinformation]]
+=== <<_swagger_inventorypositionagentinformation,InventoryPositionAgentInformation>>
+
+[[_swagger_ref-item2grouplink]]
+=== <<_swagger_item2grouplink,Item2GroupLink>>
+
+[[_swagger_ref-kkminfo]]
+=== <<_swagger_kkminfo,KKMInfo>>
+
+[[_swagger_ref-kktmode]]
+=== <<_swagger_kktmode,KKTMode>>
+
+[[_swagger_ref-loyaltysystemdata]]
+=== <<_swagger_loyaltysystemdata,LoyaltySystemData>>
+
+[[_swagger_ref-moneydocdto]]
+=== <<_swagger_moneydocdto,MoneyDocDto>>
+
+[[_swagger_ref-moneyposition]]
+=== <<_swagger_moneyposition,MoneyPosition>>
+
+[[_swagger_ref-orderdto]]
+=== <<_swagger_orderdto,OrderDto>>
+
+[[_swagger_ref-orderinfo]]
+=== <<_swagger_orderinfo,OrderInfo>>
+
+[[_swagger_ref-possysteminfodto]]
+=== <<_swagger_possysteminfodto,POSSystemInfoDto>>
+
+[[_cc9a277c2de697fe148a053188b9519c]]
+=== <<_16ee07114febb19f172d7417d981df9e,PageResponse«CashDocDto»>>
+
+[[_9d36e918b60f263513c077716a225938]]
+=== <<_cbfa94049f45c84febdfb26a36fe969b,PageResponse«MoneyDocDto»>>
+
+[[_412ae5c15472222e19ac6eecee25461f]]
+=== <<_f72bfdfdc32a7bd2c871c95ac0454786,PageResponse«ShiftDocDto»>>
+
+[[_swagger_ref-paymepaymentsdetails]]
+=== <<_swagger_paymepaymentsdetails,PaymePaymentsDetails>>
+
+[[_swagger_ref-paymentdetails]]
+=== <<_swagger_paymentdetails,PaymentDetails>>
+
+[[_swagger_ref-pluggablepaymentdetails]]
+=== <<_swagger_pluggablepaymentdetails,PluggablePaymentDetails>>
+
+[[_swagger_ref-reverseposition]]
+=== <<_swagger_reverseposition,ReversePosition>>
+
+[[_swagger_ref-shiftdocdto]]
+=== <<_swagger_shiftdocdto,ShiftDocDto>>
+
+[[_swagger_ref-shifttotals]]
+=== <<_swagger_shifttotals,ShiftTotals>>
+
+[[_swagger_ref-simplediscount]]
+=== <<_swagger_simplediscount,SimpleDiscount>>
+
+[[_16c93c6e643f3f992d70c5f540a01223]]
+=== <<_91c20a2135380ffc2ed7261eb8dc73fc,Stream«OrderDto»>>
+
+

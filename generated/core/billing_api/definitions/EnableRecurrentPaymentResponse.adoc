@@ -1,0 +1,13 @@
+
+[[_swagger_enablerecurrentpaymentresponse]]
+=== EnableRecurrentPaymentResponse
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**proceedLink** +
+__обязательно__|string
+|===
+
+
+

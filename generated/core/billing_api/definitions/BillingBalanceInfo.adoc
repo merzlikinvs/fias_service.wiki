@@ -1,0 +1,21 @@
+
+[[_swagger_billingbalanceinfo]]
+=== BillingBalanceInfo
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**sumBalanceBegin** +
+__необязательно__|Баланс на начало месяца|number
+|**sumBalanceEnd** +
+__необязательно__|Баланс на конец месяца|number
+|**sumIn** +
+__необязательно__|Сумма внесения|number
+|**sumOut** +
+__необязательно__|Сумма списаний|number
+|**updated** +
+__необязательно__|Дата обновления баланса|string (date-time)
+|===
+
+
+

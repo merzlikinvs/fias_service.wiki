@@ -1,0 +1,113 @@
+
+[[_swagger_paths]]
+== Пути
+
+[[_swagger_ref-getretailpointcashdocsusingget]]
+=== <<_swagger_getretailpointcashdocsusingget,Поиск чеков по запросу>>
+
+[[_swagger_ref-getrecentshiftsusingget]]
+=== <<_swagger_getrecentshiftsusingget,getRecentShifts>>
+
+[[_swagger_ref-getretailpointmoneydocsusingget]]
+=== <<_swagger_getretailpointmoneydocsusingget,getRetailPointMoneyDocs>>
+
+[[_swagger_ref-getshiftsusingget_2]]
+=== <<_swagger_getshiftsusingget_2,Получить постранично список смен>>
+
+[[_swagger_ref-storeshiftdocusingpost]]
+=== <<_swagger_storeshiftdocusingpost,storeShiftDoc>>
+
+[[_swagger_ref-getordersusingget]]
+=== <<_swagger_getordersusingget,getOrders>>
+
+[[_swagger_ref-storeorderusingpost]]
+=== <<_swagger_storeorderusingpost,storeOrder>>
+
+[[_swagger_ref-getorderusingget]]
+=== <<_swagger_getorderusingget,getOrder>>
+
+[[_swagger_ref-deleteorderusingdelete]]
+=== <<_swagger_deleteorderusingdelete,deleteOrder>>
+
+[[_swagger_ref-getordersusingget_1]]
+=== <<_swagger_getordersusingget_1,getOrders>>
+
+[[_swagger_ref-storeorderusingpost_1]]
+=== <<_swagger_storeorderusingpost_1,storeOrder>>
+
+[[_swagger_ref-getorderusingget_1]]
+=== <<_swagger_getorderusingget_1,getOrder>>
+
+[[_swagger_ref-deleteorderusingdelete_1]]
+=== <<_swagger_deleteorderusingdelete_1,deleteOrder>>
+
+[[_swagger_ref-getshiftdocusingget]]
+=== <<_swagger_getshiftdocusingget,getShiftDoc>>
+
+[[_swagger_ref-deleteshiftdocusingdelete]]
+=== <<_swagger_deleteshiftdocusingdelete,deleteShiftDoc>>
+
+[[_swagger_ref-getshiftdocumentsusingget]]
+=== <<_swagger_getshiftdocumentsusingget,Получить список чеков смены>>
+
+[[_swagger_ref-storecashdocusingpost]]
+=== <<_swagger_storecashdocusingpost,Сохранить чек>>
+
+[[_swagger_ref-getcashdocusingget]]
+=== <<_swagger_getcashdocusingget,Получить чек>>
+
+[[_swagger_ref-deletecashdocusingdelete]]
+=== <<_swagger_deletecashdocusingdelete,Удалить чек>>
+
+[[_swagger_ref-getshiftcorrectiondocumentsusingget]]
+=== <<_swagger_getshiftcorrectiondocumentsusingget,getShiftCorrectionDocuments>>
+
+[[_swagger_ref-storecorrectiondocusingpost]]
+=== <<_swagger_storecorrectiondocusingpost,storeCorrectionDoc>>
+
+[[_swagger_ref-getshiftmoneydocumentsusingget]]
+=== <<_swagger_getshiftmoneydocumentsusingget,getShiftMoneyDocuments>>
+
+[[_swagger_ref-storemoneydocusingpost]]
+=== <<_swagger_storemoneydocusingpost,storeMoneyDoc>>
+
+[[_swagger_ref-allretailpointsusingget]]
+=== <<_swagger_allretailpointsusingget,allRetailPoints>>
+
+[[_swagger_ref-createretailpointusingpost]]
+=== <<_swagger_createretailpointusingpost,createRetailPoint>>
+
+[[_swagger_ref-getfullcatalogusingget_2]]
+=== <<_swagger_getfullcatalogusingget_2,getFullCatalog>>
+
+[[_swagger_ref-storechangesetusingpost_2]]
+=== <<_swagger_storechangesetusingpost_2,storeChangeSet>>
+
+[[_swagger_ref-getinventorieschangesetusingget]]
+=== <<_swagger_getinventorieschangesetusingget,getInventoriesChangeSet>>
+
+[[_swagger_ref-getordersusingget_2]]
+=== <<_swagger_getordersusingget_2,getOrders>>
+
+[[_swagger_ref-editusingput]]
+=== <<_swagger_editusingput,edit>>
+
+[[_swagger_ref-storeusingpost]]
+=== <<_swagger_storeusingpost,store>>
+
+[[_swagger_ref-getorderusingget_2]]
+=== <<_swagger_getorderusingget_2,getOrder>>
+
+[[_swagger_ref-deleteorderusingdelete_2]]
+=== <<_swagger_deleteorderusingdelete_2,deleteOrder>>
+
+[[_swagger_ref-getordersusingget_3]]
+=== <<_swagger_getordersusingget_3,getOrders>>
+
+[[_swagger_ref-deleteordersusingdelete]]
+=== <<_swagger_deleteordersusingdelete,deleteOrders>>
+
+[[_swagger_ref-getretailpointslightusingget]]
+=== <<_swagger_getretailpointslightusingget,getRetailPointsLight>>
+
+

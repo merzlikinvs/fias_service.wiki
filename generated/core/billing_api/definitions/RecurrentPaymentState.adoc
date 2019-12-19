@@ -1,0 +1,13 @@
+
+[[_swagger_recurrentpaymentstate]]
+=== RecurrentPaymentState
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**state** +
+__обязательно__|string
+|===
+
+
+

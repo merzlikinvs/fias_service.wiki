@@ -1,0 +1,23 @@
+
+[[_swagger_discountdoc]]
+=== DiscountDoc
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**code** +
+__необязательно__|string
+|**isPosition** +
+__необязательно__|boolean
+|**position** +
+__необязательно__|boolean
+|**sum** +
+__необязательно__|number
+|**type** +
+__обязательно__|enum (PERCENT, MONEY_UNIT_PRICE, MONEY_TOTAL_SUM, SUM)
+|**value** +
+__необязательно__|number
+|===
+
+
+

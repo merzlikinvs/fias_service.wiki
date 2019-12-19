@@ -1,0 +1,59 @@
+
+[[_swagger_definitions]]
+== Определения
+
+[[_swagger_ref-cashdocagentinformationdto]]
+=== <<_swagger_cashdocagentinformationdto,CashDocAgentInformationDto>>
+
+[[_swagger_ref-clientinformationdto]]
+=== <<_swagger_clientinformationdto,ClientInformationDto>>
+
+[[_swagger_ref-contractor]]
+=== <<_swagger_contractor,Contractor>>
+
+[[_swagger_ref-fiscalinfo]]
+=== <<_swagger_fiscalinfo,FiscalInfo>>
+
+[[_swagger_ref-hotkeygroup]]
+=== <<_swagger_hotkeygroup,HotKeyGroup>>
+
+[[_swagger_ref-importresult]]
+=== <<_swagger_importresult,ImportResult>>
+
+[[_swagger_ref-inventitem]]
+=== <<_swagger_inventitem,InventItem>>
+
+[[_swagger_ref-inventitemgroup]]
+=== <<_swagger_inventitemgroup,InventItemGroup>>
+
+[[_swagger_ref-inventmodifiergroup]]
+=== <<_swagger_inventmodifiergroup,InventModifierGroup>>
+
+[[_swagger_ref-inventpositiondto]]
+=== <<_swagger_inventpositiondto,InventPositionDto>>
+
+[[_swagger_ref-inventpositiondtov2]]
+=== <<_swagger_inventpositiondtov2,InventPositionDtoV2>>
+
+[[_swagger_ref-inventorypositionagentinformationdto]]
+=== <<_swagger_inventorypositionagentinformationdto,InventoryPositionAgentInformationDto>>
+
+[[_swagger_ref-item2grouplink]]
+=== <<_swagger_item2grouplink,Item2GroupLink>>
+
+[[_swagger_ref-kkminfo]]
+=== <<_swagger_kkminfo,KKMInfo>>
+
+[[_swagger_ref-kktmode]]
+=== <<_swagger_kktmode,KKTMode>>
+
+[[_swagger_ref-list_orderdtov2]]
+=== <<_swagger_list_orderdtov2,List_OrderDtoV2>>
+
+[[_swagger_ref-orderdtov2]]
+=== <<_swagger_orderdtov2,OrderDtoV2>>
+
+[[_swagger_ref-pageresponse_orderdtov2]]
+=== <<_swagger_pageresponse_orderdtov2,PageResponse_OrderDtoV2>>
+
+

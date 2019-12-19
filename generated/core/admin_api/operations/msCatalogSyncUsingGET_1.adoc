@@ -1,0 +1,43 @@
+
+[[_swagger_mscatalogsyncusingget_1]]
+=== msCatalogSync
+....
+GET /v1/admin/moysklad/catalog-sync/user/{email}
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Path**|**email** +
+__обязательно__|email|string|
+|**Query**|**incremental** +
+__необязательно__|incremental|boolean|`"true"`
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* admin-moy-sklad-controller
+
+
+

@@ -1,0 +1,14 @@
+
+[[_swagger_definitions]]
+== Определения
+
+[[_swagger_ref-createchangefeaturesetrequestrequest]]
+=== <<_swagger_createchangefeaturesetrequestrequest,CreateChangeFeatureSetRequestRequest>>
+
+[[_swagger_ref-createchangefeaturesetrequestresponse]]
+=== <<_swagger_createchangefeaturesetrequestresponse,CreateChangeFeatureSetRequestResponse>>
+
+[[_swagger_ref-featuresetdto]]
+=== <<_swagger_featuresetdto,FeatureSetDto>>
+
+

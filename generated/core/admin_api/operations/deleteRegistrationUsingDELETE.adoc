@@ -1,0 +1,43 @@
+
+[[_swagger_deleteregistrationusingdelete]]
+=== deleteRegistration
+....
+DELETE /v1/admin/registration/{id}
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a,.^2a"]
+|===
+|Тип|Имя|Описание|Схема|По умолчанию
+|**Query**|**full** +
+__необязательно__|full|boolean|`"false"`
+|**Path**|**id** +
+__обязательно__|id|string|
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|string
+|**204**|No Content|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|===
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* admin-controller
+
+
+

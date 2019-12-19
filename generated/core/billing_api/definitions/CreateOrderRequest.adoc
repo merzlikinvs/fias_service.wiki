@@ -1,0 +1,27 @@
+
+[[_swagger_createorderrequest]]
+=== CreateOrderRequest
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**inn** +
+__обязательно__||string
+|**kpp** +
+__необязательно__||string
+|**name** +
+__обязательно__||string
+|**email** +
+__обязательно__||string
+|**phone** +
+__обязательно__||string
+|**orderdate** +
+__обязательно__|**Пример** : `"yyyy-MM-dd'T'HH:mm:ss"`|string
+|**pos** +
+__обязательно__||<<_swagger_subscriptionpositem,SubscriptionPosItem>>
+|**subscription** +
+__обязательно__||<<_swagger_subscriptionserviceitem,SubscriptionServiceItem>>
+|===
+
+
+

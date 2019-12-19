@@ -1,0 +1,17 @@
+
+[[_swagger_createstatementresponse]]
+=== CreateStatementResponse
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**accountId** +
+__необязательно__|Идентификатор аккаунта|string
+|**statementId** +
+__необязательно__|Идентификатор УПД|string
+|**subscriptionId** +
+__необязательно__|Идентификатор связанной подписки|string
+|===
+
+
+

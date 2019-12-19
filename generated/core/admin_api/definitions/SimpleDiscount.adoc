@@ -1,0 +1,21 @@
+
+[[_swagger_simplediscount]]
+=== SimpleDiscount
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**code** +
+__обязательно__|string
+|**name** +
+__обязательно__|string
+|**type** +
+__обязательно__|enum (BUTTON)
+|**value** +
+__обязательно__|number
+|**valueType** +
+__обязательно__|enum (PERCENT)
+|===
+
+
+

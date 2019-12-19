@@ -1,0 +1,53 @@
+
+[[_swagger_user]]
+=== User
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**activated** +
+__обязательно__|boolean
+|**activationToken** +
+__необязательно__|string
+|**blocked** +
+__обязательно__|boolean
+|**changePasswordRequired** +
+__обязательно__|boolean
+|**companyId** +
+__обязательно__|string
+|**creationDate** +
+__необязательно__|string (date-time)
+|**email** +
+__обязательно__|string
+|**expirationDate** +
+__необязательно__|string (date-time)
+|**id** +
+__обязательно__|string
+|**linkedUserId** +
+__необязательно__|string
+|**mainCompanyUser** +
+__обязательно__|boolean
+|**passwordHash** +
+__необязательно__|string
+|**personalData** +
+__необязательно__|<<_swagger_personaldata,PersonalData>>
+|**phone** +
+__необязательно__|string
+|**plan** +
+__необязательно__|enum (LIGHT, PRO, PREMIUM)
+|**roles** +
+__необязательно__|< string > array
+|**tempPasswordActivationToken** +
+__необязательно__|string
+|**temporaryPasswordHash** +
+__необязательно__|string
+|**userCompanyName** +
+__необязательно__|string
+|**userFullName** +
+__необязательно__|string
+|**vendorId** +
+__необязательно__|string
+|===
+
+
+

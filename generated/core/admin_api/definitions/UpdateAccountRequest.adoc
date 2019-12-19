@@ -1,0 +1,13 @@
+
+[[_swagger_updateaccountrequest]]
+=== UpdateAccountRequest
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**kpp** +
+__необязательно__|string
+|===
+
+
+

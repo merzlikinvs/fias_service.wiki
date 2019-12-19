@@ -1,0 +1,17 @@
+
+[[_e68675c3274d7ab1ed0e17775adc3ad1]]
+=== PageResponse«UserDto»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**data** +
+__необязательно__|< <<_swagger_userdto,UserDto>> > array
+|**pos** +
+__обязательно__|integer (int32)
+|**total_count** +
+__обязательно__|integer (int64)
+|===
+
+
+

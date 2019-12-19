@@ -1,0 +1,47 @@
+
+[[_swagger_createnotificationusingpost_2]]
+=== Создать новое уведомление
+....
+POST /v1/admin/notification
+....
+
+
+==== Параметры
+
+[options="header", cols=".^2a,.^3a,.^9a,.^4a"]
+|===
+|Тип|Имя|Описание|Схема
+|**Body**|**notification** +
+__обязательно__|notification|<<_swagger_notificationdto,NotificationDto>>
+|===
+
+
+==== Ответы
+
+[options="header", cols=".^2a,.^14a,.^4a"]
+|===
+|HTTP код|Описание|Схема
+|**200**|OK|<<_swagger_notificationdto,NotificationDto>>
+|**201**|Created|Без содержимого
+|**401**|Unauthorized|Без содержимого
+|**403**|Forbidden|Без содержимого
+|**404**|Not Found|Без содержимого
+|===
+
+
+==== Принимает
+
+* `application/json`
+
+
+==== Возвращает
+
+* `\*/*`
+
+
+==== Теги
+
+* notification-admin-controller
+
+
+

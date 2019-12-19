@@ -1,0 +1,29 @@
+
+[[_swagger_userregistrationdto]]
+=== UserRegistrationDto
+
+[options="header", cols=".^3a,.^11a,.^4a"]
+|===
+|Имя|Описание|Схема
+|**activationLink** +
+__необязательно__||string
+|**email** +
+__обязательно__|**Шаблон** : `"^(?!.*[А-Яа-я]).*$"`|string
+|**msIntegrationEnabled** +
+__обязательно__||boolean
+|**msLogin** +
+__необязательно__||string
+|**msPassword** +
+__необязательно__||string
+|**password** +
+__обязательно__|**Шаблон** : `"[^\\s]+"`|string
+|**phone** +
+__необязательно__||string
+|**userCompanyName** +
+__необязательно__||string
+|**userName** +
+__необязательно__||string
+|===
+
+
+

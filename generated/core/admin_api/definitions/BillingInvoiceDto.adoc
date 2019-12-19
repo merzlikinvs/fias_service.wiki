@@ -1,0 +1,31 @@
+
+[[_swagger_billinginvoicedto]]
+=== BillingInvoiceDto
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**accountId** +
+__обязательно__|string
+|**accountingDocNo** +
+__необязательно__|string
+|**docNo** +
+__обязательно__|string
+|**dtBegin** +
+__обязательно__|string (date-time)
+|**dtCreated** +
+__обязательно__|string (date-time)
+|**dtEnd** +
+__обязательно__|string (date-time)
+|**id** +
+__обязательно__|string
+|**inn** +
+__обязательно__|string
+|**paymentStatus** +
+__обязательно__|string
+|**sum** +
+__обязательно__|number
+|===
+
+
+

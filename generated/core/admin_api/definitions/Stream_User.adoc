@@ -1,0 +1,13 @@
+
+[[_6626f85025cdb55bfb097840836d68c1]]
+=== Stream«User»
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**parallel** +
+__необязательно__|boolean
+|===
+
+
+

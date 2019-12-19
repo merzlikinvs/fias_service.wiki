@@ -1,0 +1,21 @@
+
+[[_swagger_subscriptionpositem]]
+=== SubscriptionPosItem
+
+[options="header", cols=".^3a,.^4a"]
+|===
+|Имя|Схема
+|**name** +
+__обязательно__|string
+|**articul** +
+__обязательно__|string
+|**sn** +
+__обязательно__|string
+|**price** +
+__необязательно__|number
+|**type** +
+__необязательно__|enum (pos, terminal)
+|===
+
+
+

@@ -1,0 +1,26 @@
+
+[[_swagger_paths]]
+== Пути
+
+[[_swagger_ref-getretailpointusingget_5]]
+=== <<_swagger_getretailpointusingget_5,getRetailPoint>>
+
+[[_swagger_ref-storeretailpointsettingsusingput_3]]
+=== <<_swagger_storeretailpointsettingsusingput_3,storeRetailPointSettings>>
+
+[[_swagger_ref-deleteretailpointusingdelete_1]]
+=== <<_swagger_deleteretailpointusingdelete_1,deleteRetailPoint>>
+
+[[_swagger_ref-selectretailpointusingpost_1]]
+=== <<_swagger_selectretailpointusingpost_1,selectRetailPoint>>
+
+[[_swagger_ref-allretailpointsusingget_2]]
+=== <<_swagger_allretailpointsusingget_2,allRetailPoints>>
+
+[[_swagger_ref-createretailpointusingpost_2]]
+=== <<_swagger_createretailpointusingpost_2,createRetailPoint>>
+
+[[_swagger_ref-getretailpointslightusingget_2]]
+=== <<_swagger_getretailpointslightusingget_2,getRetailPointsLight>>
+
+
